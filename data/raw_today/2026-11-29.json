@@ -1,32 +1,32 @@
 {
  "date": "2026-11-29",
- "pulled_at": "2026-11-29T21:09:21+05:30",
+ "pulled_at": "2026-11-29T22:08:43+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 2046.13, "impressions": 3096, "reach": 2796, "link_clicks": 62, "leads": 12, "purchases": 0
+  "spend": 2086.35, "impressions": 3239, "reach": 2915, "link_clicks": 63, "leads": 12, "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 13,
-  "form_fills_meta": 13,
-  "leads_meta_unique": 13,
-  "bookings_created_today": 8
+  "form_fills_all": 14,
+  "form_fills_meta": 14,
+  "leads_meta_unique": 14,
+  "bookings_created_today": 9
  },
  "ad_sync_stale_days": 3,
  "notes": [
-  "Run at 2026-11-29T21:09:21+05:30 (hourly run). Replaces the 20:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings.",
-  "Meta: account-level pull for 29 Nov (date_preset today) gave spend 2046.13, impressions 3096, reach 2796, link clicks 62, Meta leads 12, purchases 0. Campaign slices reconcile: 1106.17 + 939.96 = 2046.13 spend; 634 + 2462 = 3096 impressions.",
-  "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 13 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad or Facebook referral), thirteen distinct contact_ids, none dropped. Deduped count 13; Meta's own lead field is 12.",
-  "Bookings: 8 deals created on 29 Nov IST in Appointment Booked (six dated 29 Nov UTC, plus Kavita Vorra and SHRUTHI, dated 28 Nov UTC but after 18:30 UTC). None yet in Reschedule, Show up, No show up, Payment done or Won created today. Count unchanged from the 20:08 run.",
+  "Run at 2026-11-29T22:08:43+05:30 (hourly run). Replaces the 21:09 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings.",
+  "Meta: account-level pull for 29 Nov (date_preset today) gave spend 2086.35, impressions 3239, reach 2915, link clicks 63, Meta leads 12, purchases 0. Campaign slices reconcile: 963.37 + 1122.98 = 2086.35 spend; 2574 + 665 = 3239 impressions.",
+  "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 14 submissions across two pages (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad or Facebook referral), fourteen distinct contact_ids, none dropped. Deduped count 14; Meta's own lead field is 12. Two of the 14 (Vaishali Jadhav, Kazi md athar alam) arrived on 28 Nov UTC after 18:30 UTC and were not in the 21:09 snapshot.",
+  "Bookings: 9 deals created on 29 Nov IST in Appointment Booked (seven dated 29 Nov UTC, plus Kavita Vorra and SHRUTHI, dated 28 Nov UTC but after 18:30 UTC). None yet in Reschedule, Show up, No show up, Payment done or Won created today (Reschedule and Won have no deals; the pipeline has no Payment done stage). Count rose from 8 at 21:09 IST.",
   "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), data up to 2026-11-26, so the CRM's Meta data is 3 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page.",
   "Campaigns: this run follows data/raw_today/README.md (every campaign with spend month-to-date, ACTIVE or PAUSED, sorted by spend_mtd). The 13Nov26 name is shared by two campaigns, so the older one is (a) and the newer active one is (b). Today's slices come from the ACTIVE pull and sum to the account total. Campaigns with no spend today have spend_today 0 and ctr_today null.",
   "Campaigns pull succeeded; no campaign-level failure this run."
  ],
  "campaigns_month_range": {"since": "2026-11-01", "until": "2026-11-29"},
  "campaigns": [
-  {"id": "120252477836170412", "name": "Schedule | ADV | Video | 13Nov26 (b)", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-13", "last_active": "2026-11-29", "spend_today": 1106.17, "impressions_today": 634, "clicks_today": 22, "ctr_today": 3.47, "spend_mtd": 16149.61, "impressions_mtd": 33624, "clicks_mtd": 733, "ctr_mtd": 2.18},
-  {"id": "120252592269270412", "name": "Schedule | ADV | Video | 19Nov26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-19", "last_active": "2026-11-29", "spend_today": 939.96, "impressions_today": 2462, "clicks_today": 72, "ctr_today": 2.92, "spend_mtd": 9982.65, "impressions_mtd": 22024, "clicks_mtd": 660, "ctr_mtd": 3.00},
+  {"id": "120252477836170412", "name": "Schedule | ADV | Video | 13Nov26 (b)", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-13", "last_active": "2026-11-29", "spend_today": 1122.98, "impressions_today": 665, "clicks_today": 22, "ctr_today": 3.31, "spend_mtd": 16166.42, "impressions_mtd": 33655, "clicks_mtd": 733, "ctr_mtd": 2.18},
+  {"id": "120252592269270412", "name": "Schedule | ADV | Video | 19Nov26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-19", "last_active": "2026-11-29", "spend_today": 963.37, "impressions_today": 2574, "clicks_today": 76, "ctr_today": 2.95, "spend_mtd": 10006.06, "impressions_mtd": 22136, "clicks_mtd": 664, "ctr_mtd": 3.00},
   {"id": "120252281645440412", "name": "Schedule | ADV | Video | 03Nov26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-03", "last_active": "2026-11-11", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null, "spend_mtd": 7789.89, "impressions_mtd": 23418, "clicks_mtd": 452, "ctr_mtd": 1.93},
   {"id": "120252473001080412", "name": "Schedule | ADV | Video | 13Nov26 (a)", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-13", "last_active": "2026-11-16", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null, "spend_mtd": 3265.49, "impressions_mtd": 6365, "clicks_mtd": 205, "ctr_mtd": 3.22},
   {"id": "120252437846370412", "name": "Schedule | ADV | Video | 11Nov26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-11", "last_active": "2026-11-13", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null, "spend_mtd": 1754.11, "impressions_mtd": 2399, "clicks_mtd": 75, "ctr_mtd": 3.13},
