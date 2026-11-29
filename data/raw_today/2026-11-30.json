@@ -1,0 +1,75 @@
+{
+ "date": "2026-11-30",
+ "pulled_at": "2026-11-30T00:09:17+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "meta": {
+  "spend": 0,
+  "impressions": 0,
+  "reach": 0,
+  "link_clicks": 0,
+  "leads": 0,
+  "purchases": 0
+ },
+ "crm": {
+  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
+  "form_fills_all": 0,
+  "form_fills_meta": 0,
+  "leads_meta_unique": 0,
+  "bookings_created_today": 0
+ },
+ "ad_sync_stale_days": 4,
+ "notes": [
+  "Run at 00:09 IST on 30 Nov 2026, the first run of the India day, so zero spend and zero leads are expected at this hour. A valid zero-day snapshot, not a failed pull.",
+  "Meta: account-level pull for 30 Nov IST (time_range 30 Nov only) returned spend 0, impressions 0, reach 0, link clicks 0, Meta leads 0, purchases 0.",
+  "CRM: form query for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC) returned 0 submissions (has_more false). Deduped count 0.",
+  "Bookings: Lead Management (2.0 Vsl Pipeline) has no deals with a created date of 30 Nov yet. The most recent Appointment Booked records are dated 29 Nov (eight, the same ones counted in the 29 Nov snapshot) and 28 Nov. Reschedule, Show up, No show up, Won and Payment done have no deals created today. The CRM returns created dates only (no time), so the 29/30 Nov split at 18:30 UTC cannot be checked to the minute.",
+  "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), data up to 2026-11-26, so the CRM's Meta data is 4 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page. Fix in Lead Generation > Ad Launcher > Settings.",
+  "Campaigns: per this run's instruction, the array holds only ACTIVE campaigns and campaigns with spend today. Paused campaigns with no spend today are left out, which differs from data/raw_today/README.md's month-to-date list. Two ACTIVE campaigns are included; neither has spent yet today. Month-to-date figures come from the MTD pull of campaigns with amount spent above 0 this month.",
+  "Campaign pulls succeeded; no campaign-level failure this run. The 13Nov26 name is shared by two campaigns, so the older one is (a) and the newer active one is (b); only (b) appears in this array.",
+  "Limitation: last_active is taken from each campaign's updated_time date, as data/raw_today/README.md describes, since the pull has no per-day breakdown."
+ ],
+ "campaigns_month_range": {
+  "since": "2026-11-01",
+  "until": "2026-11-30"
+ },
+ "campaigns": [
+  {
+   "id": "120252477836170412",
+   "name": "Schedule | ADV | Video | 13Nov26 (b)",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-13",
+   "last_active": "2026-11-13",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 16239.45,
+   "impressions_mtd": 33723,
+   "clicks_mtd": 738,
+   "ctr_mtd": 2.19
+  },
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-11-19",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 10114.01,
+   "impressions_mtd": 22464,
+   "clicks_mtd": 672,
+   "ctr_mtd": 2.99
+  }
+ ]
+}
