@@ -1,37 +1,20 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T09:12:00+05:30",
+ "generated_at": "2026-11-29T10:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 865.07,
-  "impressions": 1360.0,
-  "reach": 1231.0,
-  "link_clicks": 28.0,
+  "spend": 1050.91,
+  "impressions": 1557.0,
+  "reach": 1416.0,
+  "link_clicks": 35.0,
   "leads": 8.0,
   "purchases": 0.0
  },
  "campaigns": [
-  {
-   "id": "120252592269270412",
-   "name": "Schedule | ADV | Video | 19Nov26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-19",
-   "last_active": "2026-11-29",
-   "spend_today": 397.66,
-   "impressions_today": 1040,
-   "clicks_today": 31,
-   "ctr_today": 2.98,
-   "spend_mtd": 9439.31,
-   "impressions_mtd": 20592,
-   "clicks_mtd": 619,
-   "ctr_mtd": 3.01
-  },
   {
    "id": "120252477836170412",
    "name": "Schedule | ADV | Video | 13Nov26 (b)",
@@ -40,14 +23,31 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-29",
-   "spend_today": 467.41,
-   "impressions_today": 320,
+   "spend_today": 556.14,
+   "impressions_today": 360,
    "clicks_today": 15,
-   "ctr_today": 4.69,
-   "spend_mtd": 15510.73,
-   "impressions_mtd": 33307,
+   "ctr_today": 4.17,
+   "spend_mtd": 15599.46,
+   "impressions_mtd": 33347,
    "clicks_mtd": 726,
    "ctr_mtd": 2.18
+  },
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-11-29",
+   "spend_today": 494.77,
+   "impressions_today": 1197,
+   "clicks_today": 37,
+   "ctr_today": 3.09,
+   "spend_mtd": 9536.42,
+   "impressions_mtd": 20750,
+   "clicks_mtd": 625,
+   "ctr_mtd": 3.01
   },
   {
    "id": "120252281645440412",
@@ -126,8 +126,8 @@
   "bookings_created_today": 5
  },
  "final_lead_count": 8,
- "cost_per_lead": 108.13375,
- "cost_per_booking": 173.014,
+ "cost_per_lead": 131.36375,
+ "cost_per_booking": 210.18200000000002,
  "reconciliation": {
   "meta_leads": 8.0,
   "crm_leads_deduped": 8,
@@ -143,23 +143,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-11-29T09:12:00+05:30 (IST). Replaces the 08:10 IST snapshot; the India day runs to 24:00, so later runs can still add leads and bookings."
+   "text": "Run at 2026-11-29T10:10:00+05:30 (IST). Replaces the 09:12 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level pull for 29 Nov succeeded (spend 865.07, impressions 1360, reach 1231, link clicks 28, Meta leads 8, purchases 0 from a null omni_purchase). Campaign slices reconcile: 397.66 + 467.41 = 865.07 spend; 1040 + 320 = 1360 impressions."
+   "text": "Meta: account-level pull for 29 Nov (time_range = today) gave spend 1050.91, impressions 1557, reach 1416, link clicks 35, Meta leads 8, purchases 0 (null omni_purchase). Campaign slices reconcile: 494.77 + 556.14 = 1050.91 spend; 1197 + 360 = 1557 impressions."
   },
   {
    "level": "warn",
-   "text": "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 8 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test entries by name or email, eight distinct contact_ids, no repeats. Deduped count 8; Meta's own lead field is also 8."
+   "text": "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 8 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test entries by name or email, eight distinct contact_ids. Deduped count 8; Meta's own lead field is also 8."
   },
   {
    "level": "warn",
-   "text": "Bookings: 5 deals in Appointment Booked created on 29 Nov IST: Ramesh Khandale, SUNIL REDDY and Rajendra Jain (created 29 Nov UTC after their 29 Nov submissions), and SHRUTHI and Kavita Vorra (created 28 Nov UTC after 18:30 UTC, following their 28 Nov 21:31 and 20:43 UTC submissions, so 29 Nov IST). No deal is in Reschedule, Show up, No show up or Won for 29 Nov IST; the 2.0 Vsl Pipeline has no Payment done stage. Misspelled duplicate workflow records in 'Appoitment Booked' are not counted; the CRM should be cleaned up."
+   "text": "Bookings: 5 deals in Appointment Booked created on 29 Nov IST: Ramesh Khandale, SUNIL REDDY and Rajendra Jain (created 29 Nov), and SHRUTHI and Kavita Vorra (created 28 Nov UTC after 18:30 UTC, following their 28 Nov 21:31 and 20:43 UTC submissions, so 29 Nov IST). No deal in Reschedule, Show up, No show up, Payment done or Won was created 29 Nov. Misspelled duplicate workflow records in 'Appoitment Booked' are not counted; the CRM should be cleaned up."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health is degraded, last_report_date 2026-11-26, so the CRM's Meta data is 3 days behind. Leads and bookings are still live from the CRM."
+   "text": "Ad sync: get_ad_connection_health is degraded (state 'degraded', reason 'stale'), last_report_date 2026-11-26, so the CRM's Meta data is 3 days behind. Leads and bookings are still live from the CRM."
   },
   {
    "level": "warn",
