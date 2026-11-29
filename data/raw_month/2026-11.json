@@ -319,12 +319,12 @@
     {
       "date": "2026-11-29",
       "meta": {
-        "spend": 1944.24,
-        "impressions": 2979,
-        "link_clicks": 60,
+        "spend": 2046.13,
+        "impressions": 3096,
+        "link_clicks": 62,
         "leads": 12
       },
-      "crm_leads_deduped": 12,
+      "crm_leads_deduped": 13,
       "bookings": 8
     }
   ],
