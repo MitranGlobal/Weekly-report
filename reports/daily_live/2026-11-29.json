@@ -1,16 +1,16 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T19:08:31+05:30",
+ "generated_at": "2026-11-29T20:08:41+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1885.75,
-  "impressions": 2857.0,
-  "reach": 2599.0,
-  "link_clicks": 58.0,
+  "spend": 1944.24,
+  "impressions": 2979.0,
+  "reach": 2697.0,
+  "link_clicks": 60.0,
   "leads": 12.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-29",
-   "spend_today": 1027.46,
-   "impressions_today": 590,
+   "spend_today": 1053.25,
+   "impressions_today": 608,
    "clicks_today": 21,
-   "ctr_today": 3.56,
-   "spend_mtd": 16070.9,
-   "impressions_mtd": 33580,
+   "ctr_today": 3.45,
+   "spend_mtd": 16096.69,
+   "impressions_mtd": 33598,
    "clicks_mtd": 732,
    "ctr_mtd": 2.18
   },
@@ -40,82 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-29",
-   "spend_today": 858.29,
-   "impressions_today": 2267,
-   "clicks_today": 67,
-   "ctr_today": 2.96,
-   "spend_mtd": 9899.94,
-   "impressions_mtd": 21824,
-   "clicks_mtd": 655,
+   "spend_today": 890.99,
+   "impressions_today": 2371,
+   "clicks_today": 70,
+   "ctr_today": 2.95,
+   "spend_mtd": 9933.62,
+   "impressions_mtd": 21929,
+   "clicks_mtd": 658,
    "ctr_mtd": 3.0
-  },
-  {
-   "id": "120252281645440412",
-   "name": "Schedule | ADV | Video | 03Nov26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-03",
-   "last_active": "2026-11-11",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 7789.89,
-   "impressions_mtd": 23418,
-   "clicks_mtd": 452,
-   "ctr_mtd": 1.93
-  },
-  {
-   "id": "120252473001080412",
-   "name": "Schedule | ADV | Video | 13Nov26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-13",
-   "last_active": "2026-11-16",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 3265.49,
-   "impressions_mtd": 6365,
-   "clicks_mtd": 205,
-   "ctr_mtd": 3.22
-  },
-  {
-   "id": "120252437846370412",
-   "name": "Schedule | ADV | Video | 11Nov26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-11",
-   "last_active": "2026-11-13",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 1754.11,
-   "impressions_mtd": 2399,
-   "clicks_mtd": 75,
-   "ctr_mtd": 3.13
-  },
-  {
-   "id": "120252522808880412",
-   "name": "Schedule | ADV | Video | 16Nov26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-16",
-   "last_active": "2026-11-16",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 45.69,
-   "impressions_mtd": 192,
-   "clicks_mtd": 13,
-   "ctr_mtd": 6.77
   }
  ],
  "crm": {
@@ -126,8 +58,8 @@
   "bookings_created_today": 8
  },
  "final_lead_count": 12,
- "cost_per_lead": 157.14583333333334,
- "cost_per_booking": 235.71875,
+ "cost_per_lead": 162.02,
+ "cost_per_booking": 243.03,
  "reconciliation": {
   "meta_leads": 12.0,
   "crm_leads_deduped": 12,
@@ -143,19 +75,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-11-29T19:08:31+05:30 (hourly run). Replaces the 18:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
+   "text": "Run at 2026-11-29T20:08:41+05:30 (hourly run). Replaces the 19:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level pull for 29 Nov (date_preset today) gave spend 1885.75, impressions 2857, reach 2599, link clicks 58, Meta leads 12, purchases 0 (omni_purchase null). Campaign slices reconcile: 858.29 + 1027.46 = 1885.75 spend; 2267 + 590 = 2857 impressions."
+   "text": "Meta: account-level pull for 29 Nov (date_preset today) gave spend 1944.24, impressions 2979, reach 2697, link clicks 60, Meta leads 12, purchases 0. Campaign slices reconcile: 890.99 + 1053.25 = 1944.24 spend; 2371 + 608 = 2979 impressions."
   },
   {
    "level": "warn",
-   "text": "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 12 submissions over two pages (page 2 has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test names or internal email domains, twelve distinct contact_ids. Deduped count 12; Meta's own lead field is 12."
+   "text": "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 12 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), twelve distinct contact_ids, none dropped. Deduped count 12; Meta's own lead field is 12."
   },
   {
    "level": "warn",
-   "text": "Bookings: 8 deals in Appointment Booked created on 29 Nov IST (Shakreja, Amit Kumar Singh, DrTridip Kumar Das, Ramesh Khandale, SUNIL REDDY, Rajendra Jain created 29 Nov; SHRUTHI and Kavita Vorra created 28 Nov UTC after 18:30 UTC, i.e. 29 Nov IST). No deals created today in Reschedule (none in stage), Show up, No show up or Won. Count unchanged from the earlier runs today."
+   "text": "Bookings: 8 deals created on 29 Nov IST in Appointment Booked (two of them carry a 28 Nov UTC date, both after 18:30 UTC). None yet in Reschedule, Show up, No show up, Payment done or Won today. Count unchanged from the earlier runs today."
   },
   {
    "level": "warn",
@@ -163,7 +95,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice is the 2 ACTIVE campaigns (13Nov26 (b) and 19Nov26). Month-to-date list has six campaigns with spend this month (2 ACTIVE, 4 PAUSED), pulled per data/raw_today/README.md without a status filter. The two named 'Schedule | ADV | Video | 13Nov26' share a name: the earlier one (created 10:25 on 13 Nov) keeps the plain name, the later one (created 20:09) is marked (b). Month-to-date figures are as of this pull and Meta revises late-day figures."
+   "text": "Campaigns: the two ACTIVE campaigns spent today (13Nov26 (b) and 19Nov26). Per this run's instructions the campaigns array holds only ACTIVE or same-day-spending campaigns, so the paused campaigns with no spend today are left out of this file. Month-to-date figures for the two active campaigns are as of this pull."
   }
  ]
 }
