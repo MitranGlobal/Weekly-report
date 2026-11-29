@@ -1,16 +1,16 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T12:08:55+05:30",
+ "generated_at": "2026-11-29T13:08:47+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1171.76,
-  "impressions": 1802.0,
-  "reach": 1639.0,
-  "link_clicks": 42.0,
+  "spend": 1227.25,
+  "impressions": 1943.0,
+  "reach": 1791.0,
+  "link_clicks": 45.0,
   "leads": 10.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-29",
-   "spend_today": 601.95,
-   "impressions_today": 401,
+   "spend_today": 616.07,
+   "impressions_today": 423,
    "clicks_today": 18,
-   "ctr_today": 4.49,
-   "spend_mtd": 15645.27,
-   "impressions_mtd": 33389,
+   "ctr_today": 4.26,
+   "spend_mtd": 15659.39,
+   "impressions_mtd": 33411,
    "clicks_mtd": 729,
    "ctr_mtd": 2.18
   },
@@ -40,13 +40,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-29",
-   "spend_today": 569.81,
-   "impressions_today": 1401,
-   "clicks_today": 43,
-   "ctr_today": 3.07,
-   "spend_mtd": 9611.46,
-   "impressions_mtd": 20956,
-   "clicks_mtd": 631,
+   "spend_today": 611.18,
+   "impressions_today": 1520,
+   "clicks_today": 46,
+   "ctr_today": 3.03,
+   "spend_mtd": 9652.83,
+   "impressions_mtd": 21076,
+   "clicks_mtd": 634,
    "ctr_mtd": 3.01
   },
   {
@@ -120,19 +120,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 10,
-  "form_fills_meta": 10,
-  "leads_meta_unique": 10,
-  "bookings_created_today": 5
+  "form_fills_all": 11,
+  "form_fills_meta": 11,
+  "leads_meta_unique": 11,
+  "bookings_created_today": 6
  },
- "final_lead_count": 10,
- "cost_per_lead": 117.176,
- "cost_per_booking": 234.352,
+ "final_lead_count": 11,
+ "cost_per_lead": 111.56818181818181,
+ "cost_per_booking": 204.54166666666666,
  "reconciliation": {
   "meta_leads": 10.0,
-  "crm_leads_deduped": 10,
-  "match": true,
-  "gap": 0.0,
+  "crm_leads_deduped": 11,
+  "match": false,
+  "gap": -1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -143,19 +143,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-11-29T12:08:55+05:30 (hourly run). Replaces the 11:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
+   "text": "Run at 2026-11-29T13:08:47+05:30 (hourly run). Replaces the 12:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level pull for 29 Nov (time_range = today) gave spend 1171.76, impressions 1802, reach 1639, link clicks 42, Meta leads 10, purchases 0 (null omni_purchase). Campaign slices reconcile: 569.81 + 601.95 = 1171.76 spend; 1401 + 401 = 1802 impressions."
+   "text": "Meta: account-level pull for 29 Nov (date_preset today) gave spend 1227.25, impressions 1943, reach 1791, link clicks 45, Meta leads 10, purchases 0 (omni_purchase null). Campaign slices reconcile: 611.18 + 616.07 = 1227.25 spend; 1520 + 423 = 1943 impressions."
   },
   {
    "level": "warn",
-   "text": "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 10 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test entries by name or email, ten distinct contact_ids. Deduped count 10; Meta's own lead field is also 10. Same as the 11:08 IST snapshot."
+   "text": "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 11 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test entries by name or email, eleven distinct contact_ids. Deduped count 11; Meta's own lead field is 10. The new one since 12:08 is Amit Kumar Singh (submitted 07:17 UTC, 12:47 IST)."
   },
   {
    "level": "warn",
-   "text": "Bookings: 5 deals in Appointment Booked created on 29 Nov IST: Ramesh Khandale, SUNIL REDDY and Rajendra Jain (created 29 Nov), and SHRUTHI and Kavita Vorra (created 28 Nov UTC after 18:30 UTC, following their 28 Nov 21:31 and 20:43 UTC submissions, so 29 Nov IST). No deal in Show up, No show up, Reschedule, Payment done or Won was created 29 Nov (Reschedule, Payment done and Won have no deals at all; the 2.0 Vsl Pipeline has no Payment done stage). Count 5."
+   "text": "Bookings: 6 deals in Appointment Booked created on 29 Nov IST: Amit Kumar Singh, Ramesh Khandale, SUNIL REDDY and Rajendra Jain (created 29 Nov), and SHRUTHI and Kavita Vorra (created 28 Nov UTC after 18:30 UTC, following their 28 Nov 21:31 and 20:43 UTC submissions, so 29 Nov IST). No deal in Show up, No show up, Reschedule, Payment done or Won was created 29 Nov (newest deals in those stages are dated 24 Nov, 23 Nov, none, 2 Sep and 12 Sep). Count 6."
   },
   {
    "level": "warn",
