@@ -1,15 +1,15 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T02:08:26+05:30",
+ "generated_at": "2026-11-30T03:09:03+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 61.0,
-  "impressions": 181.0,
-  "reach": 161.0,
+  "spend": 104.37,
+  "impressions": 216.0,
+  "reach": 198.0,
   "link_clicks": 5.0,
   "leads": 1.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 26.52,
-   "impressions_today": 42,
+   "spend_today": 65.39,
+   "impressions_today": 51,
    "clicks_today": 2,
-   "ctr_today": 4.76,
-   "spend_mtd": 16270.44,
-   "impressions_mtd": 33768,
+   "ctr_today": 3.92,
+   "spend_mtd": 16309.31,
+   "impressions_mtd": 33777,
    "clicks_mtd": 740,
    "ctr_mtd": 2.19
   },
@@ -40,12 +40,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 34.34,
-   "impressions_today": 137,
+   "spend_today": 38.98,
+   "impressions_today": 165,
    "clicks_today": 4,
-   "ctr_today": 2.92,
-   "spend_mtd": 10150.51,
-   "impressions_mtd": 22615,
+   "ctr_today": 2.42,
+   "spend_mtd": 10155.15,
+   "impressions_mtd": 22643,
    "clicks_mtd": 676,
    "ctr_mtd": 2.99
   },
@@ -126,7 +126,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 61.0,
+ "cost_per_lead": 104.37,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -143,31 +143,27 @@
   },
   {
    "level": "warn",
-   "text": "Run at 02:07 IST on 30 Nov 2026 (hourly run). Replaces the 01:10 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
+   "text": "Run at 03:08 IST on 30 Nov 2026 (scheduled run). Replaces the 02:07 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level pull for 30 Nov IST (date_preset today) returned spend 61 (shown without decimals by the connector; the two campaigns with spend today sum to 60.86, within ₹1), impressions 181, reach 161, link clicks 5, Meta leads 1, purchases 0. Campaign slices: 34.34 + 26.52 = 60.86 spend; 137 + 42 = 179 impressions, so 2 impressions in the account total have no campaign row."
+   "text": "Meta: account-level pull for 30 Nov IST (time_range 30 Nov only) returned spend 104.37, impressions 216, reach 198, link clicks 5, Meta leads 1, purchases 0. The two campaigns with spend today sum to 38.98 + 65.39 = 104.37 spend and 165 + 51 = 216 impressions, so the campaign rows reconcile exactly with the account total."
   },
   {
    "level": "warn",
-   "text": "CRM: form query for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC) returned 1 submission (has_more false), a Meta-ad visitor (has_fbclid true, utm_source fb-ad), one distinct contact_id, none dropped. The same contact has no other form submission in November. Deduped count 1; Meta's own lead field is 1."
+   "text": "CRM: form query for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC) returned 1 submission (has_more false), a Meta-ad visitor (has_fbclid true, utm_source fb-ad), one distinct contact_id, none dropped. Deduped count 1; Meta's own lead field is 1."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deals created 30 Nov IST in Appointment Booked, Show up, No show up, Reschedule or Won (the newest Appointment Booked deals are dated 29 Nov). Payment done is not a stage in the 2.0 Vsl Pipeline. Bookings today 0."
+   "text": "Bookings: no Appointment Booked, Reschedule, Show up, No show up or Won deal has a created date of 30 Nov IST (newest Appointment Booked is 29 Nov). Bookings today 0."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), data up to 2026-11-26, so the CRM's Meta data is 4 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page. Fix in Lead Generation > Ad Launcher > Settings."
+   "text": "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), data up to 2026-11-26, so the CRM's Meta data is 4 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
   },
   {
    "level": "warn",
-   "text": "Campaigns: follows data/raw_today/README.md (every campaign with spend month-to-date, ACTIVE or PAUSED, sorted by spend_mtd). Today's slices come from a same-day pull of every campaign with spend today (no status filter), so a campaign that spent today and has since paused is still counted. last_active is set to 30 Nov for the two campaigns that spent today; the others use their updated_time date, as the README describes."
-  },
-  {
-   "level": "warn",
-   "text": "The 13Nov26 name is shared by two campaigns, so the older one (created 13 Nov 10:25) is (a) and the newer one (created 13 Nov 20:09) is (b)."
+   "text": "Campaigns: the Live campaigns array includes every campaign with spend this month to date (ACTIVE or PAUSED), as data/raw_today/README.md and the Campaign explorer note on meta.html describe. Paused campaigns with no spend today show 0 today. Today's slice is a same-day pull of every campaign with spend today, so no campaign that spent today is missed; the same-named pair '13Nov26' is disambiguated (a) created 13 Nov 10:25 and (b) created 13 Nov 20:09."
   },
   {
    "level": "warn",
