@@ -1,57 +1,40 @@
 {
  "date": "2026-11-29",
- "pulled_at": "2026-11-29T08:10:08+05:30",
+ "pulled_at": "2026-11-29T09:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 684.8,
-  "impressions": 1093,
-  "reach": 995,
-  "link_clicks": 18,
-  "leads": 5,
+  "spend": 865.07,
+  "impressions": 1360,
+  "reach": 1231,
+  "link_clicks": 28,
+  "leads": 8,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 6,
-  "bookings_created_today": 3
+  "form_fills_all": 8,
+  "form_fills_meta": 8,
+  "leads_meta_unique": 8,
+  "bookings_created_today": 5
  },
  "ad_sync_stale_days": 3,
  "notes": [
-  "Run at 2026-11-29T08:10:08+05:30 (IST). Replaces the 07:09 IST snapshot; the India day runs to 24:00, so later runs can still add leads and bookings.",
-  "Meta: account-level pull for 29 Nov succeeded (spend 684.80, impressions 1093, reach 995, link clicks 18, Meta leads 5, purchases 0 from a null omni_purchase). Campaign slices reconcile: 317.95 + 366.85 = 684.80 spend; 837 + 256 = 1093 impressions.",
-  "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 6 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, six distinct contact_ids. Each of the six has exactly one submission on this form ever, so the monthly count has no repeats. Deduped count 6; Meta's own lead field is 5. The 07:09 snapshot showed 5 for the same window.",
-  "Bookings: 3 deals in Appointment Booked (correct spelling, the rule used on earlier days) with a creation date that falls on 29 Nov IST: Rajendra Jain (created 29 Nov), Shruthi (created_at 28 Nov, after her 21:31 UTC submission) and Kavita Vorra (created_at 28 Nov, after her 20:43 UTC submission). The CRM's created dates are UTC dates, so deals made between 18:30 and 24:00 UTC on 28 Nov belong to 29 Nov IST. Not counted: a second Rajendra deal, and similar deals for Shruthi and Kavita, in a misspelled stage 'Appoitment Booked' (duplicate workflow records); the CRM should be cleaned up. No deal is in Reschedule, Show up, No show up, Payment done or Won for 29 Nov IST.",
+  "Run at 2026-11-29T09:12:00+05:30 (IST). Replaces the 08:10 IST snapshot; the India day runs to 24:00, so later runs can still add leads and bookings.",
+  "Meta: account-level pull for 29 Nov succeeded (spend 865.07, impressions 1360, reach 1231, link clicks 28, Meta leads 8, purchases 0 from a null omni_purchase). Campaign slices reconcile: 397.66 + 467.41 = 865.07 spend; 1040 + 320 = 1360 impressions.",
+  "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 8 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test entries by name or email, eight distinct contact_ids, no repeats. Deduped count 8; Meta's own lead field is also 8.",
+  "Bookings: 5 deals in Appointment Booked created on 29 Nov IST: Ramesh Khandale, SUNIL REDDY and Rajendra Jain (created 29 Nov UTC after their 29 Nov submissions), and SHRUTHI and Kavita Vorra (created 28 Nov UTC after 18:30 UTC, following their 28 Nov 21:31 and 20:43 UTC submissions, so 29 Nov IST). No deal is in Reschedule, Show up, No show up or Won for 29 Nov IST; the 2.0 Vsl Pipeline has no Payment done stage. Misspelled duplicate workflow records in 'Appoitment Booked' are not counted; the CRM should be cleaned up.",
   "Ad sync: get_ad_connection_health is degraded, last_report_date 2026-11-26, so the CRM's Meta data is 3 days behind. Leads and bookings are still live from the CRM.",
-  "Campaigns: month-to-date list has six campaigns with spend this month (2 ACTIVE, 4 PAUSED). Two share the name 'Schedule | ADV | Video | 13Nov26': the earlier one (created 10:25 on 13 Nov) keeps the plain name, the later one (created 20:09) is marked (b). Month-to-date spend for the two ACTIVE campaigns rose by more than their today figures because the 28 Nov snapshot was taken at 23:09 IST and Meta revises late-day figures."
+  "Campaigns: month-to-date list has six campaigns with spend this month (2 ACTIVE, 4 PAUSED). Two share the name 'Schedule | ADV | Video | 13Nov26': the earlier one (created 10:25 on 13 Nov) keeps the plain name, the later one (created 20:09) is marked (b). Month-to-date figures are as of this pull and Meta revises late-day figures."
  ],
  "campaigns_month_range": {
   "since": "2026-11-01",
   "until": "2026-11-29"
  },
  "campaigns": [
-  {
-   "id": "120252477836170412",
-   "name": "Schedule | ADV | Video | 13Nov26 (b)",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-13",
-   "last_active": "2026-11-29",
-   "spend_today": 366.85,
-   "impressions_today": 256,
-   "clicks_today": 11,
-   "ctr_today": 4.3,
-   "spend_mtd": 15410.17,
-   "impressions_mtd": 33243,
-   "clicks_mtd": 722,
-   "ctr_mtd": 2.17
-  },
   {
    "id": "120252592269270412",
    "name": "Schedule | ADV | Video | 19Nov26",
@@ -60,14 +43,31 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-29",
-   "spend_today": 317.95,
-   "impressions_today": 837,
-   "clicks_today": 23,
-   "ctr_today": 2.75,
-   "spend_mtd": 9359.36,
-   "impressions_mtd": 20386,
-   "clicks_mtd": 611,
-   "ctr_mtd": 3.0
+   "spend_today": 397.66,
+   "impressions_today": 1040,
+   "clicks_today": 31,
+   "ctr_today": 2.98,
+   "spend_mtd": 9439.31,
+   "impressions_mtd": 20592,
+   "clicks_mtd": 619,
+   "ctr_mtd": 3.01
+  },
+  {
+   "id": "120252477836170412",
+   "name": "Schedule | ADV | Video | 13Nov26 (b)",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-13",
+   "last_active": "2026-11-29",
+   "spend_today": 467.41,
+   "impressions_today": 320,
+   "clicks_today": 15,
+   "ctr_today": 4.69,
+   "spend_mtd": 15510.73,
+   "impressions_mtd": 33307,
+   "clicks_mtd": 726,
+   "ctr_mtd": 2.18
   },
   {
    "id": "120252281645440412",
