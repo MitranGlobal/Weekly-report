@@ -1,16 +1,16 @@
 {
  "date": "2026-11-29",
- "pulled_at": "2026-11-29T16:09:24+05:30",
+ "pulled_at": "2026-11-29T17:09:30+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1566.42,
-  "impressions": 2369,
-  "reach": 2192,
-  "link_clicks": 51,
+  "spend": 1634.46,
+  "impressions": 2511,
+  "reach": 2315,
+  "link_clicks": 53,
   "leads": 12,
   "purchases": 0
  },
@@ -23,12 +23,12 @@
  },
  "ad_sync_stale_days": 3,
  "notes": [
-  "Run at 2026-11-29T16:09:24+05:30 (scheduled hourly run). Replaces the 15:10 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings.",
-  "Meta: account-level pull for 29 Nov (time_range today) gave spend 1566.42, impressions 2369, reach 2192, link clicks 51, Meta leads 12, purchases 0 (omni_purchase null). Campaign slices reconcile: 737.20 + 829.22 = 1566.42 spend; 1875 + 494 = 2369 impressions.",
-  "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 12 submissions (two pages, has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), no test names or internal email domains, twelve distinct contact_ids. Deduped count 12; Meta's own lead field is 12.",
-  "Bookings: 8 deals created on 29 Nov IST in Appointment Booked (Shakreja, Amit Kumar Singh, DrTridip Kumar Das, Ramesh Khandale, SUNIL REDDY, Rajendra Jain created 29 Nov; SHRUTHI and Kavita Vorra created 28 Nov UTC after 18:30 UTC, i.e. 29 Nov IST). No deals created today in Reschedule, Show up, No show up or Won; the 2.0 Vsl Pipeline has no Payment done stage. The 15:10 run counted 7; DrTridip Kumar Das's booking (created 29 Nov) was not in that count and is included now.",
+  "Run at 2026-11-29T17:09:30+05:30 (hourly run). Replaces the 16:09 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings.",
+  "Meta: account-level pull for 29 Nov (time_range today) gave spend 1634.46, impressions 2511, reach 2315, link clicks 53, Meta leads 12, purchases 0 (omni_purchase null). Campaign slices reconcile: 774.60 + 859.86 = 1634.46 spend; 1986 + 525 = 2511 impressions.",
+  "CRM: form query for 29 Nov IST (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 12 submissions over two pages (has_more false on page 2), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test names or internal email domains, twelve distinct contact_ids. Each of the twelve has exactly one submission on this form in November, so the monthly count is not reduced by a repeat. Deduped count 12; Meta's own lead field is 12.",
+  "Bookings: 8 deals created on 29 Nov IST in Appointment Booked (Shakreja, Amit Kumar Singh, DrTridip Kumar Das, Ramesh Khandale, SUNIL REDDY, Rajendra Jain created 29 Nov; SHRUTHI and Kavita Vorra created 28 Nov UTC after 18:30 UTC, i.e. 29 Nov IST). No deals created today in Reschedule, Show up, No show up or Won; the 2.0 Vsl Pipeline has no Payment done stage. Count unchanged from the 16:09 run.",
   "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), data up to 2026-11-26, so the CRM's Meta data is 3 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page.",
-  "Campaigns: today's slice is the 2 ACTIVE campaigns (13Nov26 (b) and 19Nov26). Month-to-date list has six campaigns with spend this month (2 ACTIVE, 4 PAUSED), pulled per README without a status filter. The two named 'Schedule | ADV | Video | 13Nov26' share a name: the earlier one (created 10:25 on 13 Nov) keeps the plain name, the later one (created 20:09) is marked (b). Month-to-date figures are as of this pull and Meta revises late-day figures."
+  "Campaigns: today's slice is the 2 ACTIVE campaigns (13Nov26 (b) and 19Nov26). Month-to-date list has six campaigns with spend this month (2 ACTIVE, 4 PAUSED), pulled per data/raw_today/README.md without a status filter. The two named 'Schedule | ADV | Video | 13Nov26' share a name: the earlier one (created 10:25 on 13 Nov) keeps the plain name, the later one (created 20:09) is marked (b). Month-to-date figures are as of this pull and Meta revises late-day figures."
  ],
  "campaigns_month_range": {
   "since": "2026-11-01",
@@ -43,13 +43,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-29",
-   "spend_today": 829.22,
-   "impressions_today": 494,
-   "clicks_today": 18,
-   "ctr_today": 3.64,
-   "spend_mtd": 15872.66,
-   "impressions_mtd": 33484,
-   "clicks_mtd": 729,
+   "spend_today": 859.86,
+   "impressions_today": 525,
+   "clicks_today": 19,
+   "ctr_today": 3.62,
+   "spend_mtd": 15903.3,
+   "impressions_mtd": 33515,
+   "clicks_mtd": 730,
    "ctr_mtd": 2.18
   },
   {
@@ -60,13 +60,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-29",
-   "spend_today": 737.2,
-   "impressions_today": 1875,
-   "clicks_today": 54,
-   "ctr_today": 2.88,
-   "spend_mtd": 9778.85,
-   "impressions_mtd": 21432,
-   "clicks_mtd": 642,
+   "spend_today": 774.6,
+   "impressions_today": 1986,
+   "clicks_today": 58,
+   "ctr_today": 2.92,
+   "spend_mtd": 9816.25,
+   "impressions_mtd": 21543,
+   "clicks_mtd": 646,
    "ctr_mtd": 3.0
   },
   {
