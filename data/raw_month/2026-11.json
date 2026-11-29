@@ -319,13 +319,13 @@
   {
    "date": "2026-11-29",
    "meta": {
-    "spend": 320.3,
-    "impressions": 711,
-    "link_clicks": 13,
-    "leads": 4
+    "spend": 393.24,
+    "impressions": 800,
+    "link_clicks": 16,
+    "leads": 5
    },
-   "crm_leads_deduped": 4,
-   "bookings": 0
+   "crm_leads_deduped": 5,
+   "bookings": 1
   }
  ],
  "bookings_methodology": "created_any_booked_stage"

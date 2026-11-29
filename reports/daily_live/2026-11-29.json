@@ -1,17 +1,17 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T05:08:22+05:30",
+ "generated_at": "2026-11-29T06:09:09+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 320.3,
-  "impressions": 711.0,
-  "reach": 668.0,
-  "link_clicks": 13.0,
-  "leads": 4.0,
+  "spend": 393.24,
+  "impressions": 800.0,
+  "reach": 744.0,
+  "link_clicks": 16.0,
+  "leads": 5.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-29",
-   "spend_today": 130.25,
-   "impressions_today": 132,
-   "clicks_today": 6,
-   "ctr_today": 4.55,
-   "spend_mtd": 15170.28,
-   "impressions_mtd": 33118,
-   "clicks_mtd": 717,
-   "ctr_mtd": 2.16
+   "spend_today": 181.57,
+   "impressions_today": 166,
+   "clicks_today": 7,
+   "ctr_today": 4.22,
+   "spend_mtd": 15221.6,
+   "impressions_mtd": 33152,
+   "clicks_mtd": 718,
+   "ctr_mtd": 2.17
   },
   {
    "id": "120252592269270412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-29",
-   "spend_today": 190.61,
-   "impressions_today": 582,
-   "clicks_today": 16,
-   "ctr_today": 2.75,
-   "spend_mtd": 9232.02,
-   "impressions_mtd": 20130,
-   "clicks_mtd": 604,
-   "ctr_mtd": 3.0
+   "spend_today": 211.67,
+   "impressions_today": 634,
+   "clicks_today": 20,
+   "ctr_today": 3.15,
+   "spend_mtd": 9253.08,
+   "impressions_mtd": 20183,
+   "clicks_mtd": 608,
+   "ctr_mtd": 3.01
   },
   {
    "id": "120252281645440412",
@@ -120,17 +120,17 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 4,
-  "bookings_created_today": 0
+  "form_fills_all": 5,
+  "form_fills_meta": 5,
+  "leads_meta_unique": 5,
+  "bookings_created_today": 1
  },
- "final_lead_count": 4,
- "cost_per_lead": 80.075,
- "cost_per_booking": null,
+ "final_lead_count": 5,
+ "cost_per_lead": 78.648,
+ "cost_per_booking": 393.24,
  "reconciliation": {
-  "meta_leads": 4.0,
-  "crm_leads_deduped": 4,
+  "meta_leads": 5.0,
+  "crm_leads_deduped": 5,
   "match": true,
   "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -143,15 +143,15 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-11-29T05:08:22+05:30 (scheduled daily live tracking). Meta account-level pull for 29 Nov IST (time_range 29 Nov only): spend 320.3, 711 impressions, reach 668, 13 link clicks, Meta lead 4, purchases 0."
+   "text": "Run at 2026-11-29T06:09:09+05:30 (hourly daily-live run). Meta account-level pull for 29 Nov IST only: spend 393.24, 800 impressions, reach 744, 16 link clicks, Meta lead 5, purchases 0."
   },
   {
    "level": "warn",
-   "text": "CRM: Condtioning Lead 2.0 form for the India day 29 Nov (28 Nov 18:30 UTC to 29 Nov 18:30 UTC) returned 4 submissions (has_more false). All 4 are Meta-ad visitors (has_fbclid true, utm_source fb-ad), none is a test, each a different contact, so 4 unique leads. Meta also reports 4."
+   "text": "CRM: Condtioning Lead 2.0 form, 28 Nov 18:30 UTC to 29 Nov 18:30 UTC, returned 5 submissions (has_more false). All 5 are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, 5 distinct contact_ids, so 5 unique leads. Each of the 5 contacts has only this one submission on the form, so no cross-day repeats. Meta also reports 5."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created 29 Nov IST in any booked stage of 2.0 Vsl Pipeline (Appointment Booked, Reschedule, Show up, No show up, Won; the pipeline has no Payment done stage). Newest Appointment Booked deal was created 28 Nov, newest Show up 24 Nov, newest No show up 23 Nov."
+   "text": "Bookings: 1 deal created 29 Nov IST in a booked stage of 2.0 Vsl Pipeline (Rajendra Jain, Appointment Booked). Reschedule, Won and Payment done have no deals; Show up (21), No show up (13) and Appointment Booked (33) have no other deal created today. The pipeline has no Payment done stage."
   },
   {
    "level": "warn",
@@ -159,7 +159,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: two ACTIVE campaigns spent today (19Nov26 at 190.61 and 13Nov26 (b) at 130.25). They sum to 320.86 against an account spend of 320.30 (a 0.56 difference, within Rs 1). Month-to-date figures come from a separate pull for 1-29 Nov and include paused campaigns that spent this month. Two campaigns share the name 'Schedule | ADV | Video | 13Nov26'; the earlier one (created 10:25 on 13 Nov, paused) keeps the plain name and the later one (created 20:09, active) is marked (b)."
+   "text": "Campaigns: two ACTIVE campaigns spent today (13Nov26 (b) at 181.57 and 19Nov26 at 211.67). They sum to 393.24, exactly the account spend. Month-to-date rows come from a separate pull for 1-29 Nov with amount_spent > 0, so paused campaigns that spent this month are included as the README describes. The 13Nov26 (b) suffix marks the later of two campaigns with that name."
   }
  ]
 }
