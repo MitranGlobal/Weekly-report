@@ -1,16 +1,16 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T15:08:59+05:30",
+ "generated_at": "2026-11-30T16:09:08+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1215.92,
-  "impressions": 2710.0,
-  "reach": 2432.0,
-  "link_clicks": 61.0,
+  "spend": 1329.24,
+  "impressions": 2996.0,
+  "reach": 2663.0,
+  "link_clicks": 70.0,
   "leads": 6.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 390.76,
-   "impressions_today": 344,
-   "clicks_today": 7,
-   "ctr_today": 2.03,
-   "spend_mtd": 16635.9,
-   "impressions_mtd": 34073,
-   "clicks_mtd": 745,
+   "spend_today": 398.09,
+   "impressions_today": 347,
+   "clicks_today": 8,
+   "ctr_today": 2.31,
+   "spend_mtd": 16643.23,
+   "impressions_mtd": 34076,
+   "clicks_mtd": 746,
    "ctr_mtd": 2.19
   },
   {
@@ -40,13 +40,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 655.88,
-   "impressions_today": 1736,
-   "clicks_today": 53,
-   "ctr_today": 3.05,
-   "spend_mtd": 10784.92,
-   "impressions_mtd": 24233,
-   "clicks_mtd": 727,
+   "spend_today": 699.54,
+   "impressions_today": 1830,
+   "clicks_today": 55,
+   "ctr_today": 3.01,
+   "spend_mtd": 10828.64,
+   "impressions_mtd": 24328,
+   "clicks_mtd": 729,
    "ctr_mtd": 3.0
   },
   {
@@ -108,14 +108,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-11-30",
-   "spend_today": 169.28,
-   "impressions_today": 630,
-   "clicks_today": 28,
-   "ctr_today": 4.44,
-   "spend_mtd": 169.28,
-   "impressions_mtd": 630,
-   "clicks_mtd": 28,
-   "ctr_mtd": 4.44
+   "spend_today": 234.04,
+   "impressions_today": 823,
+   "clicks_today": 35,
+   "ctr_today": 4.25,
+   "spend_mtd": 234.04,
+   "impressions_mtd": 823,
+   "clicks_mtd": 35,
+   "ctr_mtd": 4.25
   },
   {
    "id": "120252522808880412",
@@ -137,19 +137,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 10,
-  "form_fills_meta": 10,
-  "leads_meta_unique": 9,
+  "form_fills_all": 11,
+  "form_fills_meta": 11,
+  "leads_meta_unique": 10,
   "bookings_created_today": 3
  },
- "final_lead_count": 9,
- "cost_per_lead": 135.10222222222222,
- "cost_per_booking": 405.3066666666667,
+ "final_lead_count": 10,
+ "cost_per_lead": 132.924,
+ "cost_per_booking": 443.08,
  "reconciliation": {
   "meta_leads": 6.0,
-  "crm_leads_deduped": 9,
+  "crm_leads_deduped": 10,
   "match": false,
-  "gap": -3.0,
+  "gap": -4.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -160,19 +160,23 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: pulled at 15:08 IST (hourly run). Replaces the 14:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST."
+   "text": "Partial day: pulled at 16:09 IST (hourly run). Replaces the 15:08 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST."
   },
   {
    "level": "warn",
-   "text": "CRM: 10 form submissions for 30 Nov IST, all Meta-ad visitors, none dropped. Nine distinct contacts (one contact submitted twice and is counted once). Deduped count 9; Meta's own lead field is 6."
+   "text": "CRM: 11 form submissions for 30 Nov IST, all Meta-ad visitors, none dropped. Ten distinct contacts (one contact submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6."
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Reschedule, Show up, No show up and Won have none created today. No test deals."
+   "text": "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Reschedule, Show up, No show up and Won have none created today. Payment done is not a stage in this pipeline. No test deals."
   },
   {
    "level": "warn",
    "text": "Ad sync: the CRM's Meta data was last refreshed on 26 Nov, so it is 4 days behind. Leads and bookings are still live from the CRM."
+  },
+  {
+   "level": "warn",
+   "text": "Campaign rows: the campaign pulls were a few minutes after the account pull, so their spend (sum Rs 1,331.67) is about Rs 2.43 above the account total (Rs 1,329.24)."
   }
  ]
 }
