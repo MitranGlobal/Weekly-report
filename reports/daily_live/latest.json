@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T01:08:40+05:30",
+ "generated_at": "2026-12-01T02:09:33+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 137.33,
-  "impressions": 353.0,
-  "reach": 329.0,
-  "link_clicks": 3.0,
+  "spend": 166.33,
+  "impressions": 424.0,
+  "reach": 391.0,
+  "link_clicks": 6.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 88.88,
-   "impressions_today": 241,
-   "clicks_today": 7,
-   "ctr_today": 2.9,
-   "spend_mtd": 88.88,
-   "impressions_mtd": 241,
-   "clicks_mtd": 7,
-   "ctr_mtd": 2.9
+   "spend_today": 111.7,
+   "impressions_today": 291,
+   "clicks_today": 11,
+   "ctr_today": 3.78,
+   "spend_mtd": 111.7,
+   "impressions_mtd": 291,
+   "clicks_mtd": 11,
+   "ctr_mtd": 3.78
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 48.45,
-   "impressions_today": 112,
-   "clicks_today": 2,
-   "ctr_today": 1.79,
-   "spend_mtd": 48.45,
-   "impressions_mtd": 112,
-   "clicks_mtd": 2,
-   "ctr_mtd": 1.79
+   "spend_today": 54.63,
+   "impressions_today": 133,
+   "clicks_today": 3,
+   "ctr_today": 2.26,
+   "spend_mtd": 54.63,
+   "impressions_mtd": 133,
+   "clicks_mtd": 3,
+   "ctr_mtd": 2.26
   }
  ],
  "crm": {
@@ -75,15 +75,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 01:10 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 137.33 spent and 353 impressions so far today, all from the two ACTIVE campaigns (Rs 88.88 and Rs 48.45), which add up exactly to the account total."
+   "text": "Run at about 02:09 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 166.33 spent, 424 impressions, 391 reach and 6 link clicks so far today."
   },
   {
    "level": "warn",
-   "text": "CRM: no 'Condtioning Lead 2.0' submissions yet in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, so 0 form fills and 0 leads so far. The first query returned a gateway error and an identical retry succeeded."
+   "text": "Campaign slices reconcile with the account total: 111.70 + 54.63 = 166.33 spend, and 291 + 133 = 424 impressions. The first campaign pull was a few minutes behind (19Nov26 showed 108.98 and 287); a second pull matched the account total, so the second is used."
   },
   {
    "level": "warn",
-   "text": "Bookings: no Appointment Booked deal has been created on 1 Dec IST yet. The newest one is dated 30 Nov."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, so 0 form fills and 0 leads so far."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: no Appointment Booked, Reschedule, Show up, No show up or Won deal created on 1 Dec IST yet. The newest Appointment Booked deal is dated 30 Nov. The 2.0 Vsl Pipeline has no Payment done stage. One Reschedule query hit a gateway error and the retry succeeded."
   },
   {
    "level": "warn",
