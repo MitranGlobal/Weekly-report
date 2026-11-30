@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T03:09:29+05:30",
+ "generated_at": "2026-12-01T04:08:19+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 201.97,
-  "impressions": 495.0,
-  "reach": 453.0,
-  "link_clicks": 7.0,
+  "spend": 227.41,
+  "impressions": 562.0,
+  "reach": 535.0,
+  "link_clicks": 8.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 140.81,
-   "impressions_today": 346,
-   "clicks_today": 11,
-   "ctr_today": 3.18,
-   "spend_mtd": 140.81,
-   "impressions_mtd": 346,
-   "clicks_mtd": 11,
-   "ctr_mtd": 3.18
+   "spend_today": 158.36,
+   "impressions_today": 386,
+   "clicks_today": 12,
+   "ctr_today": 3.11,
+   "spend_mtd": 158.36,
+   "impressions_mtd": 386,
+   "clicks_mtd": 12,
+   "ctr_mtd": 3.11
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 61.16,
-   "impressions_today": 149,
-   "clicks_today": 4,
-   "ctr_today": 2.68,
-   "spend_mtd": 61.16,
-   "impressions_mtd": 149,
-   "clicks_mtd": 4,
-   "ctr_mtd": 2.68
+   "spend_today": 69.05,
+   "impressions_today": 176,
+   "clicks_today": 6,
+   "ctr_today": 3.41,
+   "spend_mtd": 69.05,
+   "impressions_mtd": 176,
+   "clicks_mtd": 6,
+   "ctr_mtd": 3.41
   }
  ],
  "crm": {
@@ -75,11 +75,11 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at about 03:09 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 201.97 spent, 495 impressions, 453 reach and 7 link clicks so far today."
+   "text": "Scheduled run at about 04:08 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 227.41 spent, 562 impressions, 535 reach and 8 link clicks so far today."
   },
   {
    "level": "warn",
-   "text": "Campaign slices reconcile with the account total: 140.81 + 61.16 = 201.97 spend, and 346 + 149 = 495 impressions. Both pulls (ACTIVE and spent-today) returned the same two campaigns. This is the first day of the month, so month-to-date equals today."
+   "text": "Campaign slices reconcile with the account total: 158.36 + 69.05 = 227.41 spend, and 386 + 176 = 562 impressions. Both pulls (ACTIVE and spent-today) returned the same two campaigns. This is the first day of the month, so month-to-date equals today."
   },
   {
    "level": "warn",
@@ -87,7 +87,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created on 1 Dec IST in Appointment Booked, Reschedule, Show up, No show up or Won. The newest Appointment Booked deal is dated 30 Nov. The 2.0 Vsl Pipeline has no Payment done stage. One Won query hit a gateway error and the retry succeeded."
+   "text": "Bookings: no deal created on 1 Dec IST in Appointment Booked, Reschedule, Show up, No show up or Won. The newest Appointment Booked deal is dated 30 Nov. The 2.0 Vsl Pipeline has no Payment done stage."
   },
   {
    "level": "warn",
