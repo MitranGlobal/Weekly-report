@@ -1,16 +1,16 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T16:09:08+05:30",
+ "generated_at": "2026-11-30T17:09:13+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1329.24,
-  "impressions": 2996.0,
-  "reach": 2663.0,
-  "link_clicks": 70.0,
+  "spend": 1400.5,
+  "impressions": 3220.0,
+  "reach": 2900.0,
+  "link_clicks": 74.0,
   "leads": 6.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 398.09,
-   "impressions_today": 347,
+   "spend_today": 398.89,
+   "impressions_today": 350,
    "clicks_today": 8,
-   "ctr_today": 2.31,
-   "spend_mtd": 16643.23,
-   "impressions_mtd": 34076,
+   "ctr_today": 2.29,
+   "spend_mtd": 16644.03,
+   "impressions_mtd": 34079,
    "clicks_mtd": 746,
    "ctr_mtd": 2.19
   },
@@ -40,13 +40,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 699.54,
-   "impressions_today": 1830,
-   "clicks_today": 55,
-   "ctr_today": 3.01,
-   "spend_mtd": 10828.64,
-   "impressions_mtd": 24328,
-   "clicks_mtd": 729,
+   "spend_today": 721.62,
+   "impressions_today": 1876,
+   "clicks_today": 57,
+   "ctr_today": 3.04,
+   "spend_mtd": 10850.72,
+   "impressions_mtd": 24374,
+   "clicks_mtd": 731,
    "ctr_mtd": 3.0
   },
   {
@@ -108,14 +108,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-11-30",
-   "spend_today": 234.04,
-   "impressions_today": 823,
-   "clicks_today": 35,
-   "ctr_today": 4.25,
-   "spend_mtd": 234.04,
-   "impressions_mtd": 823,
-   "clicks_mtd": 35,
-   "ctr_mtd": 4.25
+   "spend_today": 279.99,
+   "impressions_today": 994,
+   "clicks_today": 40,
+   "ctr_today": 4.02,
+   "spend_mtd": 279.99,
+   "impressions_mtd": 994,
+   "clicks_mtd": 40,
+   "ctr_mtd": 4.02
   },
   {
    "id": "120252522808880412",
@@ -143,8 +143,8 @@
   "bookings_created_today": 3
  },
  "final_lead_count": 10,
- "cost_per_lead": 132.924,
- "cost_per_booking": 443.08,
+ "cost_per_lead": 140.05,
+ "cost_per_booking": 466.8333333333333,
  "reconciliation": {
   "meta_leads": 6.0,
   "crm_leads_deduped": 10,
@@ -160,15 +160,15 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: pulled at 16:09 IST (hourly run). Replaces the 15:08 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST."
+   "text": "Partial day: pulled at 17:09 IST (hourly run). Replaces the 16:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST."
   },
   {
    "level": "warn",
-   "text": "CRM: 11 form submissions for 30 Nov IST, all Meta-ad visitors, none dropped. Ten distinct contacts (one contact submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6."
+   "text": "CRM: 11 form submissions for 30 Nov IST, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped. 10 distinct contacts (one contact submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6."
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Reschedule, Show up, No show up and Won have none created today. Payment done is not a stage in this pipeline. No test deals."
+   "text": "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Reschedule, Show up, No show up and Won have none created today. No test deals."
   },
   {
    "level": "warn",
@@ -176,7 +176,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign rows: the campaign pulls were a few minutes after the account pull, so their spend (sum Rs 1,331.67) is about Rs 2.43 above the account total (Rs 1,329.24)."
+   "text": "Campaigns: today's slice includes campaigns with spend today even if now PAUSED (13Nov26 (b) was paused after 10:47 IST; its spend today is 398.89), so the today slices sum to 1400.50 and reconcile with the account total 1400.50. Campaign MTD list covers every campaign with spend this month (README rule), sorted by spend_mtd."
+  },
+  {
+   "level": "warn",
+   "text": "Campaigns pull succeeded; no campaign-level failure this run."
   }
  ]
 }

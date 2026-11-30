@@ -1,13 +1,16 @@
 {
  "date": "2026-11-30",
- "pulled_at": "2026-11-30T16:09:08+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-11-30T17:09:13+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
  "meta": {
-  "spend": 1329.24,
-  "impressions": 2996,
-  "reach": 2663,
-  "link_clicks": 70,
+  "spend": 1400.5,
+  "impressions": 3220,
+  "reach": 2900,
+  "link_clicks": 74,
   "leads": 6,
   "purchases": 0
  },
@@ -20,13 +23,17 @@
  },
  "ad_sync_stale_days": 4,
  "notes": [
-  "Partial day: pulled at 16:09 IST (hourly run). Replaces the 15:08 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
-  "CRM: 11 form submissions for 30 Nov IST, all Meta-ad visitors, none dropped. Ten distinct contacts (one contact submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6.",
-  "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Reschedule, Show up, No show up and Won have none created today. Payment done is not a stage in this pipeline. No test deals.",
+  "Partial day: pulled at 17:09 IST (hourly run). Replaces the 16:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
+  "CRM: 11 form submissions for 30 Nov IST, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped. 10 distinct contacts (one contact submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6.",
+  "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Reschedule, Show up, No show up and Won have none created today. No test deals.",
   "Ad sync: the CRM's Meta data was last refreshed on 26 Nov, so it is 4 days behind. Leads and bookings are still live from the CRM.",
-  "Campaign rows: the campaign pulls were a few minutes after the account pull, so their spend (sum Rs 1,331.67) is about Rs 2.43 above the account total (Rs 1,329.24)."
+  "Campaigns: today's slice includes campaigns with spend today even if now PAUSED (13Nov26 (b) was paused after 10:47 IST; its spend today is 398.89), so the today slices sum to 1400.50 and reconcile with the account total 1400.50. Campaign MTD list covers every campaign with spend this month (README rule), sorted by spend_mtd.",
+  "Campaigns pull succeeded; no campaign-level failure this run."
  ],
- "campaigns_month_range": {"since": "2026-11-01", "until": "2026-11-30"},
+ "campaigns_month_range": {
+  "since": "2026-11-01",
+  "until": "2026-11-30"
+ },
  "campaigns": [
   {
    "id": "120252477836170412",
@@ -36,8 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 398.09, "impressions_today": 347, "clicks_today": 8, "ctr_today": 2.31,
-   "spend_mtd": 16643.23, "impressions_mtd": 34076, "clicks_mtd": 746, "ctr_mtd": 2.19
+   "spend_today": 398.89,
+   "impressions_today": 350,
+   "clicks_today": 8,
+   "ctr_today": 2.29,
+   "spend_mtd": 16644.03,
+   "impressions_mtd": 34079,
+   "clicks_mtd": 746,
+   "ctr_mtd": 2.19
   },
   {
    "id": "120252592269270412",
@@ -47,8 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 699.54, "impressions_today": 1830, "clicks_today": 55, "ctr_today": 3.01,
-   "spend_mtd": 10828.64, "impressions_mtd": 24328, "clicks_mtd": 729, "ctr_mtd": 3.00
+   "spend_today": 721.62,
+   "impressions_today": 1876,
+   "clicks_today": 57,
+   "ctr_today": 3.04,
+   "spend_mtd": 10850.72,
+   "impressions_mtd": 24374,
+   "clicks_mtd": 731,
+   "ctr_mtd": 3.0
   },
   {
    "id": "120252281645440412",
@@ -58,8 +77,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-03",
    "last_active": "2026-11-11",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 7789.89, "impressions_mtd": 23418, "clicks_mtd": 452, "ctr_mtd": 1.93
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 7789.89,
+   "impressions_mtd": 23418,
+   "clicks_mtd": 452,
+   "ctr_mtd": 1.93
   },
   {
    "id": "120252473001080412",
@@ -69,8 +94,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-16",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 3265.49, "impressions_mtd": 6365, "clicks_mtd": 205, "ctr_mtd": 3.22
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 3265.49,
+   "impressions_mtd": 6365,
+   "clicks_mtd": 205,
+   "ctr_mtd": 3.22
   },
   {
    "id": "120252437846370412",
@@ -80,8 +111,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-11",
    "last_active": "2026-11-13",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 1754.11, "impressions_mtd": 2399, "clicks_mtd": 75, "ctr_mtd": 3.13
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 1754.11,
+   "impressions_mtd": 2399,
+   "clicks_mtd": 75,
+   "ctr_mtd": 3.13
   },
   {
    "id": "120252751248830412",
@@ -91,8 +128,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-11-30",
-   "spend_today": 234.04, "impressions_today": 823, "clicks_today": 35, "ctr_today": 4.25,
-   "spend_mtd": 234.04, "impressions_mtd": 823, "clicks_mtd": 35, "ctr_mtd": 4.25
+   "spend_today": 279.99,
+   "impressions_today": 994,
+   "clicks_today": 40,
+   "ctr_today": 4.02,
+   "spend_mtd": 279.99,
+   "impressions_mtd": 994,
+   "clicks_mtd": 40,
+   "ctr_mtd": 4.02
   },
   {
    "id": "120252522808880412",
@@ -102,8 +145,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-16",
    "last_active": "2026-11-16",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 45.69, "impressions_mtd": 192, "clicks_mtd": 13, "ctr_mtd": 6.77
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 45.69,
+   "impressions_mtd": 192,
+   "clicks_mtd": 13,
+   "ctr_mtd": 6.77
   }
  ]
 }
