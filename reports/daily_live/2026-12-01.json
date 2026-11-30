@@ -1,37 +1,20 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T00:09:38+05:30",
+ "generated_at": "2026-12-01T01:08:40+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
-  "link_clicks": 0.0,
+  "spend": 137.33,
+  "impressions": 353.0,
+  "reach": 329.0,
+  "link_clicks": 3.0,
   "leads": 0.0,
   "purchases": 0.0
  },
  "campaigns": [
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-11-30",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 0,
-   "impressions_mtd": 0,
-   "clicks_mtd": 0,
-   "ctr_mtd": null
-  },
   {
    "id": "120252592269270412",
    "name": "Schedule | ADV | Video | 19Nov26",
@@ -39,15 +22,32 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-11-30",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 0,
-   "impressions_mtd": 0,
-   "clicks_mtd": 0,
-   "ctr_mtd": null
+   "last_active": "2026-12-01",
+   "spend_today": 88.88,
+   "impressions_today": 241,
+   "clicks_today": 7,
+   "ctr_today": 2.9,
+   "spend_mtd": 88.88,
+   "impressions_mtd": 241,
+   "clicks_mtd": 7,
+   "ctr_mtd": 2.9
+  },
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-12-01",
+   "spend_today": 48.45,
+   "impressions_today": 112,
+   "clicks_today": 2,
+   "ctr_today": 1.79,
+   "spend_mtd": 48.45,
+   "impressions_mtd": 112,
+   "clicks_mtd": 2,
+   "ctr_mtd": 1.79
   }
  ],
  "crm": {
@@ -75,23 +75,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 00:08 IST on 1 Dec 2026, the first minutes of the India day, so every figure is near zero: Meta shows no spend or impressions yet for 1 Dec, and the CRM has no form submissions yet for the window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC)."
+   "text": "Run at about 01:10 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 137.33 spent and 353 impressions so far today, all from the two ACTIVE campaigns (Rs 88.88 and Rs 48.45), which add up exactly to the account total."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created 1 Dec IST yet. The newest Appointment Booked deal is dated 30 Nov; Reschedule and Won have none, and Show up and No show up have none dated 1 Dec."
+   "text": "CRM: no 'Condtioning Lead 2.0' submissions yet in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, so 0 form fills and 0 leads so far. The first query returned a gateway error and an identical retry succeeded."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'), last ad data 26 Nov 2026, so the CRM's Meta data is 5 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
+   "text": "Bookings: no Appointment Booked deal has been created on 1 Dec IST yet. The newest one is dated 30 Nov."
   },
   {
    "level": "warn",
-   "text": "Campaigns: nothing has spent yet today. The two ACTIVE campaigns (01Dec26 and 19Nov26) are listed with zero spend. No campaign-level failure this run."
-  },
-  {
-   "level": "warn",
-   "text": "Also re-pulled 30 Nov in full for the monthly calendar, because the 23:08 IST snapshot was partial: Meta spend 2332.24, impressions 6001, link clicks 127, Meta leads 6; CRM 12 Meta-ad submissions, 0 dropped, 11 unique contacts; bookings 4. The 2026-11 monthly row has been updated to these."
+   "text": "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'). Last Meta data is 26 Nov 2026, so the CRM's Meta data is 5 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
   }
  ]
 }
