@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-01",
+ "pulled_at": "2026-12-01T00:09:38+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "meta": {
+  "spend": 0,
+  "impressions": 0,
+  "reach": 0,
+  "link_clicks": 0,
+  "leads": 0,
+  "purchases": 0
+ },
+ "crm": {
+  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
+  "form_fills_all": 0,
+  "form_fills_meta": 0,
+  "leads_meta_unique": 0,
+  "bookings_created_today": 0
+ },
+ "ad_sync_stale_days": 5,
+ "notes": [
+  "Run at 00:08 IST on 1 Dec 2026, the first minutes of the India day, so every figure is near zero: Meta shows no spend or impressions yet for 1 Dec, and the CRM has no form submissions yet for the window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC).",
+  "Bookings: no deal created 1 Dec IST yet. The newest Appointment Booked deal is dated 30 Nov; Reschedule and Won have none, and Show up and No show up have none dated 1 Dec.",
+  "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'), last ad data 26 Nov 2026, so the CRM's Meta data is 5 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page.",
+  "Campaigns: nothing has spent yet today. The two ACTIVE campaigns (01Dec26 and 19Nov26) are listed with zero spend. No campaign-level failure this run.",
+  "Also re-pulled 30 Nov in full for the monthly calendar, because the 23:08 IST snapshot was partial: Meta spend 2332.24, impressions 6001, link clicks 127, Meta leads 6; CRM 12 Meta-ad submissions, 0 dropped, 11 unique contacts; bookings 4. The 2026-11 monthly row has been updated to these."
+ ],
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-01"
+ },
+ "campaigns": [
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-11-30",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 0,
+   "impressions_mtd": 0,
+   "clicks_mtd": 0,
+   "ctr_mtd": null
+  },
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-11-30",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 0,
+   "impressions_mtd": 0,
+   "clicks_mtd": 0,
+   "ctr_mtd": null
+  }
+ ]
+}
