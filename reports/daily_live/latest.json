@@ -1,16 +1,16 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T21:09:06+05:30",
+ "generated_at": "2026-11-30T22:08:50+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1843.52,
-  "impressions": 4470.0,
-  "reach": 3911.0,
-  "link_clicks": 103.0,
+  "spend": 2014.78,
+  "impressions": 4960.0,
+  "reach": 4241.0,
+  "link_clicks": 111.0,
   "leads": 6.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 436.32,
-   "impressions_today": 372,
+   "spend_today": 438.28,
+   "impressions_today": 374,
    "clicks_today": 9,
-   "ctr_today": 2.42,
-   "spend_mtd": 16681.46,
-   "impressions_mtd": 34101,
+   "ctr_today": 2.41,
+   "spend_mtd": 16683.42,
+   "impressions_mtd": 34103,
    "clicks_mtd": 747,
    "ctr_mtd": 2.19
   },
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 972.55,
-   "impressions_today": 2534,
-   "clicks_today": 81,
-   "ctr_today": 3.2,
-   "spend_mtd": 11103.77,
-   "impressions_mtd": 25039,
-   "clicks_mtd": 755,
-   "ctr_mtd": 3.02
+   "spend_today": 1086.74,
+   "impressions_today": 2857,
+   "clicks_today": 89,
+   "ctr_today": 3.12,
+   "spend_mtd": 11218.14,
+   "impressions_mtd": 25363,
+   "clicks_mtd": 763,
+   "ctr_mtd": 3.01
   },
   {
    "id": "120252281645440412",
@@ -108,14 +108,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-11-30",
-   "spend_today": 434.65,
-   "impressions_today": 1564,
-   "clicks_today": 59,
-   "ctr_today": 3.77,
-   "spend_mtd": 434.65,
-   "impressions_mtd": 1564,
-   "clicks_mtd": 59,
-   "ctr_mtd": 3.77
+   "spend_today": 489.76,
+   "impressions_today": 1729,
+   "clicks_today": 66,
+   "ctr_today": 3.82,
+   "spend_mtd": 489.76,
+   "impressions_mtd": 1729,
+   "clicks_mtd": 66,
+   "ctr_mtd": 3.82
   },
   {
    "id": "120252522808880412",
@@ -143,8 +143,8 @@
   "bookings_created_today": 3
  },
  "final_lead_count": 10,
- "cost_per_lead": 184.352,
- "cost_per_booking": 614.5066666666667,
+ "cost_per_lead": 201.478,
+ "cost_per_booking": 671.5933333333334,
  "reconciliation": {
   "meta_leads": 6.0,
   "crm_leads_deduped": 10,
@@ -160,15 +160,15 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: pulled at 21:09 IST (hourly run). Replaces the 20:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST."
+   "text": "Partial day: pulled at 22:08 IST (hourly run). Replaces the 21:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST."
   },
   {
    "level": "warn",
-   "text": "CRM: 11 form submissions for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped and no test entries. 10 distinct contacts (Asma Siddiqua submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6. No new submissions since the 20:09 run."
+   "text": "CRM: 11 form submissions for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped and no test entries. 10 distinct contacts (Asma Siddiqua submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6. No new submissions since the 21:09 run."
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Checked Show up, No show up, Reschedule, Payment done and Won: none created today. No test deals."
+   "text": "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Checked Reschedule, Show up, No show up and Won: none created today. The 2.0 Vsl Pipeline has no Payment done stage. No test deals."
   },
   {
    "level": "warn",
@@ -176,7 +176,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slices come from a campaign-level pull with any spend today (not only ACTIVE), so the paused 13Nov26 (b) campaign, which spent 436.32 before it was paused around 16:17 IST, is included. The three campaigns' spend today (434.65 + 972.55 + 436.32 = 1843.52) matches the account total exactly; impressions 1564 + 2534 + 372 = 4470."
+   "text": "Campaigns: today's slices come from a campaign-level pull with any spend today (not only ACTIVE), so the paused 13Nov26 (b) campaign, which spent 438.28 before it was paused around 10:47 IST, is included. The three campaigns' spend today (489.76 + 1086.74 + 438.28 = 2014.78) matches the account total exactly; impressions 1729 + 2857 + 374 = 4960."
   },
   {
    "level": "warn",
