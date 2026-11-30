@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "pulled_at": "2026-12-01T02:09:33+05:30",
+ "pulled_at": "2026-12-01T03:09:29+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 166.33,
-  "impressions": 424,
-  "reach": 391,
-  "link_clicks": 6,
+  "spend": 201.97,
+  "impressions": 495,
+  "reach": 453,
+  "link_clicks": 7,
   "leads": 0,
   "purchases": 0
  },
@@ -23,10 +23,10 @@
  },
  "ad_sync_stale_days": 5,
  "notes": [
-  "Run at about 02:09 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 166.33 spent, 424 impressions, 391 reach and 6 link clicks so far today.",
-  "Campaign slices reconcile with the account total: 111.70 + 54.63 = 166.33 spend, and 291 + 133 = 424 impressions. The first campaign pull was a few minutes behind (19Nov26 showed 108.98 and 287); a second pull matched the account total, so the second is used.",
+  "Scheduled run at about 03:09 IST on 1 Dec 2026, early in the India day, so the figures are partial. Meta shows Rs 201.97 spent, 495 impressions, 453 reach and 7 link clicks so far today.",
+  "Campaign slices reconcile with the account total: 140.81 + 61.16 = 201.97 spend, and 346 + 149 = 495 impressions. Both pulls (ACTIVE and spent-today) returned the same two campaigns. This is the first day of the month, so month-to-date equals today.",
   "CRM: 0 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, so 0 form fills and 0 leads so far.",
-  "Bookings: no Appointment Booked, Reschedule, Show up, No show up or Won deal created on 1 Dec IST yet. The newest Appointment Booked deal is dated 30 Nov. The 2.0 Vsl Pipeline has no Payment done stage. One Reschedule query hit a gateway error and the retry succeeded.",
+  "Bookings: no deal created on 1 Dec IST in Appointment Booked, Reschedule, Show up, No show up or Won. The newest Appointment Booked deal is dated 30 Nov. The 2.0 Vsl Pipeline has no Payment done stage. One Won query hit a gateway error and the retry succeeded.",
   "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'). Last Meta data is 26 Nov 2026, so the CRM's Meta data is 5 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
  ],
  "campaigns_month_range": {
@@ -42,14 +42,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 111.7,
-   "impressions_today": 291,
+   "spend_today": 140.81,
+   "impressions_today": 346,
    "clicks_today": 11,
-   "ctr_today": 3.78,
-   "spend_mtd": 111.7,
-   "impressions_mtd": 291,
+   "ctr_today": 3.18,
+   "spend_mtd": 140.81,
+   "impressions_mtd": 346,
    "clicks_mtd": 11,
-   "ctr_mtd": 3.78
+   "ctr_mtd": 3.18
   },
   {
    "id": "120252751248830412",
@@ -59,14 +59,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 54.63,
-   "impressions_today": 133,
-   "clicks_today": 3,
-   "ctr_today": 2.26,
-   "spend_mtd": 54.63,
-   "impressions_mtd": 133,
-   "clicks_mtd": 3,
-   "ctr_mtd": 2.26
+   "spend_today": 61.16,
+   "impressions_today": 149,
+   "clicks_today": 4,
+   "ctr_today": 2.68,
+   "spend_mtd": 61.16,
+   "impressions_mtd": 149,
+   "clicks_mtd": 4,
+   "ctr_mtd": 2.68
   }
  ]
 }
