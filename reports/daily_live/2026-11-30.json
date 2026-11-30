@@ -1,16 +1,16 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T06:08:18+05:30",
+ "generated_at": "2026-11-30T07:08:59+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 157.53,
-  "impressions": 299.0,
-  "reach": 273.0,
-  "link_clicks": 6.0,
+  "spend": 199.06,
+  "impressions": 400.0,
+  "reach": 359.0,
+  "link_clicks": 9.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 92.02,
-   "impressions_today": 82,
-   "clicks_today": 3,
-   "ctr_today": 3.66,
-   "spend_mtd": 16335.94,
-   "impressions_mtd": 33808,
-   "clicks_mtd": 741,
+   "spend_today": 105.5,
+   "impressions_today": 93,
+   "clicks_today": 4,
+   "ctr_today": 4.3,
+   "spend_mtd": 16349.67,
+   "impressions_mtd": 33820,
+   "clicks_mtd": 742,
    "ctr_mtd": 2.19
   },
   {
@@ -40,13 +40,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 65.51,
-   "impressions_today": 217,
-   "clicks_today": 5,
-   "ctr_today": 2.3,
-   "spend_mtd": 10181.72,
-   "impressions_mtd": 22696,
-   "clicks_mtd": 677,
+   "spend_today": 93.56,
+   "impressions_today": 307,
+   "clicks_today": 8,
+   "ctr_today": 2.61,
+   "spend_mtd": 10209.85,
+   "impressions_mtd": 22787,
+   "clicks_mtd": 680,
    "ctr_mtd": 2.98
   },
   {
@@ -126,7 +126,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 157.53,
+ "cost_per_lead": 199.06,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -143,11 +143,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-11-30T06:08 IST (hourly run). Replaces the 05:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
+   "text": "Run at 2026-11-30T07:08:59+05:30 IST (scheduled run). Replaces the 06:08 IST snapshot; the India day runs to 24:00, so later runs can still add spend, leads and bookings."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level pull for 30 Nov (date_preset today) gave spend 157.53, impressions 299, reach 273, link clicks 6, Meta leads 1, purchases 0. The two ACTIVE campaigns with spend today sum to 65.51 + 92.02 = 157.53 spend and 217 + 82 = 299 impressions, so the campaign rows reconcile exactly with the account total."
+   "text": "Meta: account-level pull for 30 Nov (time_range 30 Nov only) gave spend 199.06, impressions 400, reach 359, link clicks 9, Meta leads 1, purchases 0. The two ACTIVE campaigns with spend today sum to 93.56 + 105.50 = 199.06 spend and 307 + 93 = 400 impressions, so the campaign rows reconcile exactly with the account total."
   },
   {
    "level": "warn",
@@ -155,7 +155,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals dated 30 Nov. Checked every booking-or-later stage: Appointment Booked (newest dated 29 Nov), Reschedule (none), Show up (newest 24 Nov), No show up (newest 23 Nov), Payment done (stage not in this pipeline), Won (none). Caveat: CRM created_at is date-only, so deals dated 29 Nov are counted on 29 Nov as in earlier runs."
+   "text": "Bookings: 0 deals created 30 Nov. Checked every booking-or-later stage: Appointment Booked (newest dated 29 Nov), Reschedule (none), Show up (newest 24 Nov), No show up (newest 23 Nov), Payment done (none dated 30 Nov), Won (none recent). CRM created_at is date-only."
   },
   {
    "level": "warn",
@@ -163,11 +163,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the month-to-date list follows data/raw_today/README.md (every campaign with MTD spend, ACTIVE or PAUSED, sorted by spend_mtd), so paused campaigns that spent earlier this month stay in the table. Today's slices come from the ACTIVE pull and sum to the account total. The 13Nov26 name is shared by two campaigns, so the older one is (a) and the newer active one is (b)."
-  },
-  {
-   "level": "warn",
-   "text": "Campaigns pull succeeded; no campaign-level failure this run."
+   "text": "Campaigns: month-to-date list follows data/raw_today/README.md (every campaign with MTD spend, ACTIVE or PAUSED, sorted by spend_mtd), so paused campaigns that spent earlier this month stay in the table. Today's slices come from the ACTIVE pull and sum to the account total. The 13Nov26 name is shared by two campaigns: the older one is (a) and the newer active one is (b)."
   }
  ]
 }
