@@ -1,34 +1,34 @@
 {
  "date": "2026-11-30",
- "pulled_at": "2026-11-30T22:08:50+05:30",
+ "pulled_at": "2026-11-30T23:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 2014.78,
-  "impressions": 4960,
-  "reach": 4241,
-  "link_clicks": 111,
+  "spend": 2186.06,
+  "impressions": 5519,
+  "reach": 4739,
+  "link_clicks": 117,
   "leads": 6,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 11,
-  "form_fills_meta": 11,
-  "leads_meta_unique": 10,
-  "bookings_created_today": 3
+  "form_fills_all": 12,
+  "form_fills_meta": 12,
+  "leads_meta_unique": 11,
+  "bookings_created_today": 4
  },
  "ad_sync_stale_days": 4,
  "notes": [
-  "Partial day: pulled at 22:08 IST (hourly run). Replaces the 21:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
-  "CRM: 11 form submissions for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped and no test entries. 10 distinct contacts (Asma Siddiqua submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6. No new submissions since the 21:09 run.",
-  "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). Checked Reschedule, Show up, No show up and Won: none created today. The 2.0 Vsl Pipeline has no Payment done stage. No test deals.",
+  "Partial day: pulled at 23:08 IST (hourly run). Replaces the 22:08 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
+  "Meta: account-level pull (date_preset today) gave spend 2186.06, impressions 5519, reach 4739, link clicks 117, Meta leads 6, purchases 0. Campaign slices reconcile: 572.48 + 1173.82 + 439.76 = 2186.06 spend; 2001 + 3142 + 376 = 5519 impressions.",
+  "CRM: 12 form submissions for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC), read in two pages, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped and no test entries. 11 distinct contacts (Asma Siddiqua submitted twice and is counted once). Deduped count 11; Meta's own lead field is 6.",
+  "Bookings: 4 deals created 30 Nov IST in Appointment Booked (Vihaan, Asma Siddiqua, Soma Parui, Roshni). Reschedule has no deals; Show up, No show up and Won have none created today. Count rose from 3 at 22:08 IST.",
   "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), data up to 2026-11-26, so the CRM's Meta data is 4 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page.",
-  "Campaigns: today's slices come from a campaign-level pull with any spend today (not only ACTIVE), so the paused 13Nov26 (b) campaign, which spent 438.28 before it was paused around 10:47 IST, is included. The three campaigns' spend today (489.76 + 1086.74 + 438.28 = 2014.78) matches the account total exactly; impressions 1729 + 2857 + 374 = 4960.",
-  "Campaigns pull succeeded; no campaign-level failure this run."
+  "Campaigns: the today slice is a campaign-level pull with amount_spent > 0 today (not only ACTIVE), so the paused 13Nov26 (b) campaign, which spent 439.76 before it was paused at 10:47 IST, is included. The 13Nov26 name is shared by two campaigns: (a) is the older one, (b) the newer. The month-to-date list uses amount_spent > 0 with no status filter. Campaigns pull succeeded; no campaign-level failure this run."
  ],
  "campaigns_month_range": {
   "since": "2026-11-01",
@@ -43,12 +43,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 438.28,
-   "impressions_today": 374,
+   "spend_today": 439.76,
+   "impressions_today": 376,
    "clicks_today": 9,
-   "ctr_today": 2.41,
-   "spend_mtd": 16683.42,
-   "impressions_mtd": 34103,
+   "ctr_today": 2.39,
+   "spend_mtd": 16684.9,
+   "impressions_mtd": 34105,
    "clicks_mtd": 747,
    "ctr_mtd": 2.19
   },
@@ -60,14 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 1086.74,
-   "impressions_today": 2857,
-   "clicks_today": 89,
-   "ctr_today": 3.12,
-   "spend_mtd": 11218.14,
-   "impressions_mtd": 25363,
-   "clicks_mtd": 763,
-   "ctr_mtd": 3.01
+   "spend_today": 1173.82,
+   "impressions_today": 3142,
+   "clicks_today": 95,
+   "ctr_today": 3.02,
+   "spend_mtd": 11305.22,
+   "impressions_mtd": 25648,
+   "clicks_mtd": 769,
+   "ctr_mtd": 3.0
   },
   {
    "id": "120252281645440412",
@@ -128,14 +128,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-11-30",
-   "spend_today": 489.76,
-   "impressions_today": 1729,
-   "clicks_today": 66,
-   "ctr_today": 3.82,
-   "spend_mtd": 489.76,
-   "impressions_mtd": 1729,
-   "clicks_mtd": 66,
-   "ctr_mtd": 3.82
+   "spend_today": 572.48,
+   "impressions_today": 2001,
+   "clicks_today": 71,
+   "ctr_today": 3.55,
+   "spend_mtd": 572.48,
+   "impressions_mtd": 2001,
+   "clicks_mtd": 71,
+   "ctr_mtd": 3.55
   },
   {
    "id": "120252522808880412",
