@@ -1,39 +1,33 @@
 {
  "date": "2026-11-30",
- "pulled_at": "2026-11-30T11:08:00+05:30",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
+ "pulled_at": "2026-11-30T12:10:00+05:30",
+ "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 806.84,
-  "impressions": 1421,
-  "reach": 1301,
-  "link_clicks": 29,
-  "leads": 2,
+  "spend": 894.3,
+  "impressions": 1802,
+  "reach": 1619,
+  "link_clicks": 37,
+  "leads": 5,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 3,
-  "form_fills_meta": 3,
-  "leads_meta_unique": 3,
+  "form_fills_all": 6,
+  "form_fills_meta": 6,
+  "leads_meta_unique": 6,
   "bookings_created_today": 1
  },
  "ad_sync_stale_days": 4,
  "notes": [
-  "Partial day: pulled at 11:08 IST (hourly run). Replaces the 10:08 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
-  "Meta: account-level pull for 30 Nov (time_range 30 Nov) gave spend 806.84, impressions 1421, reach 1301, link clicks 29, Meta leads 2, purchases 0. Campaign slices reconcile: 447.23 + 359.61 = 806.84 spend; 1100 + 321 = 1421 impressions.",
-  "Campaigns: 13Nov26 (b) was ACTIVE at the 10:08 snapshot but is PAUSED now. It still spent 359.61 today, so it is included through the today-spend pull (amount_spent > 0), and the rows reconcile to the account total. The 13Nov26 name is shared by two campaigns, so the older one is (a) and the newer one is (b).",
-  "CRM: form query for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC) returned 3 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), three distinct contacts, none dropped. Deduped count 3; Meta's own lead field is 2.",
-  "Bookings: 1 deal created 30 Nov IST (Roshni - Workflow, Appointment Booked). Checked Show up (newest 24 Nov), No show up (newest 23 Nov), Reschedule (none), Won (none). The 2.0 Vsl Pipeline has no Payment done stage. No test deals.",
+  "Partial day: pulled at 12:10 IST (hourly run). Replaces the 11:08 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
+  "Meta: account-level pull for 30 Nov gave spend 894.30, impressions 1802, reach 1619, link clicks 37, Meta leads 5, purchases 0. Campaign slices reconcile: 360.23 + 510.50 + 23.57 = 894.30 spend; 326 + 1345 + 131 = 1802 impressions.",
+  "Campaigns: 13Nov26 (b) is PAUSED now but spent 360.23 today, so it is included. The 13Nov26 name is shared by two campaigns, so the older one is (a) and the newer one is (b).",
+  "CRM: form query for 30 Nov IST (29 Nov 18:30 UTC to 30 Nov 18:30 UTC) returned 6 submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), six distinct contacts, none dropped. Deduped count 6; Meta's own lead field is 5.",
+  "Bookings: 1 deal created 30 Nov IST (Roshni - Workflow, Appointment Booked). Checked Reschedule (none), Show up, No show up, Payment done (no such stage in this pipeline), Won (none); none of those were created today. No test deals.",
   "Ad sync: get_ad_connection_health reports state 'degraded' (reason 'stale'), last_report_date 2026-11-26, so the CRM's Meta data is 4 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
  ],
- "campaigns_month_range": {
-  "since": "2026-11-01",
-  "until": "2026-11-30"
- },
+ "campaigns_month_range": {"since": "2026-11-01", "until": "2026-11-30"},
  "campaigns": [
   {
    "id": "120252477836170412",
@@ -43,14 +37,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 359.61,
-   "impressions_today": 321,
+   "spend_today": 360.23,
+   "impressions_today": 326,
    "clicks_today": 6,
-   "ctr_today": 1.87,
-   "spend_mtd": 16604.75,
-   "impressions_mtd": 34050,
+   "ctr_today": 1.84,
+   "spend_mtd": 16605.37,
+   "impressions_mtd": 34055,
    "clicks_mtd": 744,
-   "ctr_mtd": 2.19
+   "ctr_mtd": 2.18
   },
   {
    "id": "120252592269270412",
@@ -60,14 +54,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 447.23,
-   "impressions_today": 1100,
-   "clicks_today": 31,
-   "ctr_today": 2.82,
-   "spend_mtd": 10569.37,
-   "impressions_mtd": 23592,
-   "clicks_mtd": 705,
-   "ctr_mtd": 2.99
+   "spend_today": 510.5,
+   "impressions_today": 1345,
+   "clicks_today": 42,
+   "ctr_today": 3.12,
+   "spend_mtd": 10633.91,
+   "impressions_mtd": 23838,
+   "clicks_mtd": 716,
+   "ctr_mtd": 3.00
   },
   {
    "id": "120252281645440412",
@@ -136,6 +130,23 @@
    "impressions_mtd": 192,
    "clicks_mtd": 13,
    "ctr_mtd": 6.77
+  },
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-11-30",
+   "spend_today": 23.57,
+   "impressions_today": 131,
+   "clicks_today": 6,
+   "ctr_today": 4.58,
+   "spend_mtd": 23.57,
+   "impressions_mtd": 131,
+   "clicks_mtd": 6,
+   "ctr_mtd": 4.58
   }
  ]
 }
