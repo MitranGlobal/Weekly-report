@@ -1,16 +1,16 @@
 {
  "date": "2026-11-30",
- "pulled_at": "2026-11-30T18:09:30+05:30",
+ "pulled_at": "2026-11-30T19:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1451.3,
-  "impressions": 3408,
-  "reach": 3033,
-  "link_clicks": 75,
+  "spend": 1531.24,
+  "impressions": 3638,
+  "reach": 3215,
+  "link_clicks": 81,
   "leads": 6,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 4,
  "notes": [
-  "Partial day: pulled at 18:09 IST (hourly run). Replaces the 17:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
+  "Partial day: pulled at 19:09 IST (hourly run). Replaces the 18:09 IST snapshot. Meta figures are for 30 Nov so far and keep rising until midnight IST.",
   "CRM: 11 form submissions for 30 Nov IST, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), none dropped. 10 distinct contacts (one contact submitted twice and is counted once). Deduped count 10; Meta's own lead field is 6.",
   "Bookings: 3 deals created 30 Nov IST in Appointment Booked (Asma Siddiqua, Soma Parui, Roshni). No Reschedule, Show up, No show up, Payment done or Won deals were created today. No test deals.",
   "Ad sync: the CRM's Meta data was last refreshed on 26 Nov, so it is 4 days behind. Leads and bookings are still live from the CRM.",
-  "Campaigns: today's slice includes campaigns with spend today even if now PAUSED (13Nov26 (b) was paused after 10:47 IST; its spend today is 400.61), so the today slices sum to 1451.30 and reconcile with the account total 1451.30. Campaign MTD list covers every campaign with spend this month (per the README rule, paused ones included), sorted by spend_mtd.",
+  "Campaigns: today's slice includes campaigns with spend today even if now PAUSED (13Nov26 (b) spent 416.20 today), so the today slices sum to 1531.24 and reconcile with the account total 1531.24. Campaign MTD list covers every campaign with spend this month (paused ones included), sorted by spend_mtd.",
   "Campaigns pull succeeded; no campaign-level failure this run."
  ],
  "campaigns_month_range": {
@@ -43,13 +43,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-13",
    "last_active": "2026-11-30",
-   "spend_today": 400.61,
-   "impressions_today": 353,
-   "clicks_today": 8,
-   "ctr_today": 2.27,
-   "spend_mtd": 16645.75,
-   "impressions_mtd": 34082,
-   "clicks_mtd": 746,
+   "spend_today": 416.2,
+   "impressions_today": 364,
+   "clicks_today": 9,
+   "ctr_today": 2.47,
+   "spend_mtd": 16661.34,
+   "impressions_mtd": 34093,
+   "clicks_mtd": 747,
    "ctr_mtd": 2.19
   },
   {
@@ -60,13 +60,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-11-30",
-   "spend_today": 737.16,
-   "impressions_today": 1922,
-   "clicks_today": 57,
-   "ctr_today": 2.97,
-   "spend_mtd": 10868.32,
-   "impressions_mtd": 24424,
-   "clicks_mtd": 731,
+   "spend_today": 758.92,
+   "impressions_today": 1979,
+   "clicks_today": 59,
+   "ctr_today": 2.98,
+   "spend_mtd": 10890.08,
+   "impressions_mtd": 24481,
+   "clicks_mtd": 733,
    "ctr_mtd": 2.99
   },
   {
@@ -128,14 +128,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-11-30",
-   "spend_today": 313.53,
-   "impressions_today": 1133,
-   "clicks_today": 41,
-   "ctr_today": 3.62,
-   "spend_mtd": 313.53,
-   "impressions_mtd": 1133,
-   "clicks_mtd": 41,
-   "ctr_mtd": 3.62
+   "spend_today": 356.12,
+   "impressions_today": 1295,
+   "clicks_today": 49,
+   "ctr_today": 3.78,
+   "spend_mtd": 356.12,
+   "impressions_mtd": 1295,
+   "clicks_mtd": 49,
+   "ctr_mtd": 3.78
   },
   {
    "id": "120252522808880412",
