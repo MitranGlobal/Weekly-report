@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "pulled_at": "2026-12-01T20:08:52+05:30",
+ "pulled_at": "2026-12-01T21:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1769.82,
-  "impressions": 4991,
-  "reach": 4322,
-  "link_clicks": 79,
+  "spend": 1891.16,
+  "impressions": 5566,
+  "reach": 4787,
+  "link_clicks": 89,
   "leads": 0,
   "purchases": 0
  },
@@ -23,12 +23,13 @@
  },
  "ad_sync_stale_days": 5,
  "notes": [
-  "Run at about 20:10 IST on 1 Dec 2026 (latest run of the day; replaces the 19:10 IST snapshot). Meta shows Rs 1,769.82 spent, 4,991 impressions, 4,322 reach and 79 link clicks for the India day so far. Meta's own lead count is 0.",
-  "Campaign slices: 999.20 + 770.62 = 1,769.82 spend, matching the account total exactly, and 2,547 + 2,444 = 4,991 impressions, also matching. Both campaigns are ACTIVE, and month-to-date equals today because 1 Dec is the first day of the month.",
-  "Campaign clicks are all clicks (59 + 72 = 131), while the account link clicks are 79, so the two figures are not the same measure.",
+  "Run at about 21:12 IST on 1 Dec 2026 (latest run of the day; replaces the 20:08 IST snapshot). Meta shows Rs 1,891.16 spent, 5,566 impressions, 4,787 reach and 89 link clicks for the India day so far. Meta's own lead count is 0.",
+  "Campaign slices: 1,067.47 + 823.69 = 1,891.16 spend, matching the account total exactly, and 2,839 + 2,727 = 5,566 impressions, also matching. Both campaigns are ACTIVE, and month-to-date equals today because 1 Dec is the first day of the month.",
+  "Campaign clicks are all clicks (69 + 83 = 152), while the account link clicks are 89, so the two figures are not the same measure.",
   "CRM: 9 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC (India day 1 Dec), all from Meta ads (fbclid present on all nine), from nine different contacts. None is a test (names checked). The CRM count is the headline figure.",
   "Bookings: two deals created 1 Dec in Appointment Booked (Laxmi Sangam and Ajit pal Singh). No deals created 1 Dec in Reschedule, Show up, No show up, or Won; the pipeline has no Payment done stage.",
-  "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'). Last Meta data is 26 Nov 2026, so the CRM's Meta data is 5 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
+  "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'). Last Meta data is 26 Nov 2026, so the CRM's Meta data is 5 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page.",
+  "Campaign pulls: the today slice (ACTIVE only) and the month-to-date slice (amount_spent > 0, all statuses, per data/raw_today/README.md) returned the same two campaigns, so no paused campaign with spend this month was missed."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,14 +44,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 999.2,
-   "impressions_today": 2547,
-   "clicks_today": 59,
-   "ctr_today": 2.32,
-   "spend_mtd": 999.2,
-   "impressions_mtd": 2547,
-   "clicks_mtd": 59,
-   "ctr_mtd": 2.32
+   "spend_today": 1067.47,
+   "impressions_today": 2839,
+   "clicks_today": 69,
+   "ctr_today": 2.43,
+   "spend_mtd": 1067.47,
+   "impressions_mtd": 2839,
+   "clicks_mtd": 69,
+   "ctr_mtd": 2.43
   },
   {
    "id": "120252751248830412",
@@ -60,14 +61,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 770.62,
-   "impressions_today": 2444,
-   "clicks_today": 72,
-   "ctr_today": 2.95,
-   "spend_mtd": 770.62,
-   "impressions_mtd": 2444,
-   "clicks_mtd": 72,
-   "ctr_mtd": 2.95
+   "spend_today": 823.69,
+   "impressions_today": 2727,
+   "clicks_today": 83,
+   "ctr_today": 3.04,
+   "spend_mtd": 823.69,
+   "impressions_mtd": 2727,
+   "clicks_mtd": 83,
+   "ctr_mtd": 3.04
   }
  ]
 }
