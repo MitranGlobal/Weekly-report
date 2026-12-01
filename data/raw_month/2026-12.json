@@ -12,9 +12,9 @@
   {
    "date": "2026-12-01",
    "meta": {
-    "spend": 2273.71,
-    "impressions": 7291,
-    "link_clicks": 109,
+    "spend": 2283.77,
+    "impressions": 7321,
+    "link_clicks": 112,
     "leads": 0
    },
    "crm_leads_deduped": 10,
@@ -23,9 +23,9 @@
   {
    "date": "2026-12-02",
    "meta": {
-    "spend": 0,
-    "impressions": 0,
-    "link_clicks": 0,
+    "spend": 54.17,
+    "impressions": 290,
+    "link_clicks": 4,
     "leads": 0
    },
    "crm_leads_deduped": 0,

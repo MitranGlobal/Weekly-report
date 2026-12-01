@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T00:10:00+05:30",
+ "generated_at": "2026-12-02T01:08:46+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
-  "link_clicks": 0.0,
+  "spend": 54.17,
+  "impressions": 290.0,
+  "reach": 257.0,
+  "link_clicks": 4.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,15 +22,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-01",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 1268.76,
-   "impressions_mtd": 3749,
-   "clicks_mtd": 83,
-   "ctr_mtd": 2.21
+   "last_active": "2026-12-02",
+   "spend_today": 44.61,
+   "impressions_today": 261,
+   "clicks_today": 7,
+   "ctr_today": 2.68,
+   "spend_mtd": 1320.35,
+   "impressions_mtd": 4027,
+   "clicks_mtd": 90,
+   "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
@@ -39,15 +39,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-30",
-   "last_active": "2026-12-01",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 1004.95,
-   "impressions_mtd": 3542,
-   "clicks_mtd": 100,
-   "ctr_mtd": 2.82
+   "last_active": "2026-12-02",
+   "spend_today": 9.56,
+   "impressions_today": 29,
+   "clicks_today": 1,
+   "ctr_today": 3.45,
+   "spend_mtd": 1017.59,
+   "impressions_mtd": 3584,
+   "clicks_mtd": 103,
+   "ctr_mtd": 2.87
   }
  ],
  "crm": {
@@ -75,15 +75,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 00:10 IST on 2 Dec 2026, the first run of the new India day, so zeros are expected at this hour. Meta shows Rs 0 spend, 0 impressions, 0 reach and 0 link clicks for 2 Dec so far. Both ACTIVE campaigns (19Nov26 and 01Dec26) show no spend yet today."
+   "text": "Run at about 01:10 IST on 2 Dec 2026 (second run of the new India day). Meta shows Rs 54.17 spent, 290 impressions, 257 reach and 4 link clicks for 2 Dec so far. Meta's own lead count is 0."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (India day 2 Dec) so far."
+   "text": "Campaign slices: 9.56 + 44.61 = 54.17 spend, matching the account total exactly, and 29 + 261 = 290 impressions, also matching. Both campaigns are ACTIVE."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created 2 Dec in the exact 'Appointment Booked' stage or any later stage (Reschedule, Show up, No show up, Won; there is no Reschedule or Won deal in the pipeline). The newest Appointment Booked deals were created 1 Dec (Laxmi Sangam, Ajit pal Singh), matching the 1 Dec count."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC so far. The newest submission on the form is from 1 Dec 22:27 IST (16:57 UTC), so nothing new has come in since then. Zero is expected this early in the day."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: 0 deals created 2 Dec in the 'Appointment Booked' stage or any later stage (Show up, No show up checked; no Reschedule or Won deals exist in the pipeline). The newest deals in those stages were created 1 Dec or earlier."
   },
   {
    "level": "warn",
@@ -91,7 +95,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign month-to-date check: 19Nov26 has Rs 1,268.76 and 01Dec26 has Rs 1,004.95 month to date, which sums to Rs 2,273.71, the same as the account month-to-date total. The 1 Dec figure (Rs 2,273.71) is the final number for 1 Dec, updated from the 23:08 IST snapshot (Rs 2,165.84) because Meta added late-day spend after that run. The 1 Dec monthly row has been refreshed to match."
+   "text": "Campaign month-to-date check: 19Nov26 Rs 1,320.35 + 01Dec26 Rs 1,017.59 = Rs 2,337.94, which equals the account month-to-date (1 Dec Rs 2,283.77 + 2 Dec Rs 54.17). Meta revised 1 Dec upward after the 00:10 IST run (Rs 2,273.71 then, Rs 2,283.77 now), so the 1 Dec monthly row has been refreshed to match."
   }
  ]
 }
