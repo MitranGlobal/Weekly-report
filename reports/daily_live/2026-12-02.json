@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T02:10:00+05:30",
+ "generated_at": "2026-12-02T03:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 92.43,
-  "impressions": 471.0,
-  "reach": 430.0,
-  "link_clicks": 6.0,
+  "spend": 125.5,
+  "impressions": 555.0,
+  "reach": 538.0,
+  "link_clicks": 9.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 82.11,
-   "impressions_today": 438,
-   "clicks_today": 10,
-   "ctr_today": 2.28,
-   "spend_mtd": 1357.87,
-   "impressions_mtd": 4205,
-   "clicks_mtd": 93,
-   "ctr_mtd": 2.21
+   "spend_today": 98.53,
+   "impressions_today": 505,
+   "clicks_today": 14,
+   "ctr_today": 2.77,
+   "spend_mtd": 1374.29,
+   "impressions_mtd": 4272,
+   "clicks_mtd": 97,
+   "ctr_mtd": 2.27
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 10.32,
-   "impressions_today": 33,
-   "clicks_today": 1,
-   "ctr_today": 3.03,
-   "spend_mtd": 1018.76,
-   "impressions_mtd": 3589,
-   "clicks_mtd": 103,
-   "ctr_mtd": 2.87
+   "spend_today": 26.97,
+   "impressions_today": 50,
+   "clicks_today": 3,
+   "ctr_today": 6.0,
+   "spend_mtd": 1035.42,
+   "impressions_mtd": 3607,
+   "clicks_mtd": 106,
+   "ctr_mtd": 2.94
   }
  ],
  "crm": {
@@ -75,19 +75,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 02:10 IST on 2 Dec 2026 (third run of the new India day). Meta shows Rs 92.43 spent, 471 impressions, 430 reach and 6 link clicks for 2 Dec so far. Meta's own lead count is 0."
+   "text": "Run at about 03:12 IST on 2 Dec 2026 (fourth run of the India day). Meta shows Rs 125.50 spent, 555 impressions, 538 reach and 9 link clicks for 2 Dec so far. Meta's own lead count is 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices: 10.32 + 82.11 = 92.43 spend, matching the account total exactly, and 33 + 438 = 471 impressions, also matching. Both campaigns are ACTIVE."
+   "text": "Campaign slices: 98.53 + 26.97 = 125.50 spend and 505 + 50 = 555 impressions, both matching the account total exactly. Both campaigns are ACTIVE."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC so far. The newest submission on the form of any date is still from 1 Dec 22:27 IST (16:57 UTC), so nothing new has come in since then. Zero is expected this early in the day."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC so far (query returned 0 rows, count 0). Zero is expected this early in the India day, and no new submission has come in since the previous run."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created 2 Dec. Pipeline 2.0 Vsl Pipeline checked for Appointment Booked (46 deals, newest created 1 Dec), Show up (23, newest 29 Nov), No show up (13, newest 23 Nov), Reschedule (0), Won (0). The pipeline has no 'Payment done' stage (its stages are New Lead Capture, Appointment Booked, Reschedule, Show up, No show up, Won, Lost)."
+   "text": "Bookings: 0 CRM deals created 2 Dec. Pipeline 2.0 Vsl Pipeline checked: Appointment Booked (46 deals, newest created 1 Dec), Reschedule (0), Show up (23, newest 29 Nov), No show up (13, newest 23 Nov), Won (0). No deal created today in any booked stage. No test records to exclude."
   },
   {
    "level": "warn",
@@ -95,7 +95,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign month-to-date check: 19Nov26 Rs 1,357.87 + 01Dec26 Rs 1,018.76 = Rs 2,376.63, which equals the account month-to-date (1 Dec Rs 2,284.20 + 2 Dec Rs 92.43 = Rs 2,376.63) exactly. Meta revised 1 Dec upward again (Rs 2,283.77 at 01:08 IST, Rs 2,284.20 now), so the 1 Dec monthly row has been refreshed to match."
+   "text": "Campaign month-to-date check: 19Nov26 Rs 1,374.29 + 01Dec26 Rs 1,035.42 = Rs 2,409.71, which matches the account month-to-date (1 Dec Rs 2,284.20 + 2 Dec Rs 125.50 = Rs 2,409.70) to within one paisa-rounding difference of Rs 0.01."
   }
  ]
 }
