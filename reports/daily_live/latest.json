@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T10:08:41+05:30",
+ "generated_at": "2026-12-01T11:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 902.73,
-  "impressions": 2098.0,
-  "reach": 1870.0,
-  "link_clicks": 32.0,
+  "spend": 990.23,
+  "impressions": 2357.0,
+  "reach": 2094.0,
+  "link_clicks": 37.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 562.8,
-   "impressions_today": 1168,
-   "clicks_today": 30,
-   "ctr_today": 2.57,
-   "spend_mtd": 562.8,
-   "impressions_mtd": 1168,
-   "clicks_mtd": 30,
-   "ctr_mtd": 2.57
+   "spend_today": 601.13,
+   "impressions_today": 1277,
+   "clicks_today": 34,
+   "ctr_today": 2.66,
+   "spend_mtd": 601.13,
+   "impressions_mtd": 1277,
+   "clicks_mtd": 34,
+   "ctr_mtd": 2.66
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 339.23,
-   "impressions_today": 924,
-   "clicks_today": 28,
-   "ctr_today": 3.03,
-   "spend_mtd": 339.23,
-   "impressions_mtd": 924,
-   "clicks_mtd": 28,
-   "ctr_mtd": 3.03
+   "spend_today": 389.09,
+   "impressions_today": 1079,
+   "clicks_today": 37,
+   "ctr_today": 3.43,
+   "spend_mtd": 389.09,
+   "impressions_mtd": 1079,
+   "clicks_mtd": 37,
+   "ctr_mtd": 3.43
   }
  ],
  "crm": {
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 4,
- "cost_per_lead": 225.6825,
+ "cost_per_lead": 247.5575,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,23 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 10:08 IST on 1 Dec 2026, so the India day is partial. Meta shows Rs 902.73 spent, 2,098 impressions, 1,870 reach and 32 link clicks so far today. Meta's own lead count is 0."
+   "text": "Run at about 11:10 IST on 1 Dec 2026, so the India day is partial. Meta shows Rs 990.23 spent, 2,357 impressions, 2,094 reach and 37 link clicks so far today. Meta's own lead count is 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices: 562.80 + 339.23 = 902.03 spend (Rs 0.70 below the account total, the gap is in the account-level figure, not a missing campaign), and 1,168 + 924 = 2,092 impressions (6 below the account total). Both campaigns are ACTIVE. This is the first day of the month, so month-to-date equals today."
+   "text": "Campaign slices: 601.13 + 389.09 = 990.22 spend (Rs 0.01 below the account total, rounding), and 1,277 + 1,079 = 2,356 impressions (1 below the account total). Both campaigns are ACTIVE. This is the first day of the month, so month-to-date equals today."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks are all clicks (30 + 28 = 58), while the account link clicks are 32, so the two figures are not the same measure."
+   "text": "Campaign clicks are all clicks (34 + 37 = 71), while the account link clicks are 37, so the two figures are not the same measure."
   },
   {
    "level": "warn",
-   "text": "CRM: 4 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, all from Meta ads (fbclid present; three with fb-ad UTMs, one from a Facebook link), from four different contacts. None is a test, so each is counted once. The CRM count is the headline figure."
+   "text": "CRM: 4 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, all from Meta ads (fbclid present on all four; three with fb-ad UTMs, one from a Facebook link), from four different contacts. None is a test, so each is counted once. The CRM count is the headline figure."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal dated 1 Dec in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). The latest Appointment Booked deal is dated 30 Nov, so today's booking count is 0 for now. The platform gives only a date, not a time, so a booking made between 00:00 and 05:30 IST on 1 Dec could sit under 30 Nov."
+   "text": "Bookings: no deal dated 1 Dec in Appointment Booked, Reschedule, Show up, No show up or Won (Reschedule has no deals; the latest Appointment Booked deal is dated 30 Nov). Today's booking count is 0 for now. The platform gives only a date, not a time, so a booking made between 00:00 and 05:30 IST on 1 Dec could sit under 30 Nov."
   },
   {
    "level": "warn",
