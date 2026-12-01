@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T21:12:00+05:30",
+ "generated_at": "2026-12-01T22:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1891.16,
-  "impressions": 5566.0,
-  "reach": 4787.0,
-  "link_clicks": 89.0,
+  "spend": 2037.34,
+  "impressions": 6244.0,
+  "reach": 5303.0,
+  "link_clicks": 101.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 1067.47,
-   "impressions_today": 2839,
-   "clicks_today": 69,
-   "ctr_today": 2.43,
-   "spend_mtd": 1067.47,
-   "impressions_mtd": 2839,
-   "clicks_mtd": 69,
-   "ctr_mtd": 2.43
+   "spend_today": 1153.22,
+   "impressions_today": 3181,
+   "clicks_today": 74,
+   "ctr_today": 2.33,
+   "spend_mtd": 1153.22,
+   "impressions_mtd": 3181,
+   "clicks_mtd": 74,
+   "ctr_mtd": 2.33
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 823.69,
-   "impressions_today": 2727,
-   "clicks_today": 83,
-   "ctr_today": 3.04,
-   "spend_mtd": 823.69,
-   "impressions_mtd": 2727,
-   "clicks_mtd": 83,
-   "ctr_mtd": 3.04
+   "spend_today": 884.12,
+   "impressions_today": 3063,
+   "clicks_today": 90,
+   "ctr_today": 2.94,
+   "spend_mtd": 884.12,
+   "impressions_mtd": 3063,
+   "clicks_mtd": 90,
+   "ctr_mtd": 2.94
   }
  ],
  "crm": {
@@ -58,8 +58,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 9,
- "cost_per_lead": 210.1288888888889,
- "cost_per_booking": 945.58,
+ "cost_per_lead": 226.3711111111111,
+ "cost_per_booking": 1018.67,
  "reconciliation": {
   "meta_leads": 0.0,
   "crm_leads_deduped": 9,
@@ -75,23 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 21:12 IST on 1 Dec 2026 (latest run of the day; replaces the 20:08 IST snapshot). Meta shows Rs 1,891.16 spent, 5,566 impressions, 4,787 reach and 89 link clicks for the India day so far. Meta's own lead count is 0."
+   "text": "Run at about 22:10 IST on 1 Dec 2026 (latest run of the day; replaces the 21:12 IST snapshot). Meta shows Rs 2,037.34 spent, 6,244 impressions, 5,303 reach and 101 link clicks for the India day so far. Meta's own lead count is 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices: 1,067.47 + 823.69 = 1,891.16 spend, matching the account total exactly, and 2,839 + 2,727 = 5,566 impressions, also matching. Both campaigns are ACTIVE, and month-to-date equals today because 1 Dec is the first day of the month."
+   "text": "Campaign slices: 884.12 + 1,153.22 = 2,037.34 spend, matching the account total exactly, and 3,063 + 3,181 = 6,244 impressions, also matching. Both campaigns are ACTIVE, and month-to-date equals today because 1 Dec is the first day of the month."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks are all clicks (69 + 83 = 152), while the account link clicks are 89, so the two figures are not the same measure."
+   "text": "Campaign clicks are all clicks (90 + 74 = 164), while the account link clicks are 101, so the two figures are not the same measure."
   },
   {
    "level": "warn",
-   "text": "CRM: 9 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC (India day 1 Dec), all from Meta ads (fbclid present on all nine), from nine different contacts. None is a test (names checked). The CRM count is the headline figure."
+   "text": "CRM: 9 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC (India day 1 Dec), all from Meta ads (fbclid present on all nine), from nine different contacts. None is a test (names and addresses checked). The CRM count is the headline figure."
   },
   {
    "level": "warn",
-   "text": "Bookings: two deals created 1 Dec in Appointment Booked (Laxmi Sangam and Ajit pal Singh). No deals created 1 Dec in Reschedule, Show up, No show up, or Won; the pipeline has no Payment done stage."
+   "text": "Bookings: two deals created 1 Dec in Appointment Booked (Laxmi Sangam and Ajit pal Singh). No deals created 1 Dec in Reschedule, Show up, No show up or Won; the pipeline has no Payment done stage."
   },
   {
    "level": "warn",
@@ -99,7 +99,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign pulls: the today slice (ACTIVE only) and the month-to-date slice (amount_spent > 0, all statuses, per data/raw_today/README.md) returned the same two campaigns, so no paused campaign with spend this month was missed."
+   "text": "Campaign pulls: the today slice (ACTIVE only) and the month-to-date slice (amount_spent > 0, all statuses) returned the same two campaigns, so no paused campaign with spend this month was missed."
   }
  ]
 }
