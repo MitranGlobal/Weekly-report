@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T07:10:00+05:30",
+ "generated_at": "2026-12-01T08:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 496.0,
-  "impressions": 1148.0,
-  "reach": 1029.0,
-  "link_clicks": 17.0,
+  "spend": 683.88,
+  "impressions": 1560.0,
+  "reach": 1404.0,
+  "link_clicks": 22.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-01",
-   "spend_today": 326.77,
-   "impressions_today": 696,
-   "clicks_today": 17,
-   "ctr_today": 2.44,
-   "spend_mtd": 326.77,
-   "impressions_mtd": 696,
-   "clicks_mtd": 17,
-   "ctr_mtd": 2.44
+   "spend_today": 433.95,
+   "impressions_today": 927,
+   "clicks_today": 21,
+   "ctr_today": 2.27,
+   "spend_mtd": 433.95,
+   "impressions_mtd": 927,
+   "clicks_mtd": 21,
+   "ctr_mtd": 2.27
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-01",
-   "spend_today": 169.23,
-   "impressions_today": 452,
-   "clicks_today": 16,
-   "ctr_today": 3.54,
-   "spend_mtd": 169.23,
-   "impressions_mtd": 452,
-   "clicks_mtd": 16,
-   "ctr_mtd": 3.54
+   "spend_today": 249.93,
+   "impressions_today": 633,
+   "clicks_today": 22,
+   "ctr_today": 3.48,
+   "spend_mtd": 249.93,
+   "impressions_mtd": 633,
+   "clicks_mtd": 22,
+   "ctr_mtd": 3.48
   }
  ],
  "crm": {
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 248.0,
+ "cost_per_lead": 341.94,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,19 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 07:10 IST on 1 Dec 2026, still early in the India day, so the figures are partial. Meta shows Rs 496.00 spent, 1,148 impressions, 1,029 reach and 17 link clicks so far today."
+   "text": "Run at about 08:10 IST on 1 Dec 2026, so the India day is partial. Meta shows Rs 683.88 spent, 1,560 impressions, 1,404 reach and 22 link clicks so far today. Meta's own lead count is 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices reconcile with the account total: 326.77 + 169.23 = 496.00 spend, and 696 + 452 = 1,148 impressions. This is the first day of the month, so month-to-date equals today."
+   "text": "Campaign slices reconcile with the account total: 249.93 + 433.95 = 683.88 spend, and 633 + 927 = 1,560 impressions. Both campaigns are ACTIVE. No paused campaign spent today, so none is listed. This is the first day of the month, so month-to-date equals today."
   },
   {
    "level": "warn",
-   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, both from Meta ads (fb-ad, fbclid present), from two different contacts. Neither is a test, so each is counted once. Meta's own lead count is 0 so far today, so the CRM is the headline figure."
+   "text": "Campaign clicks are all clicks (22 + 21 = 43), while the account link clicks are 22, so the two figures are not the same measure."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal dated 1 Dec in Appointment Booked, Reschedule, Show up, No show up, or Won. The 2.0 Vsl Pipeline has no Payment done stage and no Reschedule or Won deals. The platform gives only a date, not a time, so the 5 Appointment Booked deals dated 30 Nov are counted under 30 Nov. Any booking made between 00:00 and 05:30 IST on 1 Dec could sit under that date, so today's booking count may tick up on a later run."
+   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 30 Nov 18:30 UTC to 1 Dec 18:30 UTC, both from Meta ads (fb-ad, fbclid present), from two different contacts. Neither is a test, so each is counted once. The CRM count is the headline figure."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: no deal dated 1 Dec in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won (the 2.0 Vsl Pipeline has no Payment done stage). The platform gives only a date, not a time, so the 5 Appointment Booked deals dated 30 Nov are counted under 30 Nov. Any booking made between 00:00 and 05:30 IST on 1 Dec could sit under that date, so today's booking count may tick up on a later run."
   },
   {
    "level": "warn",
