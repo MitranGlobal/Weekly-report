@@ -1,12 +1,15 @@
 {
  "date": "2026-12-02",
- "pulled_at": "2026-12-02T03:12:00+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-02T04:08:36+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
  "meta": {
-  "spend": 125.5,
-  "impressions": 555,
-  "reach": 538,
+  "spend": 151.41,
+  "impressions": 619,
+  "reach": 584,
   "link_clicks": 9,
   "leads": 0,
   "purchases": 0
@@ -20,14 +23,17 @@
  },
  "ad_sync_stale_days": 6,
  "notes": [
-  "Run at about 03:12 IST on 2 Dec 2026 (fourth run of the India day). Meta shows Rs 125.50 spent, 555 impressions, 538 reach and 9 link clicks for 2 Dec so far. Meta's own lead count is 0.",
-  "Campaign slices: 98.53 + 26.97 = 125.50 spend and 505 + 50 = 555 impressions, both matching the account total exactly. Both campaigns are ACTIVE.",
-  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC so far (query returned 0 rows, count 0). Zero is expected this early in the India day, and no new submission has come in since the previous run.",
-  "Bookings: 0 CRM deals created 2 Dec. Pipeline 2.0 Vsl Pipeline checked: Appointment Booked (46 deals, newest created 1 Dec), Reschedule (0), Show up (23, newest 29 Nov), No show up (13, newest 23 Nov), Won (0). No deal created today in any booked stage. No test records to exclude.",
+  "Run at about 04:08 IST on 2 Dec 2026 (fifth run of the India day). Meta shows Rs 151.41 spent, 619 impressions, 584 reach and 9 link clicks for 2 Dec so far. Meta's own lead count is 0.",
+  "Campaign slices: 113.97 + 37.44 = 151.41 spend and 545 + 74 = 619 impressions, both matching the account total exactly. Both campaigns are ACTIVE. Campaign list = ACTIVE campaigns plus any with spend this month; the only two campaigns with spend in December are both ACTIVE, so no paused campaigns are in the list.",
+  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC so far (query returned 0 rows, count 0, has_more false). No submission has come in since the previous run.",
+  "Bookings: 0 CRM deals created 2 Dec IST. Pipeline 2.0 Vsl Pipeline checked: Appointment Booked (46 deals, newest created 1 Dec), Reschedule (0), Show up (23, newest 29 Nov), No show up (13, newest 23 Nov), Won (0); the pipeline has no Payment done stage. No deal created today in any booked stage. No test records to exclude.",
   "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'). Last Meta data is 26 Nov 2026, so the CRM's Meta data is 6 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page.",
-  "Campaign month-to-date check: 19Nov26 Rs 1,374.29 + 01Dec26 Rs 1,035.42 = Rs 2,409.71, which matches the account month-to-date (1 Dec Rs 2,284.20 + 2 Dec Rs 125.50 = Rs 2,409.70) to within one paisa-rounding difference of Rs 0.01."
+  "Campaign month-to-date check: 19Nov26 Rs 1,389.73 + 01Dec26 Rs 1,045.89 = Rs 2,435.62, against account month-to-date Rs 2,284.20 (1 Dec) + Rs 151.41 (2 Dec) = Rs 2,435.61; difference Rs 0.01 is rounding in Meta's per-campaign figures."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-02"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-02"
+ },
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -37,8 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 98.53, "impressions_today": 505, "clicks_today": 14, "ctr_today": 2.77,
-   "spend_mtd": 1374.29, "impressions_mtd": 4272, "clicks_mtd": 97, "ctr_mtd": 2.27
+   "spend_today": 113.97,
+   "impressions_today": 545,
+   "clicks_today": 14,
+   "ctr_today": 2.57,
+   "spend_mtd": 1389.73,
+   "impressions_mtd": 4312,
+   "clicks_mtd": 97,
+   "ctr_mtd": 2.25
   },
   {
    "id": "120252751248830412",
@@ -48,8 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 26.97, "impressions_today": 50, "clicks_today": 3, "ctr_today": 6.0,
-   "spend_mtd": 1035.42, "impressions_mtd": 3607, "clicks_mtd": 106, "ctr_mtd": 2.94
+   "spend_today": 37.44,
+   "impressions_today": 74,
+   "clicks_today": 3,
+   "ctr_today": 4.05,
+   "spend_mtd": 1045.89,
+   "impressions_mtd": 3631,
+   "clicks_mtd": 106,
+   "ctr_mtd": 2.92
   }
  ]
 }
