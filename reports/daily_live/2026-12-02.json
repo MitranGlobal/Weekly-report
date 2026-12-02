@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T07:12:00+05:30",
+ "generated_at": "2026-12-02T08:08:31+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 313.25,
-  "impressions": 1103.0,
-  "reach": 1008.0,
-  "link_clicks": 14.0,
+  "spend": 448.16,
+  "impressions": 1479.0,
+  "reach": 1382.0,
+  "link_clicks": 24.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 220.02,
-   "impressions_today": 848,
-   "clicks_today": 19,
-   "ctr_today": 2.24,
-   "spend_mtd": 1496.04,
-   "impressions_mtd": 4620,
-   "clicks_mtd": 102,
-   "ctr_mtd": 2.21
+   "spend_today": 310.07,
+   "impressions_today": 1086,
+   "clicks_today": 28,
+   "ctr_today": 2.58,
+   "spend_mtd": 1586.18,
+   "impressions_mtd": 4860,
+   "clicks_mtd": 111,
+   "ctr_mtd": 2.28
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 93.23,
-   "impressions_today": 255,
-   "clicks_today": 9,
-   "ctr_today": 3.53,
-   "spend_mtd": 1102.29,
-   "impressions_mtd": 3814,
-   "clicks_mtd": 112,
-   "ctr_mtd": 2.94
+   "spend_today": 140.91,
+   "impressions_today": 402,
+   "clicks_today": 18,
+   "ctr_today": 4.48,
+   "spend_mtd": 1150.01,
+   "impressions_mtd": 3963,
+   "clicks_mtd": 121,
+   "ctr_mtd": 3.05
   }
  ],
  "crm": {
@@ -75,23 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 07:12 IST on 2 Dec 2026. Meta shows Rs 313.25 spent, 1,103 impressions, 1,008 reach and 14 link clicks for 2 Dec so far. Meta's own lead count is 0 (field returned empty). Meta's purchase field is not supported at account level, so purchases is recorded as 0."
+   "text": "Run at about 08:08 IST on 2 Dec 2026 (hourly run). Meta account-level totals for 2 Dec so far: Rs 448.16 spent, 1,479 impressions, 1,382 reach, 24 link clicks. Meta's own lead count is empty (0). Meta's purchase field is not supported at account level, so purchases is recorded as 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices: 93.23 + 220.02 = 313.25 spend and 255 + 848 = 1,103 impressions, both matching the account total exactly. Both campaigns are ACTIVE."
+   "text": "Campaign slices (today): 140.91 + 310.07 = 450.98 spend vs account 448.16 (diff 2.82), and 402 + 1,086 = 1,488 impressions vs account 1,479 (diff 9). Likely Meta per-campaign rounding or timing between the calls. The account-level figures are the ones used for the totals."
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: campaign MTD sum 1,102.29 + 1,496.04 = 2,598.33 vs account MTD 2,284.20 (1 Dec, from the prior run) + 313.25 (2 Dec) = 2,597.45. Rs 0.88 difference, likely Meta per-campaign rounding or late spend adjustments. No paused campaign with spend this month appears in the MTD list."
+   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,150.01 + 1,586.18 = 2,736.19 vs the account-level total of 2,284.20 (1 Dec, from the monthly file) + 448.16 (2 Dec) = 2,732.36. Diff 3.83, same kind of Meta rounding or late adjustment. Both campaigns are ACTIVE; the MTD pull with amount_spent > 0 (no status filter) returned no paused campaign with spend this month."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (count 0, has_more false). A check with no upper bound also returns 0 submissions since 1 Dec 18:30 UTC, and the previous India day window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC) returns 10 rows for this form, so the query is working. Leads so far today are genuinely 0."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (count 0, has_more false). Checks: an unbounded query from 1 Dec 18:30 UTC also returns 0; the previous India day window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC) returns 10 rows for this form, so the query is working. Leads so far today are genuinely 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 2 Dec IST in Appointment Booked or any later stage. Newest Appointment Booked deal was created 1 Dec; Reschedule 0 deals; Show up newest created 29 Nov; No show up newest 23 Nov; the 2.0 Vsl Pipeline has no 'Payment done' stage; Won 0 deals. No test records to exclude."
+   "text": "Bookings: 0 CRM deals created 2 Dec IST in Appointment Booked or any later stage. The 60 newest deals (sorted by created_at desc) were all created 1 Dec or earlier; the newest two Appointment Booked deals (Laxmi Sangam, Ajit pal Singh) were created 1 Dec. The misspelled 'Appoitment Booked' duplicates are not counted, matching earlier runs."
   },
   {
    "level": "warn",
