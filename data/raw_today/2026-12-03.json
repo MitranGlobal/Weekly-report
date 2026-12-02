@@ -1,16 +1,16 @@
 {
  "date": "2026-12-03",
- "pulled_at": "2026-12-03T00:09:00+05:30",
+ "pulled_at": "2026-12-03T01:20:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0,
-  "impressions": 0,
-  "reach": 0,
-  "link_clicks": 0,
+  "spend": 91.25,
+  "impressions": 438,
+  "reach": 390,
+  "link_clicks": 7,
   "leads": 0,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 0,
  "notes": [
-  "Scheduled run at 00:09 IST on 3 Dec 2026, the first minutes of the India day, so zero figures are expected and valid. Meta account-level 'today' (timezone Asia/Kolkata): spend 0, impressions 0, reach 0, link_click null, lead null, so link_clicks and leads are 0 and purchases 0.",
-  "Campaign slices (today, ACTIVE): both ACTIVE campaigns (01Dec26 and 19Nov26) show 0 spend and 0 impressions today, matching the account total of 0. No paused campaign spent today.",
-  "Campaign MTD (1 Dec to 3 Dec, spend above 0): 19Nov26 Rs 2,298.87 and 01Dec26 Rs 2,032.58, total Rs 4,331.45. Account-level MTD for 1 Dec to 3 Dec from the saved snapshots is Rs 2,284.20 (1 Dec) + Rs 1,902.83 (2 Dec) + Rs 0 (3 Dec) = Rs 4,187.03. Diff Rs 144.42, the same kind of Meta late-adjustment gap seen in earlier runs. Campaign rows are shown as Meta reports them; the account total is what the headline spend uses.",
-  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), has_more false. Form id checked: the previous India day (1 Dec 18:30 UTC to 2 Dec 18:30 UTC) returns the 4 known Meta-ad submissions, so the query is working. Count is 0, dropped 0; sanity check 0 = 0 + 0.",
-  "Bookings: 0 CRM deals created 3 Dec IST. Newest created_at per stage: Appointment Booked 1 Dec (41 deals), Reschedule none, Show up 30 Nov, No show up 23 Nov, Won 3 Sep, Payment done 6 Sep (searched across all pipelines). None created today. Bookings are counted as Appointment Booked or any later stage, per RUNBOOK.",
+  "Hourly run at 01:20 IST on 3 Dec 2026, one hour into the India day. Meta account-level 'today' (timezone Asia/Kolkata): spend 91.25, impressions 438, reach 390, link_click 7, lead null (so leads 0, purchases 0).",
+  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), has_more false. Query check: the previous India day (1 Dec 18:30 UTC to 2 Dec 18:30 UTC) returns the 4 known Meta-ad submissions, so the query is working. Count 0, dropped 0; sanity check 0 = 0 + 0.",
+  "Bookings: 0 CRM deals created 3 Dec IST. Newest created_at per stage: Appointment Booked 1 Dec, Reschedule none, Show up 30 Nov, No show up 23 Nov, Payment done 6 Sep, Won 3 Sep. None created today.",
+  "Campaign slices (today, ACTIVE): both ACTIVE campaigns show spend today, Schedule | ADV | Video | 01Dec26 Rs 48.05 and Schedule | ADV | Video | 19Nov26 Rs 43.20, total Rs 91.25, which matches the account total for today.",
+  "Campaign MTD (1 Dec to 3 Dec, spend above 0): 19Nov26 Rs 2,343.92 and 01Dec26 Rs 2,082.31, total Rs 4,426.23. Account-level MTD from the saved snapshots is Rs 2,284.20 (1 Dec) + Rs 1,902.83 (2 Dec) + Rs 91.25 (3 Dec) = Rs 4,278.28. Diff Rs 147.95, the same kind of Meta late-adjustment gap seen in earlier runs. Campaign rows are shown as Meta reports them; the account total is what the headline spend uses.",
   "Ad sync: get_ad_connection_health reports 'ok', ad data up to 2 Dec 2026 (last successful sync 06:36 UTC on 2 Dec), so ad_sync_stale_days is 0."
  ],
  "campaigns_month_range": {
@@ -42,14 +42,14 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-02",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 2298.87,
-   "impressions_mtd": 7602,
-   "clicks_mtd": 182,
+   "last_active": "2026-12-03",
+   "spend_today": 43.2,
+   "impressions_today": 282,
+   "clicks_today": 7,
+   "ctr_today": 2.48,
+   "spend_mtd": 2343.92,
+   "impressions_mtd": 7895,
+   "clicks_mtd": 189,
    "ctr_mtd": 2.39
   },
   {
@@ -59,15 +59,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-30",
-   "last_active": "2026-12-02",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 2032.58,
-   "impressions_mtd": 6757,
-   "clicks_mtd": 214,
-   "ctr_mtd": 3.17
+   "last_active": "2026-12-03",
+   "spend_today": 48.05,
+   "impressions_today": 156,
+   "clicks_today": 5,
+   "ctr_today": 3.21,
+   "spend_mtd": 2082.31,
+   "impressions_mtd": 6929,
+   "clicks_mtd": 220,
+   "ctr_mtd": 3.18
   }
  ]
 }
