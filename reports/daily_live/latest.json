@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T15:09:10+05:30",
+ "generated_at": "2026-12-02T16:08:59+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1188.45,
-  "impressions": 3635.0,
-  "reach": 3249.0,
-  "link_clicks": 63.0,
+  "spend": 1320.18,
+  "impressions": 4132.0,
+  "reach": 3762.0,
+  "link_clicks": 73.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 632.31,
-   "impressions_today": 2065,
-   "clicks_today": 57,
-   "ctr_today": 2.76,
-   "spend_mtd": 1914.26,
-   "impressions_mtd": 5851,
-   "clicks_mtd": 140,
+   "spend_today": 666.73,
+   "impressions_today": 2204,
+   "clicks_today": 60,
+   "ctr_today": 2.72,
+   "spend_mtd": 1948.68,
+   "impressions_mtd": 5990,
+   "clicks_mtd": 143,
    "ctr_mtd": 2.39
   },
   {
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 556.14,
-   "impressions_today": 1570,
-   "clicks_today": 55,
-   "ctr_today": 3.5,
-   "spend_mtd": 1567.59,
-   "impressions_mtd": 5150,
-   "clicks_mtd": 158,
-   "ctr_mtd": 3.07
+   "spend_today": 653.45,
+   "impressions_today": 1928,
+   "clicks_today": 65,
+   "ctr_today": 3.37,
+   "spend_mtd": 1665.09,
+   "impressions_mtd": 5512,
+   "clicks_mtd": 168,
+   "ctr_mtd": 3.05
   }
  ],
  "crm": {
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 1188.45,
+ "cost_per_lead": 1320.18,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -71,15 +71,15 @@
  "flags": [
   {
    "level": "warn",
-   "text": "Hourly run at about 15:10 IST on 2 Dec 2026. Meta account-level totals for 2 Dec so far: Rs 1,188.45 spent, 3,635 impressions, 3,249 reach, 63 link clicks. Meta's own lead field is empty (0). Meta's purchase field is not returned at account level, so purchases is recorded as 0."
+   "text": "Hourly run at about 16:07 IST on 2 Dec 2026. Meta account-level totals for 2 Dec so far: Rs 1,320.18 spent, 4,132 impressions, 3,762 reach, 73 link clicks. Meta's own lead field is empty (0). Meta's purchase field is not returned at account level, so purchases is recorded as 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today, ACTIVE): 632.31 + 556.14 = 1,188.45 spend, exactly matching the account total; impressions 2,065 + 1,570 = 3,635, also matching."
+   "text": "Campaign slices (today, ACTIVE): 653.45 + 666.73 = 1,320.18 spend, exactly matching the account total; impressions 1,928 + 2,204 = 4,132, also matching."
   },
   {
    "level": "warn",
-   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,914.26 + 1,567.59 = 3,481.85 vs account-level 2,284.20 (1 Dec, from the monthly file) + 1,188.45 (2 Dec) = 3,472.65. Diff 9.20, the same kind of Meta late adjustment seen in earlier runs today. Both campaigns are ACTIVE; the MTD pull with amount_spent > 0 returned no paused campaign with spend this month."
+   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,665.09 + 1,948.68 = 3,613.77 vs account-level 2,284.20 (1 Dec) + 1,320.18 (2 Dec) = 3,604.38. Diff 9.39, the same kind of Meta late adjustment seen in earlier runs today. Both campaigns are ACTIVE; the MTD pull with amount_spent > 0 returned no paused campaign with spend this month."
   },
   {
    "level": "warn",
@@ -87,7 +87,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 2 Dec IST. Checked newest-first across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 23 Nov), Won (Sep), and Payment done (newest Sep). None created today."
+   "text": "Bookings: 0 CRM deals created 2 Dec IST. Checked newest-first across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 23 Nov), Payment done (newest 6 Sep) and Won (Sep). None created today."
   },
   {
    "level": "warn",
