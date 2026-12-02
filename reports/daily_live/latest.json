@@ -1,16 +1,16 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-02T23:09:39+05:30",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T00:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1902.83,
-  "impressions": 6343.0,
-  "reach": 5741.0,
-  "link_clicks": 108.0,
+  "spend": 0.0,
+  "impressions": 0.0,
+  "reach": 0.0,
+  "link_clicks": 0.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 925.99,
-   "impressions_today": 3379,
-   "clicks_today": 87,
-   "ctr_today": 2.57,
-   "spend_mtd": 2211.43,
-   "impressions_mtd": 7175,
-   "clicks_mtd": 170,
-   "ctr_mtd": 2.37
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2298.87,
+   "impressions_mtd": 7602,
+   "clicks_mtd": 182,
+   "ctr_mtd": 2.39
   },
   {
    "id": "120252751248830412",
@@ -40,58 +40,58 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 976.84,
-   "impressions_today": 2964,
-   "clicks_today": 103,
-   "ctr_today": 3.48,
-   "spend_mtd": 1990.44,
-   "impressions_mtd": 6550,
-   "clicks_mtd": 206,
-   "ctr_mtd": 3.15
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2032.58,
+   "impressions_mtd": 6757,
+   "clicks_mtd": 214,
+   "ctr_mtd": 3.17
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 4,
+  "form_fills_all": 0,
+  "form_fills_meta": 0,
+  "leads_meta_unique": 0,
   "bookings_created_today": 0
  },
- "final_lead_count": 4,
- "cost_per_lead": 475.7075,
+ "final_lead_count": 0,
+ "cost_per_lead": null,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 4,
-  "match": false,
-  "gap": -4.0,
+  "crm_leads_deduped": 0,
+  "match": true,
+  "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
  "flags": [
   {
    "level": "warn",
-   "text": "Scheduled run at about 23:10 IST on 2 Dec 2026, replacing the 22:10 snapshot. Meta account-level totals for 2 Dec so far: Rs 1,902.83 spent, 6,343 impressions, 5,741 reach, 108 link clicks. Meta's own lead field is null (0); omni_purchase null, so purchases recorded as 0."
+   "text": "Scheduled run at 00:09 IST on 3 Dec 2026, the first minutes of the India day, so zero figures are expected and valid. Meta account-level 'today' (timezone Asia/Kolkata): spend 0, impressions 0, reach 0, link_click null, lead null, so link_clicks and leads are 0 and purchases 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today, ACTIVE): 976.84 + 925.99 = 1,902.83 spend, exactly matching the account total; impressions 2,964 + 3,379 = 6,343, also matching. A second pull filtered to spend above 0 today returned the same two campaigns, so no paused campaign spent today."
+   "text": "Campaign slices (today, ACTIVE): both ACTIVE campaigns (01Dec26 and 19Nov26) show 0 spend and 0 impressions today, matching the account total of 0. No paused campaign spent today."
   },
   {
    "level": "warn",
-   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,990.44 + 2,211.43 = 4,201.87 vs account-level 2,284.20 (1 Dec) + 1,902.83 (2 Dec) = 4,187.03. Diff 14.84, the same small Meta late-adjustment pattern seen in earlier runs today."
+   "text": "Campaign MTD (1 Dec to 3 Dec, spend above 0): 19Nov26 Rs 2,298.87 and 01Dec26 Rs 2,032.58, total Rs 4,331.45. Account-level MTD for 1 Dec to 3 Dec from the saved snapshots is Rs 2,284.20 (1 Dec) + Rs 1,902.83 (2 Dec) + Rs 0 (3 Dec) = Rs 4,187.03. Diff Rs 144.42, the same kind of Meta late-adjustment gap seen in earlier runs. Campaign rows are shown as Meta reports them; the account total is what the headline spend uses."
   },
   {
    "level": "warn",
-   "text": "CRM: 4 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (08:50, 17:16, 18:05 and 19:34 IST on 2 Dec; no new submissions since the 22:10 snapshot). All 4 are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), none is a test (names checked: Shrutika Parulekar, Shyamal Daas, Meera, Anjali Luthra; emails are ordinary personal addresses), and each is a different contact. Count is 4, dropped 0; sanity check 4 = 4 + 0. has_more false, no further pages."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), has_more false. Form id checked: the previous India day (1 Dec 18:30 UTC to 2 Dec 18:30 UTC) returns the 4 known Meta-ad submissions, so the query is working. Count is 0, dropped 0; sanity check 0 = 0 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 2 Dec IST. Checked newest-first across Appointment Booked (41 deals, newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 23 Nov), Payment done (newest 6 Sep; no Payment done stage exists in the 2.0 Vsl Pipeline, so searched across all pipelines) and Won (newest 3 Sep). None created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 3 Dec IST. Newest created_at per stage: Appointment Booked 1 Dec (41 deals), Reschedule none, Show up 30 Nov, No show up 23 Nov, Won 3 Sep, Payment done 6 Sep (searched across all pipelines). None created today. Bookings are counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'ok' with Meta data up to 2 Dec 2026 (last successful sync 06:36 UTC today), so ad_sync_stale_days is 0."
+   "text": "Ad sync: get_ad_connection_health reports 'ok', ad data up to 2 Dec 2026 (last successful sync 06:36 UTC on 2 Dec), so ad_sync_stale_days is 0."
   }
  ]
 }
