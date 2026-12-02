@@ -7,7 +7,7 @@
  "currency": "INR",
  "lead_methodology": "crm_deduped",
  "bookings_available": true,
- "generated_at": "2026-12-02T13:39:54.531791+00:00",
+ "generated_at": "2026-12-02T14:39:23.708656+00:00",
  "notes": [
   "leads = CRM-deduped final count (Meta-ad visitors, tests removed, one contact counted once). meta_leads is Meta's own figure, kept only for reference \u2014 it undercounts, same as every other report in this repo.",
   "reach is intentionally not included: daily reach cannot be summed into a valid running total (it would double-count people reached on more than one day).",
@@ -39,22 +39,22 @@
   {
    "date": "2026-12-02",
    "day": {
-    "spend": 1554.59,
-    "impressions": 4960,
-    "link_clicks": 91,
+    "spend": 1637.44,
+    "impressions": 5169,
+    "link_clicks": 94,
     "meta_leads": 0,
-    "leads": 3,
+    "leads": 4,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 3838.79,
-    "impressions": 12283,
-    "link_clicks": 203,
+    "spend": 3921.64,
+    "impressions": 12492,
+    "link_clicks": 206,
     "meta_leads": 0,
-    "leads": 13,
+    "leads": 14,
     "bookings": 2,
-    "cost_per_lead": 295.29,
-    "cost_per_booking": 1919.39
+    "cost_per_lead": 280.12,
+    "cost_per_booking": 1960.82
    },
    "bookings_is_floor": false
   }
