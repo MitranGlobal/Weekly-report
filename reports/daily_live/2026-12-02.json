@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T08:08:31+05:30",
+ "generated_at": "2026-12-02T09:08:38+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 448.16,
-  "impressions": 1479.0,
-  "reach": 1382.0,
-  "link_clicks": 24.0,
+  "spend": 562.91,
+  "impressions": 1848.0,
+  "reach": 1737.0,
+  "link_clicks": 32.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 310.07,
-   "impressions_today": 1086,
-   "clicks_today": 28,
-   "ctr_today": 2.58,
-   "spend_mtd": 1586.18,
-   "impressions_mtd": 4860,
-   "clicks_mtd": 111,
-   "ctr_mtd": 2.28
+   "spend_today": 366.85,
+   "impressions_today": 1281,
+   "clicks_today": 34,
+   "ctr_today": 2.65,
+   "spend_mtd": 1642.96,
+   "impressions_mtd": 5055,
+   "clicks_mtd": 117,
+   "ctr_mtd": 2.31
   },
   {
    "id": "120252751248830412",
@@ -40,31 +40,31 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 140.91,
-   "impressions_today": 402,
-   "clicks_today": 18,
-   "ctr_today": 4.48,
-   "spend_mtd": 1150.01,
-   "impressions_mtd": 3963,
-   "clicks_mtd": 121,
-   "ctr_mtd": 3.05
+   "spend_today": 196.06,
+   "impressions_today": 567,
+   "clicks_today": 22,
+   "ctr_today": 3.88,
+   "spend_mtd": 1206.6,
+   "impressions_mtd": 4136,
+   "clicks_mtd": 125,
+   "ctr_mtd": 3.02
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 0,
-  "form_fills_meta": 0,
-  "leads_meta_unique": 0,
+  "form_fills_all": 1,
+  "form_fills_meta": 1,
+  "leads_meta_unique": 1,
   "bookings_created_today": 0
  },
- "final_lead_count": 0,
- "cost_per_lead": null,
+ "final_lead_count": 1,
+ "cost_per_lead": 562.91,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 0,
-  "match": true,
-  "gap": 0.0,
+  "crm_leads_deduped": 1,
+  "match": false,
+  "gap": -1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -75,23 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at about 08:08 IST on 2 Dec 2026 (hourly run). Meta account-level totals for 2 Dec so far: Rs 448.16 spent, 1,479 impressions, 1,382 reach, 24 link clicks. Meta's own lead count is empty (0). Meta's purchase field is not supported at account level, so purchases is recorded as 0."
+   "text": "Run at about 09:08 IST on 2 Dec 2026 (hourly run). Meta account-level totals for 2 Dec so far: Rs 562.91 spent, 1,848 impressions, 1,737 reach, 32 link clicks. Meta's own lead field is empty (0). Meta's purchase field is not supported at account level, so purchases is recorded as 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today): 140.91 + 310.07 = 450.98 spend vs account 448.16 (diff 2.82), and 402 + 1,086 = 1,488 impressions vs account 1,479 (diff 9). Likely Meta per-campaign rounding or timing between the calls. The account-level figures are the ones used for the totals."
+   "text": "Campaign slices (today): 196.06 + 366.85 = 562.91 spend and 567 + 1,281 = 1,848 impressions, matching the account totals exactly."
   },
   {
    "level": "warn",
-   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,150.01 + 1,586.18 = 2,736.19 vs the account-level total of 2,284.20 (1 Dec, from the monthly file) + 448.16 (2 Dec) = 2,732.36. Diff 3.83, same kind of Meta rounding or late adjustment. Both campaigns are ACTIVE; the MTD pull with amount_spent > 0 (no status filter) returned no paused campaign with spend this month."
+   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,206.60 + 1,642.96 = 2,849.56 vs the account-level total of 2,284.20 (1 Dec, from the monthly file) + 562.91 (2 Dec) = 2,847.11. Diff 2.45, same kind of Meta rounding or late adjustment. Both campaigns are ACTIVE; the MTD pull with amount_spent > 0 (no status filter) returned no paused campaign with spend this month."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (count 0, has_more false). Checks: an unbounded query from 1 Dec 18:30 UTC also returns 0; the previous India day window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC) returns 10 rows for this form, so the query is working. Leads so far today are genuinely 0."
+   "text": "CRM: 1 'Condtioning Lead 2.0' submission in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (count 1, has_more false). It is a Meta-ad visitor (has_fbclid true, utm_source fb-ad) and not a test, so it is the one counted lead."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 2 Dec IST in Appointment Booked or any later stage. The 60 newest deals (sorted by created_at desc) were all created 1 Dec or earlier; the newest two Appointment Booked deals (Laxmi Sangam, Ajit pal Singh) were created 1 Dec. The misspelled 'Appoitment Booked' duplicates are not counted, matching earlier runs."
+   "text": "Bookings: 0 CRM deals created 2 Dec IST in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. The newest deal in each stage was created 1 Dec or earlier. The 2.0 Vsl Pipeline has no Payment done stage."
   },
   {
    "level": "warn",
