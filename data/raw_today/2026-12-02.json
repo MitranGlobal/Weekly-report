@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "pulled_at": "2026-12-02T05:15:00+05:30",
+ "pulled_at": "2026-12-02T06:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 170.41,
-  "impressions": 696,
-  "reach": 658,
-  "link_clicks": 9,
+  "spend": 225.84,
+  "impressions": 861,
+  "reach": 801,
+  "link_clicks": 10,
   "leads": 0,
   "purchases": 0
  },
@@ -23,10 +23,11 @@
  },
  "ad_sync_stale_days": 6,
  "notes": [
-  "Run at about 05:15 IST on 2 Dec 2026 (first run of the India day in this batch). Meta shows Rs 170.41 spent, 696 impressions, 658 reach and 9 link clicks for 2 Dec so far. Meta's own lead count is 0 (field returned empty).",
-  "Campaign slices: 44.65 + 125.76 = 170.41 spend and 112 + 584 = 696 impressions, both matching the account total exactly. Both campaigns are ACTIVE. Campaign list = ACTIVE campaigns only (this run's rule); the December month-to-date sum of the two campaigns (1,401.52 + 1,053.10 = 2,454.62) matches account month-to-date (2,284.20 for 1 Dec + 170.41 for 2 Dec = 2,454.61), a Rs 0.01 difference from Meta's per-campaign rounding, so no spend was missed from paused campaigns.",
-  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (count 0, has_more false). Unfiltered check across all forms in the same window also returned 0. Sanity check on the query itself: the previous India day's window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC) returns rows for this form, so the query is working.",
-  "Bookings: 0 CRM deals created 2 Dec IST in Appointment Booked or any later stage. Appointment Booked newest created 1 Dec; Reschedule 0 deals; Show up newest 29 Nov; No show up newest 23 Nov; Won and Payment done newest were created in Aug/Sep. No test records to exclude.",
+  "Run at about 06:10 IST on 2 Dec 2026. Meta shows Rs 225.84 spent, 861 impressions, 801 reach and 10 link clicks for 2 Dec so far. Meta's own lead count is 0 (field returned empty). Meta's purchase field is not supported at account level, so purchases is recorded as 0.",
+  "Campaign slices: 61.60 + 164.24 = 225.84 spend and 172 + 689 = 861 impressions, both matching the account total exactly. Both campaigns are ACTIVE.",
+  "Month-to-date check: campaign MTD sum 1,070.05 + 1,440.22 = 2,510.27 vs account MTD 2,284.20 (1 Dec, from the prior run) + 225.84 (2 Dec) = 2,510.04. Rs 0.23 difference, likely Meta per-campaign rounding or late spend adjustments. No paused campaign with spend this month appears in the MTD list.",
+  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (count 0, has_more false). Sanity check on the query: the previous India day window (30 Nov 18:30 UTC to 1 Dec 18:30 UTC) returns rows for this form, so the query is working. Leads so far today are genuinely 0.",
+  "Bookings: 0 CRM deals created 2 Dec IST in Appointment Booked or any later stage (Reschedule 0 deals; Show up newest created 29 Nov; No show up newest 19 Nov; Payment done newest created 6 Sep; Won customers newest created 3 Sep). Newest Appointment Booked deal was created 1 Dec. No test records to exclude.",
   "Ad sync: get_ad_connection_health reports 'degraded' (reason 'stale'). Last Meta data is 26 Nov 2026, so the CRM's Meta data is 6 days behind. Leads and bookings are still live from the CRM; the warning shows on the home page."
  ],
  "campaigns_month_range": {
@@ -42,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 125.76,
-   "impressions_today": 584,
+   "spend_today": 164.24,
+   "impressions_today": 689,
    "clicks_today": 14,
-   "ctr_today": 2.4,
-   "spend_mtd": 1401.52,
-   "impressions_mtd": 4351,
+   "ctr_today": 2.03,
+   "spend_mtd": 1440.22,
+   "impressions_mtd": 4459,
    "clicks_mtd": 97,
-   "ctr_mtd": 2.23
+   "ctr_mtd": 2.18
   },
   {
    "id": "120252751248830412",
@@ -59,14 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 44.65,
-   "impressions_today": 112,
-   "clicks_today": 4,
-   "ctr_today": 3.57,
-   "spend_mtd": 1053.1,
-   "impressions_mtd": 3669,
-   "clicks_mtd": 107,
-   "ctr_mtd": 2.92
+   "spend_today": 61.6,
+   "impressions_today": 172,
+   "clicks_today": 5,
+   "ctr_today": 2.91,
+   "spend_mtd": 1070.05,
+   "impressions_mtd": 3729,
+   "clicks_mtd": 108,
+   "ctr_mtd": 2.90
   }
  ]
 }
