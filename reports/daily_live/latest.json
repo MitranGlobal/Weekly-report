@@ -1,16 +1,16 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T22:10:00+05:30",
+ "generated_at": "2026-12-02T23:09:39+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1768.67,
-  "impressions": 5764.0,
-  "reach": 5294.0,
-  "link_clicks": 102.0,
+  "spend": 1902.83,
+  "impressions": 6343.0,
+  "reach": 5741.0,
+  "link_clicks": 108.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-02",
-   "spend_today": 850.98,
-   "impressions_today": 3018,
-   "clicks_today": 78,
-   "ctr_today": 2.58,
-   "spend_mtd": 2136.25,
-   "impressions_mtd": 6813,
-   "clicks_mtd": 161,
-   "ctr_mtd": 2.36
+   "spend_today": 925.99,
+   "impressions_today": 3379,
+   "clicks_today": 87,
+   "ctr_today": 2.57,
+   "spend_mtd": 2211.43,
+   "impressions_mtd": 7175,
+   "clicks_mtd": 170,
+   "ctr_mtd": 2.37
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-02",
-   "spend_today": 917.69,
-   "impressions_today": 2746,
-   "clicks_today": 97,
-   "ctr_today": 3.53,
-   "spend_mtd": 1931.29,
-   "impressions_mtd": 6332,
-   "clicks_mtd": 200,
-   "ctr_mtd": 3.16
+   "spend_today": 976.84,
+   "impressions_today": 2964,
+   "clicks_today": 103,
+   "ctr_today": 3.48,
+   "spend_mtd": 1990.44,
+   "impressions_mtd": 6550,
+   "clicks_mtd": 206,
+   "ctr_mtd": 3.15
   }
  ],
  "crm": {
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 4,
- "cost_per_lead": 442.1675,
+ "cost_per_lead": 475.7075,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -71,23 +71,23 @@
  "flags": [
   {
    "level": "warn",
-   "text": "Scheduled run at about 22:10 IST on 2 Dec 2026, replacing the 21:09 snapshot. Meta account-level totals for 2 Dec so far: Rs 1,768.67 spent, 5,764 impressions, 5,294 reach, 102 link clicks. Meta's own lead field is null (0); omni_purchase null, so purchases recorded as 0."
+   "text": "Scheduled run at about 23:10 IST on 2 Dec 2026, replacing the 22:10 snapshot. Meta account-level totals for 2 Dec so far: Rs 1,902.83 spent, 6,343 impressions, 5,741 reach, 108 link clicks. Meta's own lead field is null (0); omni_purchase null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today, ACTIVE): 917.69 + 850.98 = 1,768.67 spend, exactly matching the account total; impressions 2,746 + 3,018 = 5,764, also matching."
+   "text": "Campaign slices (today, ACTIVE): 976.84 + 925.99 = 1,902.83 spend, exactly matching the account total; impressions 2,964 + 3,379 = 6,343, also matching. A second pull filtered to spend above 0 today returned the same two campaigns, so no paused campaign spent today."
   },
   {
    "level": "warn",
-   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,931.29 + 2,136.25 = 4,067.54 vs account-level 2,284.20 (1 Dec) + 1,768.67 (2 Dec) = 4,052.87. Diff 14.67, the same Meta late-adjustment pattern seen in the earlier runs today. Only these two campaigns have spent this month, both ACTIVE."
+   "text": "Campaign MTD check (1 Dec to 2 Dec): campaign MTD spend 1,990.44 + 2,211.43 = 4,201.87 vs account-level 2,284.20 (1 Dec) + 1,902.83 (2 Dec) = 4,187.03. Diff 14.84, the same small Meta late-adjustment pattern seen in earlier runs today."
   },
   {
    "level": "warn",
-   "text": "CRM: 4 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (08:50, 17:16, 18:05 and 19:34 IST on 2 Dec; no new submissions since the 21:09 snapshot). All 4 are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), none is a test (names checked: Shrutika Parulekar, Shyamal Daas, Meera, Anjali Luthra), and each is a different contact. Count is 4, dropped 0; sanity check 4 = 4 + 0. has_more false, no further pages."
+   "text": "CRM: 4 'Condtioning Lead 2.0' submissions in the window 1 Dec 18:30 UTC to 2 Dec 18:30 UTC (08:50, 17:16, 18:05 and 19:34 IST on 2 Dec; no new submissions since the 22:10 snapshot). All 4 are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), none is a test (names checked: Shrutika Parulekar, Shyamal Daas, Meera, Anjali Luthra; emails are ordinary personal addresses), and each is a different contact. Count is 4, dropped 0; sanity check 4 = 4 + 0. has_more false, no further pages."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 2 Dec IST. Checked newest-first across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 23 Nov), Payment done (newest 6 Sep) and Won (newest 3 Sep). None created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 2 Dec IST. Checked newest-first across Appointment Booked (41 deals, newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 23 Nov), Payment done (newest 6 Sep; no Payment done stage exists in the 2.0 Vsl Pipeline, so searched across all pipelines) and Won (newest 3 Sep). None created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
