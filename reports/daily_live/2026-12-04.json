@@ -1,15 +1,15 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T04:10:00+05:30",
+ "generated_at": "2026-12-04T05:08:51+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 20.55,
-  "impressions": 91.0,
-  "reach": 90.0,
+  "spend": 22.71,
+  "impressions": 97.0,
+  "reach": 96.0,
   "link_clicks": 0.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 20.55,
-   "impressions_today": 91,
+   "spend_today": 22.71,
+   "impressions_today": 97,
    "clicks_today": 0,
    "ctr_today": 0.0,
-   "spend_mtd": 3066.72,
-   "impressions_mtd": 10538,
+   "spend_mtd": 3068.88,
+   "impressions_mtd": 10544,
    "clicks_mtd": 267,
    "ctr_mtd": 2.53
   },
@@ -75,27 +75,27 @@
   },
   {
    "level": "warn",
-   "text": "Hourly run at 04:10 IST on 4 Dec 2026, replacing the 03:12 snapshot. Meta account totals for 4 Dec so far: Rs 20.55 spent, 91 impressions, 90 reach, 0 link clicks. Meta's own lead and purchase fields are null (0)."
+   "text": "Hourly run at 2026-12-04T05:08:51+05:30. Meta account totals for 4 Dec so far: Rs 22.71 spent, 97 impressions, 96 reach, 0 link clicks; Meta's own lead and purchase fields are 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today): only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 20.55 and 91 impressions, matching the account total exactly. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it is included because it has month-to-date spend."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Form-filtered and unfiltered queries both return 0. Sanity check 0 = 0 + 0. Method check: the same query for 2 Dec IST returns 9, matching the Dec 3 row in the monthly file."
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: campaign totals 3,066.72 (19Nov26) + 2,451.19 (01Dec26) = 5,517.91, matching the account's day-by-day Meta totals for 1–4 Dec (2,303.10 + 2,051.28 + 1,142.98 + 20.55 = 5,517.91). The 1–3 Dec figures were re-pulled this run because they had moved since the 23:00 snapshots."
+   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked newest-first across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 19-29 Nov range), Payment done (none created today) and Won (none created today). Counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (4 Dec IST so far). has_more false. Sanity check 0 = 0 + 0."
+   "text": "Ad sync: get_ad_connection_health reports 'ok' (Meta connected), but its ad data runs only to 2 Dec 2026, so ad_sync_stale_days is 2. Leads and bookings are still live; the CRM's own cost-per-lead may lag."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked newest-first across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 29 Nov) and Won (none) in the 2.0 Vsl Pipeline. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 22.71 and 97 impressions, matching the account total exactly. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it is included because it has month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'ok' (Meta connected), but its ad data runs only to 2 Dec 2026, two days before this run, so ad_sync_stale_days is 2. Leads and bookings are still live; the CRM's own cost-per-lead may lag."
+   "text": "Month-to-date check: campaign totals 3,068.88 (19Nov26) + 2,451.19 (01Dec26) = 5,520.07, matching the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,142.98 + 22.71 = 5,520.07)."
   }
  ]
 }
