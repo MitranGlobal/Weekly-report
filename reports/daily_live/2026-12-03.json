@@ -1,16 +1,16 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T05:10:00+05:30",
+ "generated_at": "2026-12-03T06:10:41+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 207.67,
-  "impressions": 897.0,
-  "reach": 858.0,
-  "link_clicks": 18.0,
+  "spend": 251.11,
+  "impressions": 1018.0,
+  "reach": 958.0,
+  "link_clicks": 21.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-03",
-   "spend_today": 88.31,
-   "impressions_today": 485,
-   "clicks_today": 15,
-   "ctr_today": 3.09,
-   "spend_mtd": 2389.28,
-   "impressions_mtd": 8099,
-   "clicks_mtd": 197,
-   "ctr_mtd": 2.43
+   "spend_today": 97.57,
+   "impressions_today": 534,
+   "clicks_today": 16,
+   "ctr_today": 3.0,
+   "spend_mtd": 2401.17,
+   "impressions_mtd": 8152,
+   "clicks_mtd": 199,
+   "ctr_mtd": 2.44
   },
   {
    "id": "120252751248830412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-03",
-   "spend_today": 119.73,
-   "impressions_today": 414,
-   "clicks_today": 14,
-   "ctr_today": 3.38,
-   "spend_mtd": 2154.19,
-   "impressions_mtd": 7192,
-   "clicks_mtd": 230,
-   "ctr_mtd": 3.2
+   "spend_today": 153.54,
+   "impressions_today": 484,
+   "clicks_today": 17,
+   "ctr_today": 3.51,
+   "spend_mtd": 2189.88,
+   "impressions_mtd": 7268,
+   "clicks_mtd": 233,
+   "ctr_mtd": 3.21
   }
  ],
  "crm": {
@@ -71,27 +71,27 @@
  "flags": [
   {
    "level": "warn",
-   "text": "Scheduled run at 05:10 IST on 3 Dec 2026, about 5 hours into the India day. Meta account-level totals for 3 Dec so far: Rs 207.67 spent, 897 impressions, 858 reach, 18 link clicks. Meta's own lead field is null (0); omni_purchase null, so purchases recorded as 0."
+   "text": "Scheduled run on 3 Dec 2026 IST, mid-morning. Meta account-level totals for 3 Dec so far: Rs 251.11 spent, 1,018 impressions, 958 reach, 21 link clicks. Meta's own lead field is null (0); purchase field unsupported at this level, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today, ACTIVE): 119.73 + 88.31 = 208.04 spend vs account 207.67 (diff 0.37, Meta late-adjustment pattern); impressions 414 + 485 = 899 vs account 897. Both campaigns are ACTIVE; no paused campaign shows spend in the month-to-date list beyond these two."
+   "text": "Campaign slices (today, ACTIVE): 153.54 + 97.57 = 251.11 spend, matching the account total exactly; impressions 484 + 534 = 1,018, matching the account total."
   },
   {
    "level": "warn",
-   "text": "Campaign MTD (1 Dec to 3 Dec, spend > 0): 19Nov26 2389.28 + 01Dec26 2154.19 = 4543.47 by campaign."
+   "text": "Campaign MTD (1 Dec to 3 Dec, spend > 0): 19Nov26 2401.17 + 01Dec26 2189.88 = 4591.05 by campaign, against an account-level month total of about 4438 (Dec 1 2284.20 + Dec 2 1902.83 + today 251.11 = 4438.14). The campaign-level MTD runs about 153 above the account total, the same kind of gap the 05:10 run recorded; left as Meta returned it, not adjusted."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), has_more false. Sanity check 0 = 0 + 0."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), with no form filter also 0 in that window, so the form is not the cause. Sanity check 0 = 0 + 0. The CRM connector returned a 502 on the first attempts this run and connected on a later attempt; all CRM figures here come from the successful pulls."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 3 Dec IST. Newest created_at per stage: Appointment Booked 1 Dec (41 deals), Show up 30 Nov (28), No show up 23 Nov (13), Reschedule none, Payment done newest 6 Sep (6 deals, none today), Won newest 3 Sep (2 deals). Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 3 Dec IST. Newest created_at per stage: Appointment Booked 1 Dec (41 deals), Show up 30 Nov (37), No show up 23 Nov (13), Reschedule none, Payment done newest 6 Sep (6 deals), Won newest 3 Sep (2 deals). Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'ok' with Meta data up to 2 Dec 2026 (last successful sync 06:36 UTC on 2 Dec), so ad_sync_stale_days is 0."
+   "text": "Ad sync: get_ad_connection_health reports 'ok' with Meta data up to 2 Dec 2026, so ad_sync_stale_days is 0 (one day behind, not more than one)."
   }
  ]
 }
