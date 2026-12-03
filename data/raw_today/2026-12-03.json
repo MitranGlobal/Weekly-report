@@ -1,16 +1,16 @@
 {
  "date": "2026-12-03",
- "pulled_at": "2026-12-03T19:12:00+05:30",
+ "pulled_at": "2026-12-03T20:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 981.61,
-  "impressions": 3256,
-  "reach": 2992,
-  "link_clicks": 72,
+  "spend": 1006.71,
+  "impressions": 3372,
+  "reach": 3092,
+  "link_clicks": 73,
   "leads": 0,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 0,
  "notes": [
-  "Hourly run at 19:12 IST on 3 Dec 2026, replacing the 18:09 snapshot. Meta account-level totals for 3 Dec so far: Rs 981.61 spent, 3,256 impressions, 2,992 reach, 72 link clicks. Meta's own lead and purchase fields are null (0).",
-  "Campaign slices (today): 578.90 + 402.71 = 981.61 spend, exactly matching the account total; impressions 2,168 + 1,088 = 3,256, also matching. 'Schedule | ADV | Video | 19Nov26' is ACTIVE. 'Schedule | ADV | Video | 01Dec26' is PAUSED (paused since about 11:32 IST today, spent 402.71 today).",
-  "Campaign MTD (1 Dec to 3 Dec): 2,889.83 + 2,443.82 = 5,333.65 spend by campaign, against an account-level month total of 5,168.64 (Dec 1 2,284.20 + Dec 2 1,902.83 + today 981.61). The campaign figures run about 165 above the account figure, the same Meta late-adjustment difference recorded in earlier runs; left as Meta returned it. MTD impressions by campaign 17,704 against account-level 16,922 (difference 782, same cause).",
-  "CRM: 7 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), unchanged from the 18:09 run. All 7 have has_fbclid true and utm_source fb-ad, none are tests, and each has a distinct contact_id. Repeat check: the 7 contacts were compared against all submissions from 30 Nov 18:30 UTC to 2 Dec 18:30 UTC (1 and 2 Dec IST, 14 rows) and none appeared there, so the once-per-month rule adds no repeats. Sanity check 7 = 7 + 0. has_more false.",
-  "Bookings: 0 CRM deals created 3 Dec IST. Checked newest-first in the 2.0 Vsl Pipeline: Appointment Booked (40 deals, newest created 1 Dec), Reschedule (none), Show up (28, newest 30 Nov), No show up (14, newest 29 Nov). Won (2 deals, both created Aug/Sep) and Payment done (6 deals, created Aug/Sep; the 'Test' record excluded) across all pipelines. None created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK.",
+  "Hourly run at 20:12 IST on 3 Dec 2026, replacing the 19:12 snapshot. Meta account-level totals for 3 Dec so far: Rs 1,006.71 spent, 3,372 impressions, 3,092 reach, 73 link clicks. Meta's own lead and purchase fields are null (0).",
+  "Campaign slices (today): 603.34 + 403.37 = 1,006.71 spend, exactly matching the account total; impressions 2,279 + 1,093 = 3,372, also matching. 'Schedule | ADV | Video | 19Nov26' is ACTIVE. 'Schedule | ADV | Video | 01Dec26' is PAUSED (paused since about 11:32 IST today, spent 403.37 today). A second pull filtered to spend above 0 today returned these two campaigns only.",
+  "Campaign MTD (1 Dec to 3 Dec): 2,914.49 + 2,444.48 = 5,358.97 spend by campaign, against an account-level month total of 5,193.74 (Dec 1 2,284.20 + Dec 2 1,902.83 + today 1,006.71). The campaign figures run about 165 above the account figure, the same Meta late-adjustment difference recorded in earlier runs; left as Meta returned it. MTD impressions by campaign 17,822 against account-level 17,038 (difference 784, same cause).",
+  "CRM: 7 'Condtioning Lead 2.0' submissions in the window 2 Dec 18:30 UTC to 3 Dec 18:30 UTC (3 Dec IST so far), unchanged from the 19:12 run. All 7 have has_fbclid true and utm_source fb-ad, none are tests, and each has a distinct contact_id. Repeat check carried over from the earlier run: none of the 7 appeared in submissions from 30 Nov 18:30 UTC to 2 Dec 18:30 UTC, so the once-per-month rule adds no repeats. Sanity check 7 = 7 + 0. has_more false.",
+  "Bookings: 0 CRM deals created 3 Dec IST. Checked newest-first in the 2.0 Vsl Pipeline: Appointment Booked (40 deals, newest created 1 Dec), Reschedule (none), Show up (28, newest 30 Nov), No show up (14, newest 29 Nov). Won (2 deals, created Aug/Sep) and Payment done (6 deals, created Aug/Sep) across all pipelines. None created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK.",
   "Ad sync: get_ad_connection_health reports 'ok' with Meta data up to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), one day old and within the 48-hour window, so ad_sync_stale_days is 0."
  ],
  "campaigns_month_range": {
@@ -43,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-03",
-   "spend_today": 578.9,
-   "impressions_today": 2168,
-   "clicks_today": 69,
-   "ctr_today": 3.18,
-   "spend_mtd": 2889.83,
-   "impressions_mtd": 9808,
-   "clicks_mtd": 252,
-   "ctr_mtd": 2.57
+   "spend_today": 603.34,
+   "impressions_today": 2279,
+   "clicks_today": 71,
+   "ctr_today": 3.12,
+   "spend_mtd": 2914.49,
+   "impressions_mtd": 9921,
+   "clicks_mtd": 254,
+   "ctr_mtd": 2.56
   },
   {
    "id": "120252751248830412",
@@ -60,12 +60,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-03",
-   "spend_today": 402.71,
-   "impressions_today": 1088,
+   "spend_today": 403.37,
+   "impressions_today": 1093,
    "clicks_today": 35,
-   "ctr_today": 3.22,
-   "spend_mtd": 2443.82,
-   "impressions_mtd": 7896,
+   "ctr_today": 3.2,
+   "spend_mtd": 2444.48,
+   "impressions_mtd": 7901,
    "clicks_mtd": 252,
    "ctr_mtd": 3.19
   }
