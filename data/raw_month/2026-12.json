@@ -45,12 +45,12 @@
     {
       "date": "2026-12-04",
       "meta": {
-        "spend": 193.93,
-        "impressions": 457,
-        "link_clicks": 7,
+        "spend": 220.59,
+        "impressions": 515,
+        "link_clicks": 9,
         "leads": 0
       },
-      "crm_leads_deduped": 1,
+      "crm_leads_deduped": 2,
       "bookings": 0
     }
   ]

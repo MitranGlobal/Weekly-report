@@ -1,25 +1,25 @@
 {
  "date": "2026-12-04",
- "pulled_at": "2026-12-04T12:09:34+05:30",
+ "pulled_at": "2026-12-04T13:08:41+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 193.93, "impressions": 457, "reach": 450, "link_clicks": 7, "leads": 0, "purchases": 0},
+ "meta": {"spend": 220.59, "impressions": 515, "reach": 500, "link_clicks": 9, "leads": 0, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 1,
-  "form_fills_meta": 1,
-  "leads_meta_unique": 1,
+  "form_fills_all": 2,
+  "form_fills_meta": 2,
+  "leads_meta_unique": 2,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 2,
  "notes": [
-  "Run at 2026-12-04T12:09:34+05:30 (scheduled hourly run). Meta account totals for 4 Dec so far: Rs 193.93 spent, 457 impressions, 450 reach, 7 link clicks; Meta's own lead and purchase fields are 0.",
-  "CRM: 1 'Condtioning Lead 2.0' submission in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). It is a Meta-ad visitor (fb-ad, has_fbclid), not a test (name and email checked), and a new contact (first touch 4 Dec 01:39 UTC), so it is kept. Sanity check 1 = 1 + 0.",
-  "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (36 deals, newest created 1 Dec), Reschedule (none), Show up (29 deals, newest 30 Nov), No show up (17 deals, newest 30 Nov), Payment done (stage not in this pipeline), Won (none). The first No show up read returned a gateway error and was retried successfully. Counted as Appointment Booked or any later stage, per RUNBOOK.",
-  "Ad sync: get_ad_connection_health reports Meta connected but state 'degraded', with last_report_date 2 Dec 2026, so ad_sync_stale_days is 2. The Meta numbers above were pulled directly and run to 4 Dec. Leads and bookings are still live; the CRM's own cost-per-lead may lag.",
-  "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 193.93 and 457 impressions, matching the account total exactly. Per this run's instructions, paused campaigns with no spend today are omitted. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so it is left out of this list.",
-  "Campaign clicks (10 today) include all clicks; the account's link_clicks (7) counts link clicks only, so the two figures differ by design.",
-  "Month-to-date check: 19Nov26 campaign spend MTD 3,242.13 vs the account's day-by-day Meta totals 1-4 Dec (2,303.10 + 2,051.28 + 1,144.29 + 193.93 = 5,692.60 incl. 01Dec26 campaign spend 2,451.19 + 3,242.13 = 5,693.32). Difference Rs 0.72, within a rupee, from Meta's own rounding between pulls."
+  "Run at 2026-12-04T13:08:41+05:30 (scheduled hourly run). Meta account totals for 4 Dec so far: Rs 220.59 spent, 515 impressions, 500 reach, 9 link clicks; Meta's own lead and purchase fields are 0.",
+  "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Both are Meta-ad visitors (fb-ad, has_fbclid), neither is a test (name and email checked), and both are new contacts (first touch 4 Dec 01:39 UTC and 4 Dec 07:24 UTC), so both are kept. Sanity check 2 = 2 + 0.",
+  "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (36 deals, newest created 1 Dec), Reschedule (none), Show up (29 deals, newest 30 Nov), No show up (17 deals, newest 30 Nov), Won (none). Counted as Appointment Booked or any later stage, per RUNBOOK.",
+  "Ad sync: get_ad_connection_health reports Meta connected but state 'degraded', with last_report_date 2 Dec 2026 (ad data up to 2 Dec), so ad_sync_stale_days is 2. The Meta numbers above were pulled directly and run to 4 Dec. Leads and bookings are still live; the CRM's own cost-per-lead may lag.",
+  "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 220.59 and 515 impressions, matching the account total exactly. Per this run's instructions, paused campaigns with no spend today are omitted, so 'Schedule | ADV | Video | 01Dec26' (PAUSED, Rs 2,451.19 spent earlier this month) is left out of this list.",
+  "Campaign clicks (13 today) include all clicks; the account's link_clicks (9) counts link clicks only, so the two figures differ by design.",
+  "Month-to-date check: campaign spend MTD (19Nov26 3,268.91 + 01Dec26 2,451.19 = 5,720.10) vs the account's day-by-day Meta totals 1-4 Dec (2,303.10 + 2,051.28 + 1,144.29 + 220.59 = 5,719.26). Difference Rs 0.84, from Meta's own rounding between pulls."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-04"},
  "campaigns": [
@@ -31,8 +31,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 193.93, "impressions_today": 457, "clicks_today": 10, "ctr_today": 2.19,
-   "spend_mtd": 3242.13, "impressions_mtd": 10912, "clicks_mtd": 277, "ctr_mtd": 2.54
+   "spend_today": 220.59, "impressions_today": 515, "clicks_today": 13, "ctr_today": 2.52,
+   "spend_mtd": 3268.91, "impressions_mtd": 10971, "clicks_mtd": 280, "ctr_mtd": 2.55
   }
  ]
 }
