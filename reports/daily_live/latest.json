@@ -1,15 +1,15 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T05:08:51+05:30",
+ "generated_at": "2026-12-04T06:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 22.71,
-  "impressions": 97.0,
-  "reach": 96.0,
+  "spend": 32.55,
+  "impressions": 119.0,
+  "reach": 114.0,
   "link_clicks": 0.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 22.71,
-   "impressions_today": 97,
+   "spend_today": 32.55,
+   "impressions_today": 119,
    "clicks_today": 0,
    "ctr_today": 0.0,
-   "spend_mtd": 3068.88,
-   "impressions_mtd": 10544,
+   "spend_mtd": 3078.72,
+   "impressions_mtd": 10567,
    "clicks_mtd": 267,
    "ctr_mtd": 2.53
   },
@@ -75,15 +75,15 @@
   },
   {
    "level": "warn",
-   "text": "Hourly run at 2026-12-04T05:08:51+05:30. Meta account totals for 4 Dec so far: Rs 22.71 spent, 97 impressions, 96 reach, 0 link clicks; Meta's own lead and purchase fields are 0."
+   "text": "Hourly run at 2026-12-04T06:12:00+05:30. Meta account totals for 4 Dec so far: Rs 32.55 spent, 119 impressions, 114 reach, 0 link clicks; Meta's own lead and purchase fields are 0."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Form-filtered and unfiltered queries both return 0. Sanity check 0 = 0 + 0. Method check: the same query for 2 Dec IST returns 9, matching the Dec 3 row in the monthly file."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Form-filtered and unfiltered queries both return 0. Sanity check 0 = 0 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked newest-first across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 19-29 Nov range), Payment done (none created today) and Won (none created today). Counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 29 Nov), Payment done (none created today) and Won (none created today). Counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
@@ -91,11 +91,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 22.71 and 97 impressions, matching the account total exactly. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it is included because it has month-to-date spend."
+   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 32.55 and 119 impressions, matching the account total exactly. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it is included because it has month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: campaign totals 3,068.88 (19Nov26) + 2,451.19 (01Dec26) = 5,520.07, matching the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,142.98 + 22.71 = 5,520.07)."
+   "text": "Month-to-date check: campaign totals 3,078.72 (19Nov26) + 2,451.19 (01Dec26) = 5,529.91, matching the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,142.98 + 32.55 = 5,529.91)."
   }
  ]
 }
