@@ -1,16 +1,16 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T13:08:41+05:30",
+ "generated_at": "2026-12-04T14:08:47+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 220.59,
-  "impressions": 515.0,
-  "reach": 500.0,
-  "link_clicks": 9.0,
+  "spend": 254.24,
+  "impressions": 624.0,
+  "reach": 592.0,
+  "link_clicks": 12.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 220.59,
-   "impressions_today": 515,
-   "clicks_today": 13,
-   "ctr_today": 2.52,
-   "spend_mtd": 3268.91,
-   "impressions_mtd": 10971,
-   "clicks_mtd": 280,
-   "ctr_mtd": 2.55
+   "spend_today": 254.24,
+   "impressions_today": 624,
+   "clicks_today": 18,
+   "ctr_today": 2.88,
+   "spend_mtd": 3302.67,
+   "impressions_mtd": 11081,
+   "clicks_mtd": 285,
+   "ctr_mtd": 2.57
   }
  ],
  "crm": {
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 110.295,
+ "cost_per_lead": 127.12,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -58,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-04T13:08:41+05:30 (scheduled hourly run). Meta account totals for 4 Dec so far: Rs 220.59 spent, 515 impressions, 500 reach, 9 link clicks; Meta's own lead and purchase fields are 0."
+   "text": "Run at 2026-12-04T14:08:47+05:30 (scheduled hourly run). Meta account totals for 4 Dec so far: Rs 254.24 spent, 624 impressions, 592 reach, 12 link clicks; Meta's own lead and purchase fields are 0."
   },
   {
    "level": "warn",
-   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Both are Meta-ad visitors (fb-ad, has_fbclid), neither is a test (name and email checked), and both are new contacts (first touch 4 Dec 01:39 UTC and 4 Dec 07:24 UTC), so both are kept. Sanity check 2 = 2 + 0."
+   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Both are Meta-ad visitors (fb-ad, has_fbclid), neither is a test, and they are two different contacts, so both are kept. Sanity check 2 = 2 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (36 deals, newest created 1 Dec), Reschedule (none), Show up (29 deals, newest 30 Nov), No show up (17 deals, newest 30 Nov), Won (none). Counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (36 deals, newest created 1 Dec), Reschedule (none), Show up (38, newest 30 Nov), No show up (17, newest 30 Nov), Payment done (6, newest 6 Sep), Won (2, newest 3 Sep). Counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
@@ -74,15 +74,15 @@
   },
   {
    "level": "warn",
-   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 220.59 and 515 impressions, matching the account total exactly. Per this run's instructions, paused campaigns with no spend today are omitted, so 'Schedule | ADV | Video | 01Dec26' (PAUSED, Rs 2,451.19 spent earlier this month) is left out of this list."
+   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 254.24 and 624 impressions, matching the account total exactly. Per this run's instructions, paused campaigns with no spend today are omitted, so 'Schedule | ADV | Video | 01Dec26' (PAUSED, spent earlier this month) is left out of this list. Its zero spend today is confirmed by the account total matching 19Nov26's figure."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks (13 today) include all clicks; the account's link_clicks (9) counts link clicks only, so the two figures differ by design."
+   "text": "Campaign clicks (18 today) include all clicks; the account's link_clicks (12) counts link clicks only, so the two figures differ by design."
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: campaign spend MTD (19Nov26 3,268.91 + 01Dec26 2,451.19 = 5,720.10) vs the account's day-by-day Meta totals 1-4 Dec (2,303.10 + 2,051.28 + 1,144.29 + 220.59 = 5,719.26). Difference Rs 0.84, from Meta's own rounding between pulls."
+   "text": "Lead method note: campaign-level MTD for 19Nov26 (Rs 3,302.67) moved Rs 33.76 since the 13:08 IST run, matching today's spend increase of Rs 33.65 (rounding between pulls)."
   }
  ]
 }
