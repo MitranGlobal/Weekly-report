@@ -1,16 +1,16 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T07:08:00+05:30",
+ "generated_at": "2026-12-04T08:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 57.53,
-  "impressions": 174.0,
-  "reach": 167.0,
-  "link_clicks": 1.0,
+  "spend": 97.6,
+  "impressions": 246.0,
+  "reach": 223.0,
+  "link_clicks": 5.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 57.53,
-   "impressions_today": 174,
-   "clicks_today": 1,
-   "ctr_today": 0.57,
-   "spend_mtd": 3104.38,
-   "impressions_mtd": 10624,
-   "clicks_mtd": 268,
-   "ctr_mtd": 2.52
+   "spend_today": 97.6,
+   "impressions_today": 246,
+   "clicks_today": 6,
+   "ctr_today": 2.44,
+   "spend_mtd": 3145.01,
+   "impressions_mtd": 10698,
+   "clicks_mtd": 273,
+   "ctr_mtd": 2.55
   },
   {
    "id": "120252751248830412",
@@ -52,19 +52,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 0,
-  "form_fills_meta": 0,
-  "leads_meta_unique": 0,
+  "form_fills_all": 1,
+  "form_fills_meta": 1,
+  "leads_meta_unique": 1,
   "bookings_created_today": 0
  },
- "final_lead_count": 0,
- "cost_per_lead": null,
+ "final_lead_count": 1,
+ "cost_per_lead": 97.6,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 0,
-  "match": true,
-  "gap": 0.0,
+  "crm_leads_deduped": 1,
+  "match": false,
+  "gap": -1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -75,11 +75,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-04T07:08 IST. Meta account totals for 4 Dec so far: Rs 57.53 spent, 174 impressions, 167 reach, 1 link click; Meta's own lead and purchase fields are 0."
+   "text": "Run at 2026-12-04T08:12 IST. Meta account totals for 4 Dec so far: Rs 97.60 spent, 246 impressions, 223 reach, 5 link clicks; Meta's own lead and purchase fields are 0."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). Query returned 0 rows with has_more false. Sanity check 0 = 0 + 0."
+   "text": "CRM: 1 'Condtioning Lead 2.0' submission in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (IST 4 Dec so far). It is a Meta-ad visitor (fb-ad, has_fbclid) and not a test, so it is kept. Sanity check 1 = 1 + 0."
   },
   {
    "level": "warn",
@@ -91,11 +91,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 57.53 and 174 impressions, matching the account total to the paisa. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it is included because it has month-to-date spend."
+   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 97.60 and 246 impressions, matching the account total to the paisa. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today (last spend 3 Dec); it is included because it has month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: campaign totals 3,104.38 (19Nov26) + 2,451.19 (01Dec26) = 5,555.57, against the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,142.98 + 57.53 = 5,554.89). Difference Rs 0.68, within Rs 1; the campaign pull ran a few seconds before the account pull."
+   "text": "Month-to-date check: campaign totals 3,145.01 (19Nov26) + 2,451.19 (01Dec26) = 5,596.20, against the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,144.22 + 97.60 = 5,596.20). Exact match. Meta revised 3 Dec from 1,142.98 to 1,144.22 spend and 3,913 to 3,918 impressions (late data); data/raw_month/2026-12.json's 3 Dec row was updated to match."
   }
  ]
 }
