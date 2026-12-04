@@ -1,16 +1,16 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T17:12:00+05:30",
+ "generated_at": "2026-12-04T18:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 326.63,
-  "impressions": 791.0,
-  "reach": 749.0,
-  "link_clicks": 16.0,
+  "spend": 368.42,
+  "impressions": 864.0,
+  "reach": 794.0,
+  "link_clicks": 17.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 326.63,
-   "impressions_today": 791,
-   "clicks_today": 23,
-   "ctr_today": 2.91,
-   "spend_mtd": 3376.49,
-   "impressions_mtd": 11253,
-   "clicks_mtd": 290,
+   "spend_today": 368.42,
+   "impressions_today": 864,
+   "clicks_today": 25,
+   "ctr_today": 2.89,
+   "spend_mtd": 3418.28,
+   "impressions_mtd": 11326,
+   "clicks_mtd": 292,
    "ctr_mtd": 2.58
   },
   {
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 163.315,
+ "cost_per_lead": 184.21,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,19 +75,19 @@
   },
   {
    "level": "warn",
-   "text": "Hourly run at 17:12 IST on 4 Dec 2026, replacing the 16:08 snapshot. Meta account-level totals for 4 Dec so far: Rs 326.63 spent, 791 impressions, 749 reach, 16 link clicks. Meta's own lead and purchase fields are null (0)."
+   "text": "Hourly run at 18:12 IST on 4 Dec 2026, replacing the 17:12 snapshot. Meta account-level totals for 4 Dec so far: Rs 368.42 spent, 864 impressions, 794 reach, 17 link clicks. Meta's own lead and purchase fields are null (0)."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today): 326.63 from 'Schedule | ADV | Video | 19Nov26' (ACTIVE), matching the account total. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so its today figures are 0; it is kept because it has month-to-date spend of 2,451.19 (per data/raw_today/README.md, month-to-date rows include paused campaigns). Month-to-date campaign totals: 3,376.49 + 2,451.19 = 5,827.68."
+   "text": "Campaign slices (today): 368.42 from 'Schedule | ADV | Video | 19Nov26' (ACTIVE), matching the account total. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so its today figures are 0; it is kept because it has month-to-date spend of 2,451.19 (month-to-date rows include paused campaigns, per data/raw_today/README.md). Month-to-date campaign totals: 3,418.28 + 2,451.19 = 5,869.47."
   },
   {
    "level": "warn",
-   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (4 Dec IST so far). Both have has_fbclid true and utm_source fb-ad, neither is a test, and their contact_ids are distinct. Neither appeared in the 23 submissions from 30 Nov 18:30 UTC to 3 Dec 18:30 UTC, so the month-level rule adds no repeats. Sanity check 2 = 2 + 0."
+   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (4 Dec IST so far). Both have has_fbclid true and utm_source fb-ad, neither is a test (checked names and emails), and their contact_ids are distinct. Sanity check 2 = 2 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 4 Dec IST in the 2.0 Vsl Pipeline. Checked Appointment Booked (35 deals, newest created 1 Dec), Reschedule (none), Show up (30 deals, newest created 30 Nov), No show up (17 deals, newest created 30 Nov), Payment done (stage not present in this pipeline) and Won (none). Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 4 Dec IST in the 2.0 Vsl Pipeline. Checked Appointment Booked (35 deals, newest created 1 Dec), Reschedule (none), Show up (30 deals, newest created 30 Nov), No show up (17 deals, newest created 30 Nov), Won (none); Payment done is not a stage in this pipeline. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
