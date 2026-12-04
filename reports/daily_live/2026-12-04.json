@@ -1,15 +1,15 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T19:09:53+05:30",
+ "generated_at": "2026-12-04T20:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 401.9,
-  "impressions": 992.0,
-  "reach": 923.0,
+  "spend": 467.62,
+  "impressions": 1115.0,
+  "reach": 1034.0,
   "link_clicks": 18.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 401.9,
-   "impressions_today": 992,
+   "spend_today": 467.62,
+   "impressions_today": 1115,
    "clicks_today": 26,
-   "ctr_today": 2.62,
-   "spend_mtd": 3451.76,
-   "impressions_mtd": 11454,
+   "ctr_today": 2.33,
+   "spend_mtd": 3518.21,
+   "impressions_mtd": 11579,
    "clicks_mtd": 293,
-   "ctr_mtd": 2.56
+   "ctr_mtd": 2.53
   },
   {
    "id": "120252751248830412",
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 200.95,
+ "cost_per_lead": 233.81,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,23 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Hourly run at 19:09 IST on 4 Dec 2026, replacing the 18:12 snapshot. Meta account-level totals for 4 Dec so far: Rs 401.90 spent, 992 impressions, 923 reach, 18 link clicks. Meta's own lead and purchase fields are null (0)."
+   "text": "Hourly run at 20:10 IST on 4 Dec 2026, replacing the 19:09 snapshot. Meta account-level totals for 4 Dec so far: Rs 467.62 spent, 1,115 impressions, 1,034 reach, 18 link clicks. Meta's own lead and purchase fields are 0."
   },
   {
    "level": "warn",
-   "text": "Campaign slices (today): 401.90 from 'Schedule | ADV | Video | 19Nov26' (ACTIVE), matching the account total. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so its today figures are 0; it is kept because it has month-to-date spend of 2,451.19 (month-to-date rows include paused campaigns, per data/raw_today/README.md). Month-to-date campaign totals: 3,451.76 + 2,451.19 = 5,902.95; the account's day-by-day Meta totals for 1-4 Dec give 5,900.57, a 2.38 gap that Meta's campaign and account reporting can show on a live day."
+   "text": "Campaign slices (today): all Rs 467.62 came from 'Schedule | ADV | Video | 19Nov26' (ACTIVE), matching the account total. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so its today figures are 0; it is kept because it has month-to-date spend of 2,451.19 (month-to-date rows include paused campaigns, per data/raw_today/README.md). Month-to-date campaign totals: 3,518.21 + 2,451.19 = 5,969.40."
   },
   {
    "level": "warn",
-   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (4 Dec IST so far). Both have has_fbclid true and utm_source fb-ad, neither is a test (real names, personal email addresses), and their contact_ids are distinct. Each contact has only this one submission, so the month-level rule adds no repeats. Sanity check 2 = 2 + 0."
+   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 3 Dec 18:30 UTC to 4 Dec 18:30 UTC (4 Dec IST so far). Both have has_fbclid true and utm_source fb-ad, neither is a test (real names, personal email addresses), and their contact_ids are distinct. Sanity check 2 = 2 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 4 Dec IST in the 2.0 Vsl Pipeline. Checked Appointment Booked (35 deals, newest created 1 Dec), Reschedule (none), Show up (30 deals, newest created 30 Nov), No show up (17 deals, newest created 30 Nov), Won (none). The 2.0 Vsl Pipeline has no 'Payment done' stage. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 4 Dec IST in the 2.0 Vsl Pipeline. Newest created dates: Appointment Booked 1 Dec, Show up 30 Nov, No show up 30 Nov. No Reschedule or Won deals exist in the pipeline. The 2.0 Vsl Pipeline has no 'Payment done' stage. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'degraded'. Meta data runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), more than 48 hours old, so ad_sync_stale_days is 2. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation → Ad Launcher → Settings."
+   "text": "Ad sync: get_ad_connection_health reports 'degraded'. Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), more than 48 hours old, so ad_sync_stale_days is 2. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation → Ad Launcher → Settings."
   }
  ]
 }
