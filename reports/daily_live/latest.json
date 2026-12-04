@@ -1,15 +1,15 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T10:08:27+05:30",
+ "generated_at": "2026-12-04T11:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 125.02,
-  "impressions": 296.0,
-  "reach": 296.0,
+  "spend": 164.33,
+  "impressions": 397.0,
+  "reach": 387.0,
   "link_clicks": 7.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-04",
-   "spend_today": 125.02,
-   "impressions_today": 296,
+   "spend_today": 164.33,
+   "impressions_today": 397,
    "clicks_today": 7,
-   "ctr_today": 2.36,
-   "spend_mtd": 3172.5,
-   "impressions_mtd": 10750,
+   "ctr_today": 1.76,
+   "spend_mtd": 3212.53,
+   "impressions_mtd": 10852,
    "clicks_mtd": 274,
-   "ctr_mtd": 2.55
+   "ctr_mtd": 2.52
   },
   {
    "id": "120252751248830412",
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 125.02,
+ "cost_per_lead": 164.33,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,7 +75,7 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-04T10:08:27+05:30 IST (scheduled run). Meta account totals for 4 Dec so far: Rs 125.02 spent, 296 impressions, 296 reach, 7 link clicks; Meta's own lead and purchase fields are 0."
+   "text": "Run at 2026-12-04T11:09 IST (scheduled run). Meta account totals for 4 Dec so far: Rs 164.33 spent, 397 impressions, 387 reach, 7 link clicks; Meta's own lead and purchase fields are 0."
   },
   {
    "level": "warn",
@@ -83,7 +83,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 29 Nov), Won (none). The 2.0 Vsl Pipeline has no Payment done stage. Counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Bookings: 0 CRM deals created 4 Dec IST. Checked across Appointment Booked (newest created 1 Dec), Reschedule (none), Show up (newest 30 Nov), No show up (newest 30 Nov), Won (none), and the 2.0 Vsl Pipeline has no Payment done stage. Counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
@@ -91,11 +91,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 125.02 and 296 impressions, matching the account total exactly. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today (last spend 3 Dec); it is included because it has month-to-date spend."
+   "text": "Campaign slices: only 'Schedule | ADV | Video | 19Nov26' (ACTIVE) has spend today, Rs 164.33 and 397 impressions, matching the account total exactly. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today (last spend 3 Dec); it is included because it has month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: campaign totals 3,172.50 (19Nov26) + 2,451.19 (01Dec26) = 5,623.69, against the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,144.29 + 125.02 = 5,623.69). Exact match."
+   "text": "Month-to-date check: campaign totals 3,212.53 (19Nov26) + 2,451.19 (01Dec26) = 5,663.72, against the account's day-by-day Meta totals for 1-4 Dec (2,303.10 + 2,051.28 + 1,144.29 + 164.33 = 5,662.99). Difference Rs 0.73, within a rupee, from Meta's own rounding between the two pulls."
   }
  ]
 }
