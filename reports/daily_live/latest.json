@@ -1,16 +1,16 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:08:54+05:30",
+ "generated_at": "2026-12-05T10:08:39+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 437.81,
-  "impressions": 946.0,
-  "reach": 893.0,
-  "link_clicks": 10.0,
+  "spend": 562.13,
+  "impressions": 1196.0,
+  "reach": 1053.0,
+  "link_clicks": 14.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-05",
-   "spend_today": 125.41,
-   "impressions_today": 242,
-   "clicks_today": 4,
-   "ctr_today": 1.65,
-   "spend_mtd": 3750.66,
-   "impressions_mtd": 12174,
-   "clicks_mtd": 305,
+   "spend_today": 222.12,
+   "impressions_today": 427,
+   "clicks_today": 9,
+   "ctr_today": 2.11,
+   "spend_mtd": 3847.99,
+   "impressions_mtd": 12361,
+   "clicks_mtd": 310,
    "ctr_mtd": 2.51
   },
   {
@@ -57,31 +57,31 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-05",
-   "spend_today": 312.4,
-   "impressions_today": 704,
+   "spend_today": 340.01,
+   "impressions_today": 769,
    "clicks_today": 14,
-   "ctr_today": 1.99,
-   "spend_mtd": 494.2,
-   "impressions_mtd": 1171,
+   "ctr_today": 1.82,
+   "spend_mtd": 521.81,
+   "impressions_mtd": 1236,
    "clicks_mtd": 19,
-   "ctr_mtd": 1.62
+   "ctr_mtd": 1.54
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 2,
-  "form_fills_meta": 2,
-  "leads_meta_unique": 2,
+  "form_fills_all": 4,
+  "form_fills_meta": 4,
+  "leads_meta_unique": 4,
   "bookings_created_today": 1
  },
- "final_lead_count": 2,
- "cost_per_lead": 218.905,
- "cost_per_booking": 437.81,
+ "final_lead_count": 4,
+ "cost_per_lead": 140.5325,
+ "cost_per_booking": 562.13,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 2,
+  "crm_leads_deduped": 4,
   "match": false,
-  "gap": -2.0,
+  "gap": -4.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -89,6 +89,10 @@
   {
    "level": "warn",
    "text": "CRM's Meta ad-spend sync is 3 days old. Lead and booking counts above are live CRM data either way; only the CRM's own cost-per-lead view may lag until it's resynced."
+  },
+  {
+   "level": "warn",
+   "text": "Meta's account-level lead field came back empty today, so it is shown as 0; the CRM count is the headline. One of today's four form fills is tagged contact_source 'import', but it came through a Meta ad form today with an fbclid, so it is kept."
   }
  ]
 }
