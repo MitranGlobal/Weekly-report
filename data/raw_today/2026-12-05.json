@@ -1,56 +1,40 @@
 {
  "date": "2026-12-05",
- "pulled_at": "2026-12-05T14:09:04+05:30",
+ "pulled_at": "2026-12-05T15:08:46+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1079.38,
-  "impressions": 2576,
-  "reach": 2444,
-  "link_clicks": 46,
+  "spend": 1187.21,
+  "impressions": 2875,
+  "reach": 2662,
+  "link_clicks": 49,
   "leads": 0,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 9,
-  "form_fills_meta": 9,
-  "leads_meta_unique": 8,
+  "form_fills_all": 11,
+  "form_fills_meta": 11,
+  "leads_meta_unique": 10,
   "bookings_created_today": 2
  },
  "ad_sync_stale_days": 3,
  "notes": [
-  "Run at 2026-12-05T14:09:04+05:30. Meta's account-level lead and purchase fields came back empty, so they are shown as 0; the CRM count is the headline.",
-  "Nine Condtioning Lead 2.0 submissions in the India day 5 Dec (window 4 Dec 18:30 UTC to 5 Dec 18:30 UTC), all Meta-ad visitors (fbclid and fb-ad), no tests. Jitender Singh (submitted 09:33 IST) sits on the same contact as Jitender Gujral (submitted 11:20 IST) and is counted once, so 8 unique contacts. Anzalee Khandelwal sits on an older contact tagged 'import' but came through a Meta ad form today with an fbclid, so she is kept, as in earlier runs today. Shweta Gokhru's submission at 01:27 IST today was not in the 13:10 IST count; she is included now.",
-  "Two bookings created today (IST) in Appointment Booked: Madhuri Somani and SindhuHaji. No Reschedule, Show up, No show up or Won deals were created today; the 2.0 Vsl Pipeline has no 'Payment done' stage.",
+  "Run at 2026-12-05T15:08:46+05:30. Meta's account-level lead and purchase fields came back empty, so they are shown as 0; the CRM count is the headline.",
+  "Eleven Condtioning Lead 2.0 submissions in the India day 5 Dec (window 4 Dec 18:30 UTC to 5 Dec 18:30 UTC), all Meta-ad visitors (fbclid and fb-ad), no tests, none dropped. Jitender Singh and Jitender Gujral share one contact and are counted once, so 10 unique contacts. Anzalee Khandelwal sits on an older contact tagged 'import' but came through a Meta ad form today with an fbclid, so she is kept, as in earlier runs today. Since the 14:09 IST run, Shalini (14:21 IST) and Sujata Sakapl (14:24 IST) have been added, taking the count from 8 to 10.",
+  "Two bookings created today (IST) in Appointment Booked: Madhuri Somani and SindhuHaji. No Reschedule, Show up, No show up or Won deals were created today; the 2.0 Vsl Pipeline has no 'Payment done' stage. Bookings are unchanged since the 14:09 IST run.",
   "Ad sync: get_ad_connection_health reports 'degraded'. Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 3. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation → Ad Launcher → Settings.",
-  "Campaign rows: today's ACTIVE rows are 'Schedule | MA | Video | 04dec26' Rs 487.12 and 'Schedule | ADV | Video | 19Nov26' Rs 592.26, which add up exactly to the account total of Rs 1,079.38. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; kept because it has month-to-date spend (Rs 2,451.19), following the month-to-date rule in data/raw_today/README.md."
+  "Campaign rows: today's ACTIVE rows are 'Schedule | MA | Video | 04dec26' Rs 522.71 and 'Schedule | ADV | Video | 19Nov26' Rs 664.50, which add up exactly to the account total of Rs 1,187.21. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; kept because it has month-to-date spend (Rs 2,451.19), following the month-to-date rule in data/raw_today/README.md.",
+  "Month-to-date check: Meta's account total for 1-5 Dec is Rs 7,446.44, equal to the sum of the three campaigns' month-to-date spend (704.77 + 4,290.48 + 2,451.19). Meta's account figure for 1-4 Dec is Rs 12.25 higher than the sum stored in data/raw_month/2026-12.json, so late spend has landed on earlier days; those earlier rows were left as they were in this run."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
   "until": "2026-12-05"
  },
  "campaigns": [
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-05",
-   "spend_today": 487.12,
-   "impressions_today": 1269,
-   "clicks_today": 32,
-   "ctr_today": 2.52,
-   "spend_mtd": 669.18,
-   "impressions_mtd": 1738,
-   "clicks_mtd": 37,
-   "ctr_mtd": 2.13
-  },
   {
    "id": "120252592269270412",
    "name": "Schedule | ADV | Video | 19Nov26",
@@ -59,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-05",
-   "spend_today": 592.26,
-   "impressions_today": 1307,
-   "clicks_today": 34,
-   "ctr_today": 2.6,
-   "spend_mtd": 4218.22,
-   "impressions_mtd": 13242,
-   "clicks_mtd": 335,
-   "ctr_mtd": 2.53
+   "spend_today": 664.5,
+   "impressions_today": 1462,
+   "clicks_today": 39,
+   "ctr_today": 2.67,
+   "spend_mtd": 4290.48,
+   "impressions_mtd": 13398,
+   "clicks_mtd": 340,
+   "ctr_mtd": 2.54
   },
   {
    "id": "120252751248830412",
@@ -84,6 +68,23 @@
    "impressions_mtd": 7921,
    "clicks_mtd": 252,
    "ctr_mtd": 3.18
+  },
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-04",
+   "last_active": "2026-12-05",
+   "spend_today": 522.71,
+   "impressions_today": 1413,
+   "clicks_today": 37,
+   "ctr_today": 2.62,
+   "spend_mtd": 704.77,
+   "impressions_mtd": 1882,
+   "clicks_mtd": 42,
+   "ctr_mtd": 2.23
   }
  ]
 }
