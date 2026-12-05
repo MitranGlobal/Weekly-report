@@ -1,20 +1,37 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T12:08:45+05:30",
+ "generated_at": "2026-12-05T13:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 888.46,
-  "impressions": 2078.0,
-  "reach": 1974.0,
-  "link_clicks": 35.0,
+  "spend": 1014.99,
+  "impressions": 2391.0,
+  "reach": 2253.0,
+  "link_clicks": 41.0,
   "leads": 0.0,
   "purchases": 0.0
  },
  "campaigns": [
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-04",
+   "last_active": "2026-12-05",
+   "spend_today": 480.14,
+   "impressions_today": 1236,
+   "clicks_today": 32,
+   "ctr_today": 2.59,
+   "spend_mtd": 662.2,
+   "impressions_mtd": 1705,
+   "clicks_mtd": 37,
+   "ctr_mtd": 2.17
+  },
   {
    "id": "120252592269270412",
    "name": "Schedule | ADV | Video | 19Nov26",
@@ -23,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-05",
-   "spend_today": 454.79,
-   "impressions_today": 985,
-   "clicks_today": 24,
-   "ctr_today": 2.44,
-   "spend_mtd": 4080.66,
-   "impressions_mtd": 12919,
-   "clicks_mtd": 325,
-   "ctr_mtd": 2.52
+   "spend_today": 534.85,
+   "impressions_today": 1155,
+   "clicks_today": 30,
+   "ctr_today": 2.6,
+   "spend_mtd": 4160.72,
+   "impressions_mtd": 13089,
+   "clicks_mtd": 331,
+   "ctr_mtd": 2.53
   },
   {
    "id": "120252751248830412",
@@ -48,40 +65,23 @@
    "impressions_mtd": 7921,
    "clicks_mtd": 252,
    "ctr_mtd": 3.18
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-05",
-   "spend_today": 433.67,
-   "impressions_today": 1093,
-   "clicks_today": 30,
-   "ctr_today": 2.74,
-   "spend_mtd": 615.66,
-   "impressions_mtd": 1561,
-   "clicks_mtd": 35,
-   "ctr_mtd": 2.24
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 5,
+  "form_fills_all": 7,
+  "form_fills_meta": 7,
+  "leads_meta_unique": 6,
   "bookings_created_today": 1
  },
- "final_lead_count": 5,
- "cost_per_lead": 177.692,
- "cost_per_booking": 888.46,
+ "final_lead_count": 6,
+ "cost_per_lead": 169.165,
+ "cost_per_booking": 1014.99,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 5,
+  "crm_leads_deduped": 6,
   "match": false,
-  "gap": -5.0,
+  "gap": -6.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -96,11 +96,11 @@
   },
   {
    "level": "warn",
-   "text": "Six form fills today, all Meta-ad visitors (fbclid and fb-ad), no tests. Jitender Gujral submitted twice (11:20 IST and 09:33 IST) and is counted once. Anzalee Khandelwal sits on an older contact tagged 'import' but came through a Meta ad form today with an fbclid, so she is kept, as in earlier runs today."
+   "text": "Seven form fills today, all Meta-ad visitors (fbclid and fb-ad), no tests. Jitender Gujral submitted twice (09:33 and 11:20 IST, the second under the name 'Jitender Singh') on the same contact and is counted once. Anzalee Khandelwal sits on an older contact tagged 'import' but came through a Meta ad form today with an fbclid, so she is kept, as in earlier runs today."
   },
   {
    "level": "warn",
-   "text": "Today's one booking (SindhuHaji) is the same person who submitted the form at 06:55 IST. No Reschedule, Won or Show up deals were created today; no 'Payment done' stage exists in this pipeline."
+   "text": "Today's one booking (SindhuHaji) is the same person who submitted the form at 06:55 IST. No Reschedule, Show up, No show up or Won deals were created today; the pipeline has no 'Payment done' stage."
   },
   {
    "level": "warn",
@@ -109,6 +109,10 @@
   {
    "level": "warn",
    "text": "Campaign month-to-date totals (Dec 1-5) add to about Rs 12 more than the sum of the daily account rows; both come from Meta and the difference is shown here as-is, not adjusted."
+  },
+  {
+   "level": "warn",
+   "text": "Today's active-campaign rows add up exactly to the account total for today (Rs 1,014.99 spend, 2,391 impressions)."
   }
  ]
 }
