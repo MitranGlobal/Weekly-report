@@ -1,16 +1,16 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T11:08:49+05:30",
+ "generated_at": "2026-12-05T12:08:45+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 746.78,
-  "impressions": 1698.0,
-  "reach": 1615.0,
-  "link_clicks": 27.0,
+  "spend": 888.46,
+  "impressions": 2078.0,
+  "reach": 1974.0,
+  "link_clicks": 35.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-05",
-   "spend_today": 361.84,
-   "impressions_today": 770,
-   "clicks_today": 20,
-   "ctr_today": 2.6,
-   "spend_mtd": 3987.71,
-   "impressions_mtd": 12704,
-   "clicks_mtd": 321,
-   "ctr_mtd": 2.53
+   "spend_today": 454.79,
+   "impressions_today": 985,
+   "clicks_today": 24,
+   "ctr_today": 2.44,
+   "spend_mtd": 4080.66,
+   "impressions_mtd": 12919,
+   "clicks_mtd": 325,
+   "ctr_mtd": 2.52
   },
   {
    "id": "120252751248830412",
@@ -57,26 +57,26 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-05",
-   "spend_today": 384.94,
-   "impressions_today": 928,
-   "clicks_today": 20,
-   "ctr_today": 2.16,
-   "spend_mtd": 566.74,
-   "impressions_mtd": 1395,
-   "clicks_mtd": 25,
-   "ctr_mtd": 1.79
+   "spend_today": 433.67,
+   "impressions_today": 1093,
+   "clicks_today": 30,
+   "ctr_today": 2.74,
+   "spend_mtd": 615.66,
+   "impressions_mtd": 1561,
+   "clicks_mtd": 35,
+   "ctr_mtd": 2.24
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 5,
-  "form_fills_meta": 5,
+  "form_fills_all": 6,
+  "form_fills_meta": 6,
   "leads_meta_unique": 5,
   "bookings_created_today": 1
  },
  "final_lead_count": 5,
- "cost_per_lead": 149.356,
- "cost_per_booking": 746.78,
+ "cost_per_lead": 177.692,
+ "cost_per_booking": 888.46,
  "reconciliation": {
   "meta_leads": 0.0,
   "crm_leads_deduped": 5,
@@ -92,19 +92,23 @@
   },
   {
    "level": "warn",
-   "text": "Meta's account-level lead field came back empty again, so it is shown as 0; the CRM count is the headline."
+   "text": "Meta's account-level lead and purchase fields came back empty, so they are shown as 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "All five of today's form fills are Meta-ad visitors (fbclid and fb-ad). One (Anzalee Khandelwal) sits on an older contact tagged contact_source 'import', but this submission came through a Meta ad form today with an fbclid, so it is kept, as in the earlier run today."
+   "text": "Six form fills today, all Meta-ad visitors (fbclid and fb-ad), no tests. Jitender Gujral submitted twice (11:20 IST and 09:33 IST) and is counted once. Anzalee Khandelwal sits on an older contact tagged 'import' but came through a Meta ad form today with an fbclid, so she is kept, as in earlier runs today."
   },
   {
    "level": "warn",
-   "text": "CRM's Meta ad-sync was last fully refreshed on 2 Dec (3 days stale). Today's spend, reach and clicks come straight from the Meta API, so they are current; only the CRM's own cost-per-lead calculation may lag."
+   "text": "Today's one booking (SindhuHaji) is the same person who submitted the form at 06:55 IST. No Reschedule, Won or Show up deals were created today; no 'Payment done' stage exists in this pipeline."
   },
   {
    "level": "warn",
-   "text": "Today's one booking (SindhuHaji) is the same person who submitted the form at 06:55 IST today. No later-stage deals (Reschedule, Show up, No show up, Payment done, Won) were created today."
+   "text": "CRM's Meta ad-sync was last fully refreshed on 2 Dec (3 days stale, connection state 'degraded'). Today's spend, reach and clicks come straight from the Meta API, so they are current; only the CRM's own cost-per-lead calculation may lag."
+  },
+  {
+   "level": "warn",
+   "text": "Campaign month-to-date totals (Dec 1-5) add to about Rs 12 more than the sum of the daily account rows; both come from Meta and the difference is shown here as-is, not adjusted."
   }
  ]
 }
