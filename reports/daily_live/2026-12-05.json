@@ -1,16 +1,16 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T21:10:09+05:30",
+ "generated_at": "2026-12-05T22:07:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1661.18,
-  "impressions": 4566.0,
-  "reach": 4170.0,
-  "link_clicks": 77.0,
+  "spend": 1731.31,
+  "impressions": 4882.0,
+  "reach": 4417.0,
+  "link_clicks": 81.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-05",
-   "spend_today": 851.59,
-   "impressions_today": 2075,
-   "clicks_today": 47,
-   "ctr_today": 2.27,
-   "spend_mtd": 4477.74,
-   "impressions_mtd": 14013,
-   "clicks_mtd": 348,
+   "spend_today": 877.29,
+   "impressions_today": 2191,
+   "clicks_today": 50,
+   "ctr_today": 2.28,
+   "spend_mtd": 4503.44,
+   "impressions_mtd": 14129,
+   "clicks_mtd": 351,
    "ctr_mtd": 2.48
   },
   {
@@ -57,31 +57,31 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-05",
-   "spend_today": 809.59,
-   "impressions_today": 2491,
-   "clicks_today": 64,
-   "ctr_today": 2.57,
-   "spend_mtd": 991.65,
-   "impressions_mtd": 2960,
-   "clicks_mtd": 69,
-   "ctr_mtd": 2.33
+   "spend_today": 854.02,
+   "impressions_today": 2691,
+   "clicks_today": 67,
+   "ctr_today": 2.49,
+   "spend_mtd": 1036.08,
+   "impressions_mtd": 3160,
+   "clicks_mtd": 72,
+   "ctr_mtd": 2.28
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 12,
-  "form_fills_meta": 12,
-  "leads_meta_unique": 11,
+  "form_fills_all": 13,
+  "form_fills_meta": 13,
+  "leads_meta_unique": 12,
   "bookings_created_today": 2
  },
- "final_lead_count": 11,
- "cost_per_lead": 151.01636363636365,
- "cost_per_booking": 830.59,
+ "final_lead_count": 12,
+ "cost_per_lead": 144.27583333333334,
+ "cost_per_booking": 865.655,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 11,
+  "crm_leads_deduped": 12,
   "match": false,
-  "gap": -11.0,
+  "gap": -12.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -92,19 +92,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-05T21:10:09+05:30 (scheduled hourly run). Meta account-level lead and purchase fields came back empty, so they are shown as 0; the CRM count is the headline."
+   "text": "Hourly run at 2026-12-05T22:07:00+05:30, replacing the 21:10 IST snapshot. Meta account-level totals for 5 Dec so far: Rs 1,731.31 spent, 4,882 impressions, 4,417 reach, 81 link clicks. Meta's own lead and purchase fields are null, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "Twelve Condtioning Lead 2.0 submissions in the India day 5 Dec (window 4 Dec 18:30 UTC to 5 Dec 18:30 UTC), all Meta-ad visitors (fbclid and fb-ad), no tests, none dropped. Jitender Singh and Jitender Gujral share one contact (a50d3ba4) and are counted once, so 11 unique contacts. Two submissions sit on contacts that already existed (Anzalee Khandelwal, originally imported in Sept, and Shweta Gokhru, first touched 21 Nov), but both are fresh Meta-ad submissions today, so they are kept."
+   "text": "CRM: 13 'Condtioning Lead 2.0' submissions in the window 4 Dec 18:30 UTC to 5 Dec 18:30 UTC (5 Dec IST), all Meta-ad visitors (fbclid and fb-ad), no tests, none dropped. Jitender Singh and Jitender Gujral share one contact (a50d3ba4) and are counted once, so 12 unique contacts. Anzalee Khandelwal and Shweta Gokhru are existing contacts, but both submitted from Meta ads today, so they are kept (same treatment as the earlier runs today). The 13th submission (SindhuHaji's contact) came in on the second page and is included."
   },
   {
    "level": "warn",
-   "text": "Two bookings created today (IST): Madhuri Somani (Appointment Booked) and SindhuHaji (now at Show up). No Reschedule or No show up deals were created today; the 2.0 Vsl Pipeline has no Payment done stage, and no Won deals were created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
+   "text": "Two bookings created today (IST): Madhuri Somani (Appointment Booked) and SindhuHaji (now at Show up). No Reschedule, No show up, Payment done or Won deals were created today. Bookings counted as Appointment Booked or any later stage, per RUNBOOK."
   },
   {
    "level": "warn",
-   "text": "Campaign slices: today's ACTIVE rows are 'Schedule | ADV | Video | 19Nov26' Rs 851.59 and 'Schedule | MA | Video | 04dec26' Rs 809.59, which add up exactly to the account total of Rs 1,661.18. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it stays in the list because it still has Rs 2,451.19 month-to-date spend. Campaign month-to-date total is Rs 7,920.58 across the three."
+   "text": "Campaign slices: today's ACTIVE rows are 'Schedule | MA | Video | 04dec26' Rs 854.02 and 'Schedule | ADV | Video | 19Nov26' Rs 877.29, which add up exactly to the account total of Rs 1,731.31. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today; it stays in the list because it still has Rs 2,451.19 month-to-date spend. Campaign month-to-date total is Rs 7,990.71 across the three, against Rs 7,978.29 at account level (Dec 1 to Dec 4 daily totals plus today). The Rs 12.42 gap is left as Meta reports it."
   },
   {
    "level": "warn",
