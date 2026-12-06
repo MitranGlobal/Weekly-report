@@ -1,74 +1,30 @@
 {
  "date": "2026-12-06",
- "pulled_at": "2026-12-06T09:08:26+05:30",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
+ "pulled_at": "2026-12-06T10:09:02+05:30",
+ "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {
-  "spend": 400.12,
-  "impressions": 1071,
-  "reach": 1006,
-  "link_clicks": 15,
-  "leads": 0,
-  "purchases": 0
- },
+ "meta": {"spend": 497.92, "impressions": 1337, "reach": 1280, "link_clicks": 22, "leads": 0, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 2,
-  "form_fills_meta": 2,
-  "leads_meta_unique": 2,
+  "form_fills_all": 4,
+  "form_fills_meta": 4,
+  "leads_meta_unique": 4,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 4,
  "notes": [
-  "Run at 2026-12-06T09:08 IST, replacing the 08:08 IST snapshot. Meta account-level totals for 6 Dec so far: Rs 400.12 spent, 1,071 impressions, 1,006 reach, 15 link clicks. Meta's own lead and purchase fields are null, so they are 0; the CRM count is the headline.",
-  "CRM: 2 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), both Meta-ad visitors (fbclid and fb-ad), neither a test, none dropped, two different contacts. Sanity check 2 = 2 + 0. The 08:08 snapshot had 1; the second arrived at 08:26 IST.",
-  "Bookings: 0 CRM deals created 6 Dec IST. Checked Appointment Booked, Reschedule, Show up, No show up, Won (Payment done is not a stage in this pipeline). The newest created dates are 5 Dec or earlier.",
-  "Campaign slices: two ACTIVE campaigns spent today, 'Schedule | ADV | Video | 19Nov26' Rs 224.30 and 'Schedule | MA | Video | 04dec26' Rs 175.82, which add up exactly to the account total of Rs 400.12.",
-  "Campaign list omits 'Schedule | ADV | Video | 01Dec26' (PAUSED, no spend today), per this run's instruction to leave out paused campaigns with no spend today. It still has Rs 2,451.19 spent this month, so the README's rule (keep paused campaigns that spent this month) would include it; the operator instruction was followed here.",
-  "Campaign month-to-date rows (Rs 8,550.65 across the three campaigns with spend since 1 Dec, including the paused one) differ from the account-level day-by-day total for 1-6 Dec (Rs 8,429.11) by Rs 121.54. Not reconciled in this run; the account-level figures are the ones used for the headline and calendar.",
+  "Run at 2026-12-06T10:09:02+05:30 (10:xx IST), replacing the 09:08 IST snapshot. Meta account-level totals for 6 Dec so far: Rs 497.92 spent, 1,337 impressions, 1,280 reach, 22 link clicks. Meta's own lead field is null, so leads is 0; the CRM count is the headline. Purchases were not requested in this pull and are shown as 0.",
+  "CRM: 4 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), four different contacts, none looked like a test, none dropped. Sanity check 4 = 4 + 0.",
+  "Bookings: 0 CRM deals created 6 Dec IST. Checked Appointment Booked, Reschedule, Show up, No show up and Won (Payment done is not a stage in this pipeline). The newest created dates in those stages are 5 Dec or earlier.",
+  "Campaign slices: two ACTIVE campaigns spent today, 'Schedule | ADV | Video | 19Nov26' Rs 272.97 and 'Schedule | MA | Video | 04dec26' Rs 224.95, which add up exactly to the account total of Rs 497.92.",
+  "Campaign list includes 'Schedule | ADV | Video | 01Dec26' (PAUSED, no spend today) because it still has Rs 2,451.19 spent this month, per the README rule for month-to-date campaigns.",
+  "Campaign month-to-date rows (Rs 8,648.67 across the three campaigns with spend since 1 Dec) differ from the account-level day-by-day total for 1-6 Dec (about Rs 8,526.92 including today) by about Rs 121.75. Not reconciled in this run; the account-level figures are the ones used for the headline and calendar.",
   "Ad sync: get_ad_connection_health reports 'degraded'. Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 4. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation -> Ad Launcher -> Settings."
  ],
- "campaigns_month_range": {
-  "since": "2026-12-01",
-  "until": "2026-12-06"
- },
+ "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-06"},
  "campaigns": [
-  {
-   "id": "120252592269270412",
-   "name": "Schedule | ADV | Video | 19Nov26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-19",
-   "last_active": "2026-12-06",
-   "spend_today": 224.3,
-   "impressions_today": 512,
-   "clicks_today": 11,
-   "ctr_today": 2.15,
-   "spend_mtd": 4844.01,
-   "impressions_mtd": 15148,
-   "clicks_mtd": 368,
-   "ctr_mtd": 2.43
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-06",
-   "spend_today": 175.82,
-   "impressions_today": 559,
-   "clicks_today": 12,
-   "ctr_today": 2.15,
-   "spend_mtd": 1255.45,
-   "impressions_mtd": 4016,
-   "clicks_mtd": 87,
-   "ctr_mtd": 2.17
-  }
+  {"id": "120252592269270412", "name": "Schedule | ADV | Video | 19Nov26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-19", "last_active": "2026-12-06", "spend_today": 272.97, "impressions_today": 612, "clicks_today": 15, "ctr_today": 2.45, "spend_mtd": 4892.75, "impressions_mtd": 15250, "clicks_mtd": 372, "ctr_mtd": 2.44},
+  {"id": "120252751248830412", "name": "Schedule | ADV | Video | 01Dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-30", "last_active": "2026-12-03", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0, "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18},
+  {"id": "120252838300310412", "name": "Schedule | MA | Video | 04dec26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-12-04", "last_active": "2026-12-06", "spend_today": 224.95, "impressions_today": 725, "clicks_today": 15, "ctr_today": 2.07, "spend_mtd": 1304.73, "impressions_mtd": 4184, "clicks_mtd": 90, "ctr_mtd": 2.15}
  ]
 }
