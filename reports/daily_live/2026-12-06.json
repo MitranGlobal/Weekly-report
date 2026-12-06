@@ -1,16 +1,16 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T22:09:12+05:30",
+ "generated_at": "2026-12-06T23:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1747.56,
-  "impressions": 4710.0,
-  "reach": 4118.0,
-  "link_clicks": 71.0,
+  "spend": 1905.41,
+  "impressions": 5393.0,
+  "reach": 4600.0,
+  "link_clicks": 85.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-06",
-   "spend_today": 882.98,
-   "impressions_today": 1950,
-   "clicks_today": 52,
-   "ctr_today": 2.67,
-   "spend_mtd": 5506.57,
-   "impressions_mtd": 16596,
-   "clicks_mtd": 409,
-   "ctr_mtd": 2.46
+   "spend_today": 970.42,
+   "impressions_today": 2268,
+   "clicks_today": 62,
+   "ctr_today": 2.73,
+   "spend_mtd": 5594.01,
+   "impressions_mtd": 16914,
+   "clicks_mtd": 419,
+   "ctr_mtd": 2.48
   },
   {
    "id": "120252838300310412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-06",
-   "spend_today": 864.58,
-   "impressions_today": 2760,
-   "clicks_today": 60,
-   "ctr_today": 2.17,
-   "spend_mtd": 1944.36,
-   "impressions_mtd": 6225,
-   "clicks_mtd": 135,
-   "ctr_mtd": 2.17
+   "spend_today": 934.99,
+   "impressions_today": 3125,
+   "clicks_today": 76,
+   "ctr_today": 2.43,
+   "spend_mtd": 2014.77,
+   "impressions_mtd": 6590,
+   "clicks_mtd": 151,
+   "ctr_mtd": 2.29
   }
  ],
  "crm": {
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 9,
- "cost_per_lead": 194.17333333333332,
+ "cost_per_lead": 211.71222222222224,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,15 +75,15 @@
   },
   {
    "level": "warn",
-   "text": "Hourly run at 2026-12-06 22:07 IST, replacing the 21:08 IST snapshot. Meta account totals for 6 Dec so far: Rs 1,747.56 spent, 4,710 impressions, 4,118 reach, 71 link clicks. Meta's own lead and purchase fields are null, so they are 0; the CRM count is the headline."
+   "text": "Hourly run at 2026-12-06 23:10 IST, replacing the 22:07 IST snapshot. Meta account totals for 6 Dec so far: Rs 1,905.41 spent, 5,393 impressions, 4,600 reach, 85 link clicks. Meta's own lead and purchase fields are null, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 9 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), nine different contacts, no test names or internal addresses, none dropped. Sanity check 9 = 9 + 0. Up from 7 at the 21:08 run."
+   "text": "CRM: 9 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), nine different contacts, no test names or internal addresses, none dropped. Sanity check 9 = 9 + 0. Unchanged since the 22:07 run."
   },
   {
    "level": "warn",
-   "text": "Month check: none of today's nine contacts submitted the form earlier in December (checked 30 Nov 18:30 UTC to 5 Dec 18:30 UTC, 52 rows), so all nine count toward the December cumulative total."
+   "text": "Month check: the same nine contacts were checked against the form submissions of 30 Nov 18:30 UTC to 5 Dec 18:30 UTC at the 22:07 run and none had submitted earlier in December, so all nine count toward the December cumulative total."
   },
   {
    "level": "warn",
@@ -91,7 +91,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the two ACTIVE campaigns, 'Schedule | MA | Video | 04dec26' (Rs 864.58 today) and 'Schedule | ADV | Video | 19Nov26' (Rs 882.98 today), add up exactly to the account total of Rs 1,747.56. The paused 'Schedule | ADV | Video | 01Dec26' (Rs 2,451.19 spent this month, nothing today) is left out per this run's ACTIVE-or-same-day rule. data/raw_today/README.md asks for paused campaigns with month-to-date spend too; the two rules disagree and this run followed the stricter one, as the 21:08 run did."
+   "text": "Campaigns: the two ACTIVE campaigns, 'Schedule | MA | Video | 04dec26' (Rs 934.99 today) and 'Schedule | ADV | Video | 19Nov26' (Rs 970.42 today), add up exactly to the account total of Rs 1,905.41. The paused 'Schedule | ADV | Video | 01Dec26' (Rs 2,451.19 spent this month, nothing today) is left out per this run's ACTIVE-or-same-day rule, as the earlier runs today did. Campaign-level month-to-date totals come from Meta's campaign view and sit about Rs 126 above the account-level month-to-date total; not reconciled, shown as Meta reports them."
   },
   {
    "level": "warn",
