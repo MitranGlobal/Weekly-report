@@ -1,29 +1,30 @@
 {
  "date": "2026-12-06",
- "pulled_at": "2026-12-06T13:08:00+05:30",
+ "pulled_at": "2026-12-06T14:12:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 720.68,
-  "impressions": 1829,
-  "reach": 1756,
-  "link_clicks": 31,
+  "spend": 856.2,
+  "impressions": 2122,
+  "reach": 1988,
+  "link_clicks": 33,
   "leads": 0,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 4,
+  "form_fills_all": 6,
+  "form_fills_meta": 6,
+  "leads_meta_unique": 6,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 4,
  "notes": [
-  "Run at 2026-12-06T13:08:00+05:30 IST (hourly scheduled run), replacing the 12:08 IST snapshot. Meta account-level totals for 6 Dec so far: Rs 720.68 spent, 1,829 impressions, 1,756 reach, 31 link clicks. Meta's own lead field is null, so it is 0, and the purchase field is not supported at account level, so it is 0; the CRM count is the headline.",
-  "CRM: 4 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), four different contacts, no tests, none dropped. Sanity check 4 = 4 + 0. Meta reports 0 leads against 4 in the CRM; the build flags the gap.",
+  "Hourly run at 2026-12-06T14:12:00+05:30 IST, replacing the 13:08 IST snapshot. Meta account-level totals for 6 Dec so far: Rs 856.20 spent, 2,122 impressions, 1,988 reach, 33 link clicks. Meta's own lead field is null, so it is 0, and the purchase field is not supported at account level, so it is 0; the CRM count is the headline.",
+  "CRM: 6 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), six different contacts, no tests (names and emails checked), none dropped. Sanity check 6 = 6 + 0. Meta reports 0 leads against 6 in the CRM; the build flags the gap.",
   "Bookings: 0 CRM deals created 6 Dec IST across Appointment Booked, Reschedule, Show up, No show up, Payment done and Won (the newest deal in each stage was created 5 Dec or earlier, and no stage has a 6 Dec deal).",
-  "Campaign slices: two ACTIVE campaigns spent today, 'Schedule | ADV | Video | 19Nov26' Rs 373.59 and 'Schedule | MA | Video | 04dec26' Rs 347.09, which add up exactly to the account total of Rs 720.68. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so it is in the month-to-date list but not in today's slice.",
+  "Campaign slices: two ACTIVE campaigns spent today, 'Schedule | ADV | Video | 19Nov26' Rs 433.89 and 'Schedule | MA | Video | 04dec26' Rs 422.31, which add up exactly to the account total of Rs 856.20. 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today, so it is in the month-to-date list but not in today's slice.",
+  "Campaign month-to-date rows sum to Rs 9,010.07, while the daily account rows for 1-6 Dec in data/raw_month sum to Rs 8,885.20. The Rs 124.87 gap has not been investigated; the daily rows are the figures used for the monthly calendar.",
   "Ad sync: get_ad_connection_health reports 'degraded'. Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 4. The Meta numbers above come straight from the Meta Ads pull and are current. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation → Ad Launcher → Settings."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-06"},
@@ -36,8 +37,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-06",
-   "spend_today": 373.59, "impressions_today": 801, "clicks_today": 22, "ctr_today": 2.75,
-   "spend_mtd": 4994.96, "impressions_mtd": 15442, "clicks_mtd": 379, "ctr_mtd": 2.45
+   "spend_today": 433.89, "impressions_today": 896, "clicks_today": 23, "ctr_today": 2.57,
+   "spend_mtd": 5056.79, "impressions_mtd": 15535, "clicks_mtd": 380, "ctr_mtd": 2.45
   },
   {
    "id": "120252751248830412",
@@ -58,8 +59,8 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-06",
-   "spend_today": 347.09, "impressions_today": 1028, "clicks_today": 20, "ctr_today": 1.95,
-   "spend_mtd": 1428.87, "impressions_mtd": 4499, "clicks_mtd": 95, "ctr_mtd": 2.11
+   "spend_today": 422.31, "impressions_today": 1226, "clicks_today": 23, "ctr_today": 1.88,
+   "spend_mtd": 1502.09, "impressions_mtd": 4687, "clicks_mtd": 98, "ctr_mtd": 2.09
   }
  ]
 }
