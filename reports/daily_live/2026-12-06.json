@@ -1,54 +1,20 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T19:08:00+05:30",
+ "generated_at": "2026-12-06T20:08:27+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1360.12,
-  "impressions": 3508.0,
-  "reach": 3184.0,
-  "link_clicks": 52.0,
+  "spend": 1475.44,
+  "impressions": 3792.0,
+  "reach": 3491.0,
+  "link_clicks": 56.0,
   "leads": 0.0,
   "purchases": 0.0
  },
  "campaigns": [
-  {
-   "id": "120252592269270412",
-   "name": "Schedule | ADV | Video | 19Nov26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-19",
-   "last_active": "2026-12-06",
-   "spend_today": 722.79,
-   "impressions_today": 1481,
-   "clicks_today": 34,
-   "ctr_today": 2.3,
-   "spend_mtd": 5346.07,
-   "impressions_mtd": 16126,
-   "clicks_mtd": 391,
-   "ctr_mtd": 2.42
-  },
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
-  },
   {
    "id": "120252838300310412",
    "name": "Schedule | MA | Video | 04dec26",
@@ -57,14 +23,31 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-06",
-   "spend_today": 634.39,
-   "impressions_today": 2016,
-   "clicks_today": 43,
-   "ctr_today": 2.13,
-   "spend_mtd": 1714.17,
-   "impressions_mtd": 5481,
-   "clicks_mtd": 118,
-   "ctr_mtd": 2.15
+   "spend_today": 726.67,
+   "impressions_today": 2234,
+   "clicks_today": 47,
+   "ctr_today": 2.1,
+   "spend_mtd": 1806.45,
+   "impressions_mtd": 5699,
+   "clicks_mtd": 122,
+   "ctr_mtd": 2.14
+  },
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-12-06",
+   "spend_today": 748.77,
+   "impressions_today": 1558,
+   "clicks_today": 38,
+   "ctr_today": 2.44,
+   "spend_mtd": 5372.36,
+   "impressions_mtd": 16204,
+   "clicks_mtd": 395,
+   "ctr_mtd": 2.44
   }
  ],
  "crm": {
@@ -75,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 7,
- "cost_per_lead": 194.30285714285714,
+ "cost_per_lead": 210.77714285714288,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -92,23 +75,23 @@
   },
   {
    "level": "warn",
-   "text": "Hourly run at 2026-12-06T19:08 IST, replacing the 18:08 IST snapshot. Meta account-level totals for 6 Dec so far: Rs 1,360.12 spent, 3,508 impressions, 3,184 reach, 52 link clicks. Meta's own lead field is null, so it is 0; the CRM count is the headline."
+   "text": "Hourly run at 2026-12-06T20:08:27+05:30 IST, replacing the 19:08 IST snapshot. Meta account totals for 6 Dec so far: Rs 1,475.44 spent, 3,792 impressions, 3,491 reach, 56 link clicks. Meta's own lead and purchase fields are null, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 7 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), seven different contacts, no tests, none dropped. Sanity check 7 = 7 + 0. The latest submission came in at 14:10 IST, so the count has not moved since the 18:08 run. Meta reports 0 leads against 7 in the CRM; the build flags the gap."
+   "text": "CRM: 7 'Condtioning Lead 2.0' submissions in the window 5 Dec 18:30 UTC to 6 Dec 18:30 UTC (6 Dec IST), all Meta-ad visitors (fbclid and fb-ad), seven different contacts, no test names or internal addresses, none dropped. Sanity check 7 = 7 + 0. The count has not moved since the 19:08 run."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 6 Dec IST across Appointment Booked, Reschedule, Show up, No show up, Payment done and Won (newest deals in Appointment Booked and Show up were created 5 Dec; Reschedule has no deals; Payment done and Won hold only older deals)."
+   "text": "Bookings: 0 CRM deals created 6 Dec IST across Appointment Booked (35 deals, newest created 5 Dec), Reschedule (none), Show up (32, newest created 5 Dec), No show up (17, newest 30 Nov), Payment done (stage does not exist in the 2.0 Vsl Pipeline) and Won (none)."
   },
   {
    "level": "warn",
-   "text": "Campaign rows: two ACTIVE campaigns spent today, 'Schedule | ADV | Video | 19Nov26' Rs 722.79 and 'Schedule | MA | Video | 04dec26' Rs 634.39, which add up to Rs 1,357.18 against the account total of Rs 1,360.12 (Rs 2.94 not attributed to a campaign by the Meta pull). 'Schedule | ADV | Video | 01Dec26' is PAUSED with no spend today but ran this month (Rs 2,451.19 MTD), so it stays in the list per the Campaign explorer rule (active or paused, any MTD spend)."
+   "text": "Campaigns: this run pulled ACTIVE campaigns only, as its instructions say. The two ACTIVE campaigns, 'Schedule | MA | Video | 04dec26' (Rs 726.67) and 'Schedule | ADV | Video | 19Nov26' (Rs 748.77), add up exactly to the account total of Rs 1,475.44. The paused 'Schedule | ADV | Video | 01Dec26' (Rs 2,451.19 spent this month, nothing today) is left out of this run's list; RUNBOOK and data/raw_today/README.md would keep it."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'degraded'. Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 4. The Meta numbers above come straight from the Meta Ads pull and are current. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation → Ad Launcher → Settings."
+   "text": "Ad sync: get_ad_connection_health reports 'degraded'. Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 4. The CRM's own cost-per-lead may lag; leads and bookings are still live. Fix in Lead Generation → Ad Launcher → Settings."
   }
  ]
 }
