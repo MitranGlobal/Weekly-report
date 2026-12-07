@@ -1,16 +1,16 @@
 {
  "date": "2026-12-07",
- "pulled_at": "2026-12-07T13:10:00+05:30",
+ "pulled_at": "2026-12-07T14:15:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 979.05,
-  "impressions": 2474,
-  "reach": 2322,
-  "link_clicks": 44,
+  "spend": 1024.42,
+  "impressions": 2654,
+  "reach": 2470,
+  "link_clicks": 45,
   "leads": 0,
   "purchases": 0
  },
@@ -23,12 +23,11 @@
  },
  "ad_sync_stale_days": 5,
  "notes": [
-  "Run at 13:10 IST, 7 Dec (hourly refresh; previous runs 11:08 and 12:09). Meta account totals for 7 Dec so far: Rs 979.05 spent, 2,474 impressions, 2,322 reach, 44 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline.",
-  "CRM: 2 'Condtioning Lead 2.0' submissions in the window 6 Dec 18:30 UTC to 7 Dec 18:30 UTC, both Meta-ad visitors (fb-ad, fbclid, utm_id 120252838300310412), both from different contacts with genuine answers (not tests). Nothing dropped. Form fills unchanged since the 12:09 run.",
-  "Bookings: 0 CRM deals created 7 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Reschedule has no deals in this pipeline. Newest created_at per stage: Appointment Booked 5 Dec, Show up 5 Dec, No show up 1 Dec, Payment done 6 Sep, Won 3 Sep.",
-  "Campaigns: ACTIVE spend today is Rs 979.05, matching the account total exactly: 'Schedule | ADV | Video | 19Nov26' Rs 509.04 and 'Schedule | MA | Video | 04dec26' Rs 470.01. The paused 'Schedule | ADV | Video | 01Dec26' (Rs 2,451.19 month-to-date, nothing today) is included, following data/raw_today/README.md (month-to-date list, paused or not). Note: the run brief asked for an ACTIVE-only campaign list, but the README's campaign rules and RUNBOOK call for the month-to-date list including paused campaigns, so the README was followed.",
-  "Ad sync: get_ad_connection_health reports 'degraded' (stale). Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 5. Leads and bookings are still live; the CRM's own cost-per-lead may lag. Fix in Lead Generation → Ad Launcher → Settings.",
-  "Month-to-date campaign total (Rs 11,183.66) is higher than the sum of the daily rows in data/raw_month/2026-12.json for 1 to 6 Dec plus today (Rs 10,913.46). Those daily rows were pulled at earlier times, so the gap is expected to reflect Meta revising recent days; not reconciled further this run."
+  "Run at 14:15 IST, 7 Dec (hourly refresh; earlier runs 11:08, 12:09, 13:10). Meta account totals for 7 Dec so far: Rs 1,024.42 spent, 2,654 impressions, 2,470 reach, 45 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline.",
+  "CRM: 2 'Condtioning Lead 2.0' submissions in the window 6 Dec 18:30 UTC to 7 Dec 18:30 UTC, both Meta-ad visitors (fb-ad, fbclid, campaign 'Schedule | MA | Video | 04dec26'), from two different contacts with genuine answers (not tests). Nothing dropped. Form fills unchanged since the earlier runs.",
+  "Bookings: 0 CRM deals created 7 Dec IST in any booked stage. Newest created_at per stage: Appointment Booked 5 Dec, Show up 5 Dec, No show up 1 Dec, Reschedule none in this pipeline, Won none, Payment done stage does not exist in the 2.0 Vsl Pipeline.",
+  "Campaigns: ACTIVE spend today is Rs 1,024.42, matching the account total exactly: 'Schedule | ADV | Video | 19Nov26' Rs 524.97 and 'Schedule | MA | Video | 04dec26' Rs 499.45. The paused 'Schedule | ADV | Video | 01Dec26' (Rs 2,451.19 month-to-date, nothing today) is included because data/raw_today/README.md and the Campaign explorer card design ('active or paused') call for the month-to-date list. The run brief asked to omit paused campaigns with no spend today; that conflicts with the README, and the README was followed, as in the 13:10 run. Drop that row here if the brief is the intended rule.",
+  "Ad sync: get_ad_connection_health reports 'degraded' (stale). Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 5. Leads and bookings are still live; the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,14 +42,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-07",
-   "spend_today": 509.04,
-   "impressions_today": 1259,
-   "clicks_today": 28,
-   "ctr_today": 2.22,
-   "spend_mtd": 6180.39,
-   "impressions_mtd": 18424,
-   "clicks_mtd": 452,
-   "ctr_mtd": 2.45
+   "spend_today": 524.97,
+   "impressions_today": 1313,
+   "clicks_today": 30,
+   "ctr_today": 2.28,
+   "spend_mtd": 6196.32,
+   "impressions_mtd": 18478,
+   "clicks_mtd": 454,
+   "ctr_mtd": 2.46
   },
   {
    "id": "120252838300310412",
@@ -60,14 +59,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-07",
-   "spend_today": 470.01,
-   "impressions_today": 1215,
+   "spend_today": 499.45,
+   "impressions_today": 1341,
    "clicks_today": 30,
-   "ctr_today": 2.47,
-   "spend_mtd": 2552.08,
-   "impressions_mtd": 8124,
+   "ctr_today": 2.24,
+   "spend_mtd": 2581.8,
+   "impressions_mtd": 8255,
    "clicks_mtd": 188,
-   "ctr_mtd": 2.31
+   "ctr_mtd": 2.28
   },
   {
    "id": "120252751248830412",
