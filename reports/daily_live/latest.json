@@ -1,16 +1,16 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T20:08:14+05:30",
+ "generated_at": "2026-12-07T21:08:34+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1345.91,
-  "impressions": 3757.0,
-  "reach": 3389.0,
-  "link_clicks": 54.0,
+  "spend": 1426.31,
+  "impressions": 3973.0,
+  "reach": 3563.0,
+  "link_clicks": 57.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-07",
-   "spend_today": 621.63,
-   "impressions_today": 1698,
-   "clicks_today": 38,
-   "ctr_today": 2.24,
-   "spend_mtd": 6293.1,
-   "impressions_mtd": 18865,
-   "clicks_mtd": 462,
+   "spend_today": 655.55,
+   "impressions_today": 1804,
+   "clicks_today": 41,
+   "ctr_today": 2.27,
+   "spend_mtd": 6327.02,
+   "impressions_mtd": 18971,
+   "clicks_mtd": 465,
    "ctr_mtd": 2.45
   },
   {
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-07",
-   "spend_today": 724.28,
-   "impressions_today": 2059,
-   "clicks_today": 38,
-   "ctr_today": 1.85,
-   "spend_mtd": 2809.9,
-   "impressions_mtd": 8981,
-   "clicks_mtd": 196,
-   "ctr_mtd": 2.18
+   "spend_today": 770.76,
+   "impressions_today": 2169,
+   "clicks_today": 43,
+   "ctr_today": 1.98,
+   "spend_mtd": 2856.5,
+   "impressions_mtd": 9092,
+   "clicks_mtd": 201,
+   "ctr_mtd": 2.21
   },
   {
    "id": "120252751248830412",
@@ -75,7 +75,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 672.955,
+ "cost_per_lead": 713.155,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -92,7 +92,7 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-07T20:08:14+05:30 (7 Dec, hourly refresh, partial day). Meta account totals for 7 Dec so far: Rs 1,345.91 spent, 3,757 impressions, 3,389 reach, 54 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
+   "text": "Run at 2026-12-07T21:08:34+05:30 (7 Dec, hourly refresh, partial day). Meta account totals for 7 Dec so far: Rs 1,426.31 spent, 3,973 impressions, 3,563 reach, 57 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
@@ -104,7 +104,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the two ACTIVE campaigns' today spend (724.28 + 621.63 = 1,345.91) matches the account total exactly. The paused 'Schedule | ADV | Video | 01Dec26' is included because it has month-to-date spend (Rs 2,451.19), per data/raw_today/README.md's month-to-date rule."
+   "text": "Campaigns: the two ACTIVE campaigns' today spend (770.76 + 655.55 = 1,426.31) matches the account total exactly. The paused 'Schedule | ADV | Video | 01Dec26' is included because it has month-to-date spend (Rs 2,451.19), per data/raw_today/README.md's month-to-date rule."
   },
   {
    "level": "warn",
