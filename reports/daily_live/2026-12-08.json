@@ -1,15 +1,15 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T03:08:25+05:30",
+ "generated_at": "2026-12-08T04:07:30+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 45.66,
-  "impressions": 181.0,
-  "reach": 171.0,
+  "spend": 65.29,
+  "impressions": 237.0,
+  "reach": 211.0,
   "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-08",
-   "spend_today": 5.13,
-   "impressions_today": 33,
+   "spend_today": 10.73,
+   "impressions_today": 54,
    "clicks_today": 0,
    "ctr_today": 0,
-   "spend_mtd": 6461.51,
-   "impressions_mtd": 19397,
+   "spend_mtd": 6467.11,
+   "impressions_mtd": 19418,
    "clicks_mtd": 474,
    "ctr_mtd": 2.44
   },
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 40.53,
-   "impressions_today": 148,
-   "clicks_today": 3,
-   "ctr_today": 2.03,
-   "spend_mtd": 2993.74,
-   "impressions_mtd": 9714,
-   "clicks_mtd": 216,
-   "ctr_mtd": 2.22
+   "spend_today": 54.56,
+   "impressions_today": 183,
+   "clicks_today": 4,
+   "ctr_today": 2.19,
+   "spend_mtd": 3007.79,
+   "impressions_mtd": 9750,
+   "clicks_mtd": 217,
+   "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
@@ -92,11 +92,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-08T03:08:25+05:30 (8 Dec, early morning, day only just started). Meta account totals for 8 Dec so far: Rs 45.66 spent, 181 impressions, 171 reach, 1 link click, 0 Meta-counted leads. Campaign rows add up to the same spend (Rs 40.53 + Rs 5.13 = Rs 45.66)."
+   "text": "Run at 2026-12-08T04:07 IST (8 Dec, very early in the day). Meta account totals for 8 Dec so far: Rs 65.29 spent, 237 impressions, 211 reach, 1 link click, 0 Meta-counted leads. Campaign rows add up to the same spend (Rs 54.56 + Rs 10.73 = Rs 65.29)."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 7 Dec 18:30 UTC to 8 Dec 18:30 UTC (8 Dec IST) at the time of this run. Nothing to drop. Sanity check 0 = 0 + 0. Expect this to rise through the day."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 7 Dec 18:30 UTC to 8 Dec 18:30 UTC (8 Dec IST) at the time of this run. Nothing to drop. Sanity check 0 = 0 + 0. The same query for 7 Dec IST returned 3 Meta-ad submissions, so the query itself is working. Expect this to rise through the day."
   },
   {
    "level": "warn",
@@ -104,11 +104,15 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: 'Schedule | MA | Video | 04dec26' and 'Schedule | ADV | Video | 19Nov26' are ACTIVE and spent today (Rs 40.53 and Rs 5.13). The paused 'Schedule | ADV | Video | 01Dec26' has no spend today but is kept because it has month-to-date spend (Rs 2,451.19), as data/raw_today/README.md specifies."
+   "text": "Campaigns: 'Schedule | MA | Video | 04dec26' and 'Schedule | ADV | Video | 19Nov26' are ACTIVE and spent today (Rs 54.56 and Rs 10.73). The paused 'Schedule | ADV | Video | 01Dec26' has no spend today but is kept because it has month-to-date spend (Rs 2,451.19), as data/raw_today/README.md specifies."
   },
   {
    "level": "warn",
    "text": "Ad sync: get_ad_connection_health reports 'degraded' (stale). Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 6. Leads and bookings are still live; the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings."
+  },
+  {
+   "level": "warn",
+   "text": "Meta restatement check (not used in today's numbers): a daily breakdown for 1-8 Dec pulled in the same run shows that past days in data/raw_month/2026-12.json (2-7 Dec) are lower than Meta's current figures by Rs 277 in total (e.g. 5 Dec Rs 1,782.02 stored vs Rs 1,894.71 now). Campaign-level MTD (Rs 11,926.09) matches the restated daily sum (Rs 11,927.49 incl. today's live figure). Past monthly rows were left unchanged in this run; flagged for a decision."
   }
  ]
 }
