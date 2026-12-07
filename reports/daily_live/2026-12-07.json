@@ -1,15 +1,15 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T21:08:34+05:30",
+ "generated_at": "2026-12-07T22:08:50+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1426.31,
-  "impressions": 3973.0,
-  "reach": 3563.0,
+  "spend": 1481.04,
+  "impressions": 4172.0,
+  "reach": 3771.0,
   "link_clicks": 57.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-07",
-   "spend_today": 655.55,
-   "impressions_today": 1804,
-   "clicks_today": 41,
-   "ctr_today": 2.27,
-   "spend_mtd": 6327.02,
-   "impressions_mtd": 18971,
-   "clicks_mtd": 465,
-   "ctr_mtd": 2.45
+   "spend_today": 699.36,
+   "impressions_today": 1940,
+   "clicks_today": 42,
+   "ctr_today": 2.16,
+   "spend_mtd": 6370.83,
+   "impressions_mtd": 19107,
+   "clicks_mtd": 466,
+   "ctr_mtd": 2.44
   },
   {
    "id": "120252838300310412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-07",
-   "spend_today": 770.76,
-   "impressions_today": 2169,
+   "spend_today": 781.68,
+   "impressions_today": 2232,
    "clicks_today": 43,
-   "ctr_today": 1.98,
-   "spend_mtd": 2856.5,
-   "impressions_mtd": 9092,
+   "ctr_today": 1.93,
+   "spend_mtd": 2867.42,
+   "impressions_mtd": 9155,
    "clicks_mtd": 201,
-   "ctr_mtd": 2.21
+   "ctr_mtd": 2.2
   },
   {
    "id": "120252751248830412",
@@ -75,7 +75,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 713.155,
+ "cost_per_lead": 740.52,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -92,23 +92,27 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-07T21:08:34+05:30 (7 Dec, hourly refresh, partial day). Meta account totals for 7 Dec so far: Rs 1,426.31 spent, 3,973 impressions, 3,563 reach, 57 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
+   "text": "Run at 2026-12-07T22:08:50+05:30 (7 Dec, hourly refresh, partial day). Meta account totals for 7 Dec so far: Rs 1,481.04 spent, 4,172 impressions, 3,771 reach, 57 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 6 Dec 18:30 UTC to 7 Dec 18:30 UTC, both Meta-ad visitors (fb-ad, fbclid, campaign 'Schedule | MA | Video | 04dec26'), from two different contacts, no test names or internal addresses. Nothing dropped. Sanity check 2 = 2 + 0."
+   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 6 Dec 18:30 UTC to 7 Dec 18:30 UTC (7 Dec IST), both Meta-ad visitors (fb-ad, fbclid, campaign 'Schedule | MA | Video | 04dec26'), from two different contacts (Shallu Gupta and Kartik), no test names or internal addresses. Nothing dropped. Sanity check 2 = 2 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 7 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Newest created_at per stage: Appointment Booked 5 Dec, Show up 5 Dec, No show up 1 Dec, Reschedule none, Won none; the 2.0 Vsl Pipeline has no Payment done stage."
+   "text": "Bookings: 0 CRM deals created 7 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Newest created_at per stage: Appointment Booked 5 Dec, Show up 5 Dec, No show up 1 Dec, Reschedule none, Payment done Sep 2026 (Test-named record excluded from count), Won Sep 2026."
   },
   {
    "level": "warn",
-   "text": "Campaigns: the two ACTIVE campaigns' today spend (770.76 + 655.55 = 1,426.31) matches the account total exactly. The paused 'Schedule | ADV | Video | 01Dec26' is included because it has month-to-date spend (Rs 2,451.19), per data/raw_today/README.md's month-to-date rule."
+   "text": "Campaigns: the two ACTIVE campaigns' today spend (781.68 + 699.36 = 1,481.04) matches the account total exactly. The paused 'Schedule | ADV | Video | 01Dec26' is included because it has month-to-date spend (Rs 2,451.19), per data/raw_today/README.md's month-to-date rule."
   },
   {
    "level": "warn",
    "text": "Ad sync: get_ad_connection_health reports 'degraded' (stale). Meta data in the CRM runs only to 2 Dec 2026 (last successful sync 2 Dec 06:36 UTC), so ad_sync_stale_days is 5. Leads and bookings are still live; the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings."
+  },
+  {
+   "level": "warn",
+   "text": "Two CRM booking-stage lookups (Appointment Booked, Payment done) returned Bad Gateway on first try; both were re-run successfully on retry and read-only, so no double-write risk."
   }
  ]
 }
