@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "reports": [
+  {
+   "report_date": "2026-12-07",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "spend": 12560.64,
+   "results": 10.0,
+   "leads": 6.0,
+   "cost_per_result": 1256.0639999999999,
+   "headline": "₹12,561 brought 10 bookings at ₹1,256 each, up from ₹514 the week before (30 Nov–6 Dec); the CRM received 60 leads from the Meta ads (Meta itself counted 6), about ₹209 per lead.",
+   "result_label": "bookings",
+   "pdf": "reports/files/MiTran-Meta-Weekly-2026-12-07.pdf",
+   "account": {
+    "id": "392337929851918",
+    "name": "mitranglobal ad account"
+   },
+   "history": false
+  },
   {
    "report_date": "2026-11-30",
    "week_start": "2026-11-23",
