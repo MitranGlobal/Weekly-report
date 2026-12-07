@@ -1,15 +1,15 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T02:08:44+05:30",
+ "generated_at": "2026-12-08T03:08:25+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 25.0,
-  "impressions": 147.0,
-  "reach": 133.0,
+  "spend": 45.66,
+  "impressions": 181.0,
+  "reach": 171.0,
   "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-08",
-   "spend_today": 2.02,
-   "impressions_today": 22,
+   "spend_today": 5.13,
+   "impressions_today": 33,
    "clicks_today": 0,
    "ctr_today": 0,
-   "spend_mtd": 6458.4,
-   "impressions_mtd": 19386,
+   "spend_mtd": 6461.51,
+   "impressions_mtd": 19397,
    "clicks_mtd": 474,
-   "ctr_mtd": 2.45
+   "ctr_mtd": 2.44
   },
   {
    "id": "120252838300310412",
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 22.98,
-   "impressions_today": 125,
+   "spend_today": 40.53,
+   "impressions_today": 148,
    "clicks_today": 3,
-   "ctr_today": 2.4,
-   "spend_mtd": 2976.19,
-   "impressions_mtd": 9691,
+   "ctr_today": 2.03,
+   "spend_mtd": 2993.74,
+   "impressions_mtd": 9714,
    "clicks_mtd": 216,
-   "ctr_mtd": 2.23
+   "ctr_mtd": 2.22
   },
   {
    "id": "120252751248830412",
@@ -92,7 +92,7 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-08T02:08:44+05:30 (8 Dec, early morning, day only just started). Meta account totals for 8 Dec so far: Rs 25.00 spent, 147 impressions, 133 reach, 1 link click, 0 Meta-counted leads. Campaign rows add up to the same spend (Rs 22.98 + Rs 2.02 = Rs 25.00)."
+   "text": "Run at 2026-12-08T03:08:25+05:30 (8 Dec, early morning, day only just started). Meta account totals for 8 Dec so far: Rs 45.66 spent, 181 impressions, 171 reach, 1 link click, 0 Meta-counted leads. Campaign rows add up to the same spend (Rs 40.53 + Rs 5.13 = Rs 45.66)."
   },
   {
    "level": "warn",
@@ -100,11 +100,11 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 8 Dec IST in any booked stage (Appointment Booked newest created 5 Dec; Show up newest 5 Dec; No show up newest 1 Dec; Reschedule none; Won newest 3 Sep)."
+   "text": "Bookings: 0 CRM deals created 8 Dec IST in any booked stage. Checked across all pipelines (no pipeline filter): Appointment Booked (34, newest created 5 Dec), Reschedule (none), Show up (41, newest 5 Dec), No show up (18, newest 1 Dec), Payment done (6, newest 6 Sep), Won (2, newest 3 Sep)."
   },
   {
    "level": "warn",
-   "text": "Campaigns: 'Schedule | MA | Video | 04dec26' and 'Schedule | ADV | Video | 19Nov26' are ACTIVE and spent today (Rs 22.98 and Rs 2.02). The paused 'Schedule | ADV | Video | 01Dec26' has no spend today but is kept because it has month-to-date spend (Rs 2,451.19), as data/raw_today/README.md specifies."
+   "text": "Campaigns: 'Schedule | MA | Video | 04dec26' and 'Schedule | ADV | Video | 19Nov26' are ACTIVE and spent today (Rs 40.53 and Rs 5.13). The paused 'Schedule | ADV | Video | 01Dec26' has no spend today but is kept because it has month-to-date spend (Rs 2,451.19), as data/raw_today/README.md specifies."
   },
   {
    "level": "warn",
