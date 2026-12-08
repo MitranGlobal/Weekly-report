@@ -1,16 +1,16 @@
 {
  "date": "2026-12-08",
- "pulled_at": "2026-12-08T17:08:56+05:30",
+ "pulled_at": "2026-12-08T18:09:01+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1139.07,
-  "impressions": 3320,
-  "reach": 3076,
-  "link_clicks": 53,
+  "spend": 1184.85,
+  "impressions": 3475,
+  "reach": 3208,
+  "link_clicks": 54,
   "leads": 0,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 6,
  "notes": [
-  "Run at 2026-12-08T17:08:56+05:30 IST (8 Dec, partial day, hourly refresh). Meta account totals for 8 Dec so far: Rs 1,139.07 spent, 3,320 impressions, 3,076 reach, 53 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline.",
-  "Campaign rows for today add up to Rs 1,139.07 (Rs 570.56 + Rs 568.51) and 3,320 impressions (1,980 + 1,340), exactly matching the account totals.",
-  "CRM: 8 'Condtioning Lead 2.0' submissions in the window 7 Dec 18:30 UTC to 8 Dec 18:30 UTC (8 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), 7 distinct contacts (one contact submitted twice, counted once), no test entries (names and emails checked), nothing dropped. Sanity check 8 = 8 + 0.",
-  "Bookings: 0 CRM deals created 8 Dec IST in any booked stage. Checked Appointment Booked (34, newest created 5 Dec), Reschedule (0), Show up (32, newest 5 Dec), No show up (18, newest 1 Dec), Won (0). The 2.0 Vsl Pipeline has no 'Payment done' stage. The RUNBOOK rule (any booked stage) was applied; none were created today.",
-  "Campaigns: the two ACTIVE campaigns' today spend (570.56 + 568.51 = 1,139.07) and impressions (1,980 + 1,340 = 3,320) match the account totals exactly. The paused 'Schedule | ADV | Video | 01Dec26' had no spend today, so it is left out of the campaigns array per this run's instruction (the README's month-to-date rule would otherwise include it: Rs 2,451.19 MTD).",
+  "Run at 2026-12-08T18:09:01+05:30 IST (8 Dec, partial day, hourly refresh). Meta account totals for 8 Dec so far: Rs 1,184.85 spent, 3,475 impressions, 3,208 reach, 54 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline.",
+  "Campaign rows for today add up to Rs 1,184.85 (Rs 586.53 + Rs 598.32) and 3,475 impressions (2,038 + 1,437), exactly matching the account totals.",
+  "CRM: 8 'Condtioning Lead 2.0' submissions in the window 7 Dec 18:30 UTC to 8 Dec 18:30 UTC (8 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), 7 distinct contacts (one contact submitted twice, counted once), no test entries, nothing dropped. Sanity check 8 = 8 + 0.",
+  "Bookings: 0 CRM deals created 8 Dec IST in any booked stage. Checked Appointment Booked (34, newest created 5 Dec), Reschedule (0), Show up (32, newest 5 Dec), No show up (18, newest 1 Dec), Won (0). The RUNBOOK rule (any booked stage) was applied; none were created today.",
+  "Campaigns: 'Schedule | MA | Video | 04dec26' was ACTIVE earlier today and was paused at 17:30 IST; it spent Rs 586.53 today, so it is included as a same-day spender. 'Schedule | ADV | Video | 19Nov26' is ACTIVE. The paused 'Schedule | ADV | Video | 01Dec26' had no spend today and is left out per this run's instruction.",
   "Ad sync: get_ad_connection_health reports 'degraded' (stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 6. Leads and bookings are still live; the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings."
  ],
  "campaigns_month_range": {
@@ -38,18 +38,18 @@
   {
    "id": "120252838300310412",
    "name": "Schedule | MA | Video | 04dec26",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 570.56,
-   "impressions_today": 1980,
-   "clicks_today": 45,
-   "ctr_today": 2.27,
-   "spend_mtd": 3528.88,
-   "impressions_mtd": 11570,
-   "clicks_mtd": 259,
+   "spend_today": 586.53,
+   "impressions_today": 2038,
+   "clicks_today": 46,
+   "ctr_today": 2.26,
+   "spend_mtd": 3544.85,
+   "impressions_mtd": 11628,
+   "clicks_mtd": 260,
    "ctr_mtd": 2.24
   },
   {
@@ -60,14 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-08",
-   "spend_today": 568.51,
-   "impressions_today": 1340,
+   "spend_today": 598.32,
+   "impressions_today": 1437,
    "clicks_today": 27,
-   "ctr_today": 2.01,
-   "spend_mtd": 7026.65,
-   "impressions_mtd": 20716,
+   "ctr_today": 1.88,
+   "spend_mtd": 7056.46,
+   "impressions_mtd": 20813,
    "clicks_mtd": 501,
-   "ctr_mtd": 2.42
+   "ctr_mtd": 2.41
   }
  ]
 }
