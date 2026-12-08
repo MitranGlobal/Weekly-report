@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T01:08:44+05:30",
+ "generated_at": "2026-12-09T02:08:28+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 18.72,
-  "impressions": 90.0,
-  "reach": 78.0,
-  "link_clicks": 1.0,
+  "spend": 26.34,
+  "impressions": 124.0,
+  "reach": 117.0,
+  "link_clicks": 3.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-09",
-   "spend_today": 18.72,
-   "impressions_today": 90,
-   "clicks_today": 4,
-   "ctr_today": 4.44,
-   "spend_mtd": 7370.06,
-   "impressions_mtd": 21766,
-   "clicks_mtd": 524,
+   "spend_today": 26.34,
+   "impressions_today": 124,
+   "clicks_today": 5,
+   "ctr_today": 4.03,
+   "spend_mtd": 7378.43,
+   "impressions_mtd": 21802,
+   "clicks_mtd": 525,
    "ctr_mtd": 2.41
   },
   {
@@ -92,11 +92,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-09T01:08:44+05:30 (9 Dec, early in the India day, hourly refresh). Meta account totals for 9 Dec so far: Rs 18.72 spent, 90 impressions, 78 reach, 1 link click. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
+   "text": "Run at 2026-12-09T02:08:28+05:30 (9 Dec, early in the India day, hourly refresh). Meta account totals for 9 Dec so far: Rs 26.34 spent, 124 impressions, 117 reach, 3 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "Campaign rows for today add up to Rs 18.72 and 90 impressions, exactly matching the account totals (only 'Schedule | ADV | Video | 19Nov26' spent today)."
+   "text": "Campaign rows for today add up to Rs 26.34 and 124 impressions, exactly matching the account totals (only 'Schedule | ADV | Video | 19Nov26' spent today)."
   },
   {
    "level": "warn",
@@ -104,11 +104,11 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 9 Dec IST in any booked stage. Appointment Booked (newest created 5 Dec), Reschedule (none), Show up (newest created 5 Dec), No show up (newest created 1 Dec), Payment done (no such stage in this pipeline), Won (none)."
+   "text": "Bookings: 0 CRM deals created 9 Dec IST in any booked stage (newest created dates: Appointment Booked 5 Dec, Show up 5 Dec, No show up 1 Dec, Reschedule none, Payment done 6 Sep, Won 3 Sep). Bookings use the 'Appointment Booked or any later stage' rule from RUNBOOK."
   },
   {
    "level": "warn",
-   "text": "Campaigns: listed by the same rule as RUNBOOK and data/raw_today/README.md (every campaign with spend month-to-date, ACTIVE or paused, so the table adds up to the month's spend). 'Schedule | MA | Video | 04dec26' and 'Schedule | ADV | Video | 01Dec26' are PAUSED with no spend today."
+   "text": "Campaigns: month-to-date list per data/raw_today/README.md (every campaign with spend this month, ACTIVE or paused), so it adds up to the month's spend. The two PAUSED campaigns had no spend today."
   },
   {
    "level": "warn",
