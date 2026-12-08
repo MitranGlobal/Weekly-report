@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T03:08:53+05:30",
+ "generated_at": "2026-12-09T04:08:05+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 35.7,
-  "impressions": 158.0,
-  "reach": 151.0,
-  "link_clicks": 3.0,
+  "spend": 38.19,
+  "impressions": 170.0,
+  "reach": 164.0,
+  "link_clicks": 4.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-09",
-   "spend_today": 35.7,
-   "impressions_today": 158,
+   "spend_today": 38.19,
+   "impressions_today": 170,
    "clicks_today": 7,
-   "ctr_today": 4.43,
-   "spend_mtd": 7388.68,
-   "impressions_mtd": 21837,
+   "ctr_today": 4.12,
+   "spend_mtd": 7391.17,
+   "impressions_mtd": 21849,
    "clicks_mtd": 527,
    "ctr_mtd": 2.41
   },
@@ -92,11 +92,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-09T03:08:53+05:30 (9 Dec, hourly refresh). Meta account totals for 9 Dec so far: Rs 35.70 spent, 158 impressions, 151 reach, 3 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
+   "text": "Run at 2026-12-09T04:08:05+05:30 (9 Dec, hourly refresh). Meta account totals for 9 Dec so far: Rs 38.19 spent, 170 impressions, 164 reach, 4 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "Campaign rows for today: only 'Schedule | ADV | Video | 19Nov26' spent today (Rs 35.70, 158 impressions), matching the account total for the same pull."
+   "text": "Campaign rows for today: only 'Schedule | ADV | Video | 19Nov26' has spent today (Rs 38.19, 170 impressions), matching the account total for the same pull."
   },
   {
    "level": "warn",
@@ -108,7 +108,7 @@
   },
   {
    "level": "warn",
-   "text": "Month-to-date campaigns (1-9 Dec) add up to Rs 13,396.23 against the account's Rs 13,397.19 MTD (within Rs 1)."
+   "text": "Month-to-date campaigns (1-9 Dec) add up to Rs 13,398.72 against the account's Rs 13,398.72 MTD (within Rs 1)."
   },
   {
    "level": "warn",
