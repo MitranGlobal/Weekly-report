@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T00:09:01+05:30",
+ "generated_at": "2026-12-09T01:08:44+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
-  "link_clicks": 0.0,
+  "spend": 18.72,
+  "impressions": 90.0,
+  "reach": 78.0,
+  "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,15 +22,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 7348.73,
-   "impressions_mtd": 21667,
-   "clicks_mtd": 520,
-   "ctr_mtd": 2.4
+   "last_active": "2026-12-09",
+   "spend_today": 18.72,
+   "impressions_today": 90,
+   "clicks_today": 4,
+   "ctr_today": 4.44,
+   "spend_mtd": 7370.06,
+   "impressions_mtd": 21766,
+   "clicks_mtd": 524,
+   "ctr_mtd": 2.41
   },
   {
    "id": "120252838300310412",
@@ -44,8 +44,8 @@
    "impressions_today": 0,
    "clicks_today": 0,
    "ctr_today": 0,
-   "spend_mtd": 3555.94,
-   "impressions_mtd": 11670,
+   "spend_mtd": 3556.36,
+   "impressions_mtd": 11673,
    "clicks_mtd": 261,
    "ctr_mtd": 2.24
   },
@@ -92,23 +92,27 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-09T00:09:01+05:30 (9 Dec, first hour of the India day). Meta account for 9 Dec: no spend, impressions or clicks recorded yet (Meta returned no metric fields for today, while the same query for yesterday returns full values). Zero is the correct figure for this run, not a failed pull."
+   "text": "Run at 2026-12-09T01:08:44+05:30 (9 Dec, early in the India day, hourly refresh). Meta account totals for 9 Dec so far: Rs 18.72 spent, 90 impressions, 78 reach, 1 link click. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC (9 Dec IST so far). Sanity check 0 = 0 + 0."
+   "text": "Campaign rows for today add up to Rs 18.72 and 90 impressions, exactly matching the account totals (only 'Schedule | ADV | Video | 19Nov26' spent today)."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 9 Dec IST in any booked stage. Appointment Booked (newest created 5 Dec), Reschedule (none), Show up (newest created 5 Dec), No show up (newest created 1 Dec), Won (none). The 2.0 Vsl Pipeline has no Payment done stage."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC so far (9 Dec IST). Sanity check 0 = 0 + 0."
   },
   {
    "level": "warn",
-   "text": "Campaigns: nothing spent today yet. Campaign rows are the three campaigns with spend this month (1 to 9 Dec). 'Schedule | ADV | Video | 19Nov26' is ACTIVE. 'Schedule | MA | Video | 04dec26' is PAUSED (last spend 8 Dec). 'Schedule | ADV | Video | 01Dec26' is PAUSED (last spend 3 Dec). Its MTD spend is Rs 2,451.19."
+   "text": "Bookings: 0 CRM deals created 9 Dec IST in any booked stage. Appointment Booked (newest created 5 Dec), Reschedule (none), Show up (newest created 5 Dec), No show up (newest created 1 Dec), Payment done (no such stage in this pipeline), Won (none)."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'degraded' (stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 7. Meta's own account data for 8 Dec has been returning normally, so the CRM's sync is the lagging part. Fix in Lead Generation -> Ad Launcher -> Settings."
+   "text": "Campaigns: listed by the same rule as RUNBOOK and data/raw_today/README.md (every campaign with spend month-to-date, ACTIVE or paused, so the table adds up to the month's spend). 'Schedule | MA | Video | 04dec26' and 'Schedule | ADV | Video | 01Dec26' are PAUSED with no spend today."
+  },
+  {
+   "level": "warn",
+   "text": "Ad sync: get_ad_connection_health reports 'degraded' (stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 7. Meta's own account data for 9 Dec is returning normally, so the CRM's sync is the lagging part. Fix in Lead Generation -> Ad Launcher -> Settings."
   }
  ]
 }
