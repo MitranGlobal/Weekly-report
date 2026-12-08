@@ -1,16 +1,16 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T22:10:00+05:30",
+ "generated_at": "2026-12-08T23:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1387.03,
-  "impressions": 4010.0,
-  "reach": 3667.0,
-  "link_clicks": 61.0,
+  "spend": 1435.47,
+  "impressions": 4202.0,
+  "reach": 3832.0,
+  "link_clicks": 63.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-08",
-   "spend_today": 793.71,
-   "impressions_today": 1942,
-   "clicks_today": 39,
-   "ctr_today": 2.01,
-   "spend_mtd": 7253.47,
-   "impressions_mtd": 21319,
-   "clicks_mtd": 513,
-   "ctr_mtd": 2.41
+   "spend_today": 839.6,
+   "impressions_today": 2129,
+   "clicks_today": 42,
+   "ctr_today": 1.97,
+   "spend_mtd": 7299.36,
+   "impressions_mtd": 21506,
+   "clicks_mtd": 516,
+   "ctr_mtd": 2.4
   },
   {
    "id": "120252838300310412",
@@ -40,12 +40,12 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 593.32,
-   "impressions_today": 2068,
+   "spend_today": 595.87,
+   "impressions_today": 2073,
    "clicks_today": 47,
    "ctr_today": 2.27,
-   "spend_mtd": 3551.89,
-   "impressions_mtd": 11660,
+   "spend_mtd": 3554.44,
+   "impressions_mtd": 11665,
    "clicks_mtd": 261,
    "ctr_mtd": 2.24
   }
@@ -58,7 +58,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 7,
- "cost_per_lead": 198.14714285714285,
+ "cost_per_lead": 205.06714285714287,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -75,15 +75,15 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-08T22:10+05:30 (8 Dec, partial day, hourly refresh). Meta account totals for 8 Dec so far: Rs 1,387.03 spent, 4,010 impressions, 3,667 reach, 61 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
+   "text": "Run at 2026-12-08T23:10+05:30 (8 Dec, late in the day, hourly refresh). Meta account totals for 8 Dec so far: Rs 1,435.47 spent, 4,202 impressions, 3,832 reach, 63 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "Campaign rows for today add up to Rs 1,387.03 (Rs 793.71 + Rs 593.32) and 4,010 impressions (1,942 + 2,068), exactly matching the account totals."
+   "text": "Campaign rows for today add up to Rs 1,435.47 (Rs 839.60 + Rs 595.87) and 4,202 impressions (2,129 + 2,073), exactly matching the account totals."
   },
   {
    "level": "warn",
-   "text": "CRM: 8 'Condtioning Lead 2.0' submissions in the window 7 Dec 18:30 UTC to 8 Dec 18:30 UTC (8 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), 7 distinct contacts (one contact submitted twice, counted once), no test entries (names and emails checked), nothing dropped. Sanity check 8 = 8 + 0."
+   "text": "CRM: 8 'Condtioning Lead 2.0' submissions in the window 7 Dec 18:30 UTC to 8 Dec 18:30 UTC (8 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), 7 distinct contacts (one contact submitted twice, counted once), no test entries, nothing dropped. Sanity check 8 = 8 + 0."
   },
   {
    "level": "warn",
@@ -91,7 +91,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: 'Schedule | ADV | Video | 19Nov26' is ACTIVE. 'Schedule | MA | Video | 04dec26' was paused but spent Rs 593.32 today, so it is included as a same-day spender. The paused 'Schedule | ADV | Video | 01Dec26' had no spend today and is left out per this run's instruction (ACTIVE or same-day spend only), so its month-to-date spend (Rs 2,451.19) is not in this list."
+   "text": "Campaigns: 'Schedule | ADV | Video | 19Nov26' is ACTIVE. 'Schedule | MA | Video | 04dec26' was paused but spent Rs 595.87 today, so it is included as a same-day spender. The paused 'Schedule | ADV | Video | 01Dec26' had no spend today and is left out per this run's rule (ACTIVE or same-day spend only), so its month-to-date spend (Rs 2,451.19) is not in this list."
   },
   {
    "level": "warn",
