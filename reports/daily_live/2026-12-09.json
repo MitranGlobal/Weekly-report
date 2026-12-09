@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T06:08:35+05:30",
+ "generated_at": "2026-12-09T07:08:50+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 50.31,
-  "impressions": 208.0,
-  "reach": 194.0,
-  "link_clicks": 4.0,
+  "spend": 66.79,
+  "impressions": 250.0,
+  "reach": 231.0,
+  "link_clicks": 5.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,48 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-09",
-   "spend_today": 50.31,
-   "impressions_today": 208,
-   "clicks_today": 8,
-   "ctr_today": 3.85,
-   "spend_mtd": 7403.29,
-   "impressions_mtd": 21887,
-   "clicks_mtd": 528,
-   "ctr_mtd": 2.41
+   "spend_today": 66.79,
+   "impressions_today": 250,
+   "clicks_today": 10,
+   "ctr_today": 4.0,
+   "spend_mtd": 7419.8,
+   "impressions_mtd": 21930,
+   "clicks_mtd": 530,
+   "ctr_mtd": 2.42
+  },
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-04",
+   "last_active": "2026-12-08",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 3556.39,
+   "impressions_mtd": 11674,
+   "clicks_mtd": 261,
+   "ctr_mtd": 2.24
+  },
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-12-03",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2451.19,
+   "impressions_mtd": 7921,
+   "clicks_mtd": 252,
+   "ctr_mtd": 3.18
   }
  ],
  "crm": {
@@ -58,31 +92,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-09T06:08:35+05:30 (9 Dec, hourly refresh). Meta account totals for 9 Dec so far: Rs 50.31 spent, 208 impressions, 194 reach, 4 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
+   "text": "Run at 2026-12-09T07:08:50+05:30 (9 Dec, hourly refresh). Meta account totals for 9 Dec so far: Rs 66.79 spent, 250 impressions, 231 reach, 5 link clicks. Meta's own lead and purchase fields are empty, so they are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "Campaign rows for today: only 'Schedule | ADV | Video | 19Nov26' has spent today (Rs 50.31, 208 impressions, 8 clicks), matching the account total for the same pull. No paused campaign spent today."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions so far in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC. The same window with no form filter is also empty, so this is not a form-ID mismatch."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC so far (9 Dec IST, run at about 06:08 IST). The same query for the previous India day returned 8 rows, so the connector is working. Sanity check 0 = 0 + 0."
+   "text": "Bookings: 0 CRM deals created 9 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won)."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 9 Dec IST in any booked stage. Checked Appointment Booked (34 deals, newest created 5 Dec), Reschedule (0), Show up (32, newest 5 Dec), No show up (18, newest 1 Dec), Won (0). The 2.0 Vsl Pipeline has no Payment done stage."
-  },
-  {
-   "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'degraded' (stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 7. Meta's own account data for 9 Dec is returning normally, so the CRM's sync is the lagging part. Fix in Lead Generation -> Ad Launcher -> Settings."
-  },
-  {
-   "level": "warn",
-   "text": "Campaigns array holds only ACTIVE or spent-today campaigns, per this run's rule. Two PAUSED campaigns with month-to-date spend (Schedule | MA | Video | 04dec26 and Schedule | ADV | Video | 01Dec26) are left out, so the campaign rows here do not sum to the account's month-to-date spend. Month-to-date account spend from Meta for 1-9 Dec is Rs 13,410.87; the ACTIVE campaign's month-to-date is Rs 7,403.29."
-  },
-  {
-   "level": "warn",
-   "text": "Reconciliation flag: the daily rows already in data/raw_month/2026-12.json for 1-8 Dec add up to Rs 13,020.35, so with today's Rs 50.31 they total Rs 13,070.66, about Rs 340.21 below Meta's 1-9 Dec account total of Rs 13,410.87. Past rows were not changed in this run; needs a look."
+   "text": "Ad sync: Meta connection is degraded. The last ad report date is 2 Dec 2026, so ad_sync_stale_days is 7. Fix in Lead Generation -> Ad Launcher -> Settings."
   }
  ]
 }
