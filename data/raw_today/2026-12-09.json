@@ -1,9 +1,9 @@
 {
  "date": "2026-12-09",
- "pulled_at": "2026-12-09T15:09:00+05:30",
+ "pulled_at": "2026-12-09T16:10:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 497.37, "impressions": 1220, "reach": 1119, "link_clicks": 33, "leads": 3, "purchases": 0},
+ "meta": {"spend": 545.16, "impressions": 1379, "reach": 1277, "link_clicks": 38, "leads": 3, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 4,
@@ -13,12 +13,12 @@
  },
  "ad_sync_stale_days": 7,
  "notes": [
-  "Run at 2026-12-09T15:09 IST (hourly refresh). Meta account totals for 9 Dec IST so far: Rs 497.37 spent, 1,220 impressions, 1,119 reach, 33 link clicks. Meta's own lead count is 3 and purchases are 0; the CRM count (3) is the headline.",
-  "CRM: 4 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC, all from Meta ads (fb-ad, fbclid present), no tests found. They come from 3 distinct contacts; Jenee Elsa Joseph submitted twice (03:18 and 07:58 UTC). Sanity check 4 = 4 + 0. No new submissions since the 14:08 run.",
+  "Run at 2026-12-09 16:10 IST (hourly refresh). Meta account totals for 9 Dec IST so far: Rs 545.16 spent, 1,379 impressions, 1,277 reach, 38 link clicks. Meta's own lead count is 3 and purchases are 0; the CRM count (3) is the headline.",
+  "CRM: 4 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC, all from Meta ads (fb-ad, fbclid present), no tests found. They come from 3 distinct contacts; one contact submitted twice (03:18 and 07:58 UTC). Sanity check 4 = 4 + 0. No new submissions since the 15:09 run.",
   "Bookings: 0 CRM deals created 9 Dec IST. Checked the 2.0 Vsl Pipeline stages Appointment Booked (newest created 30 Nov), Show up (newest 5 Dec), No show up (newest 5 Dec), Reschedule (none), Won (none); the pipeline has no Payment done stage. No deals created today.",
   "Ad sync: get_ad_connection_health reports 'degraded'. Last report date is 2 Dec 2026, so ad_sync_stale_days is 7. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: today's ACTIVE slice (one campaign, Schedule | ADV | Video | 19Nov26) merged with the month-to-date list (every campaign with spend since 1 Dec, paused or not). Campaign MTD spend sums to Rs 13,859.05, which matches Meta's current account MTD total.",
-  "Restated history: Meta's current daily account spend for 2-8 Dec is Rs 341.33 higher in total than the stored monthly rows (for example 5 Dec now 1,894.71 vs 1,782.02 stored). Past rows in data/raw_month were not changed in this run."
+  "Campaigns: today's ACTIVE slice (one campaign, Schedule | ADV | Video | 19Nov26, Rs 543.37) merged with the month-to-date list (every campaign with spend since 1 Dec, paused or not). Campaign MTD spend sums to Rs 13,905.22. Account spend today is Rs 1.79 higher than the one active campaign's spend, likely reporting lag.",
+  "Restated history: Meta's current daily account spend for 2-8 Dec differs from the stored monthly rows (see the previous run's note). Past rows in data/raw_month were not changed in this run."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-09"},
  "campaigns": [
@@ -30,8 +30,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-09",
-   "spend_today": 497.37, "impressions_today": 1220, "clicks_today": 42, "ctr_today": 3.44,
-   "spend_mtd": 7850.89, "impressions_mtd": 22906, "clicks_mtd": 562, "ctr_mtd": 2.45
+   "spend_today": 543.37, "impressions_today": 1369, "clicks_today": 48, "ctr_today": 3.51,
+   "spend_mtd": 7897.06, "impressions_mtd": 23056, "clicks_mtd": 568, "ctr_mtd": 2.46
   },
   {
    "id": "120252838300310412",
