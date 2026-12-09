@@ -1,33 +1,33 @@
 {
  "date": "2026-12-09",
- "pulled_at": "2026-12-09T21:08:18+05:30",
+ "pulled_at": "2026-12-09T22:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 777.7,
-  "impressions": 2124,
-  "reach": 1860,
-  "link_clicks": 57,
-  "leads": 3,
+  "spend": 856.23,
+  "impressions": 2466,
+  "reach": 2157,
+  "link_clicks": 63,
+  "leads": 4,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 3,
+  "form_fills_all": 5,
+  "form_fills_meta": 5,
+  "leads_meta_unique": 4,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 7,
  "notes": [
-  "Run at 2026-12-09T21:08:18+05:30 (hourly refresh). Meta account totals for 9 Dec IST so far: Rs 777.70 spent, 2,124 impressions, 1,860 reach, 57 link clicks. Meta's own lead count is 3 and purchases are 0; the CRM count (3) is the headline.",
-  "CRM: 4 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC, all from Meta ads (fb-ad, fbclid present), no tests found (names and emails checked). They come from 3 distinct contacts; one contact (Jenee Elsa Joseph) submitted twice (03:18 and 07:58 UTC). Sanity check 4 = 4 + 0.",
+  "Run at 2026-12-09T22:12:00+05:30 (hourly refresh). Meta account totals for 9 Dec IST so far: Rs 856.23 spent, 2,466 impressions, 2,157 reach, 63 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count (4) is the headline.",
+  "CRM: 5 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC, all from Meta ads (fb-ad, fbclid present). Names and emails checked, no tests found. They come from 4 distinct contacts (Rajalakshmi Arun, Jenee Elsa Joseph, Akshita, Afsheen); Jenee Elsa Joseph submitted twice (03:18 and 07:58 UTC). Sanity check 5 = 5 + 0.",
   "Bookings: 0 CRM deals created 9 Dec IST. Checked Appointment Booked (newest created 30 Nov), Reschedule (none), Show up (newest 5 Dec), No show up (newest 5 Dec), Payment done (newest 9 Sep), Won (newest 3 Sep).",
   "Ad sync: get_ad_connection_health reports 'degraded'. Last report date is 2 Dec 2026, so ad_sync_stale_days is 7. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: today's ACTIVE pull plus month-to-date pull (amount_spent > 0, no status filter) merged by id, per data/raw_today/README.md. Two PAUSED campaigns that spent in December are included because the README says paused campaigns with MTD spend belong in the list."
+  "Campaigns: today's ACTIVE pull plus month-to-date pull (amount_spent > 0, no status filter) merged by id, per data/raw_today/README.md. Two PAUSED campaigns that spent in December are included because the README says paused campaigns with MTD spend belong in the list. Campaign MTD spend (INR 14,220.63) matches the account-level MTD total for 1-9 Dec."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-09",
-   "spend_today": 777.7,
-   "impressions_today": 2124,
-   "clicks_today": 67,
-   "ctr_today": 3.15,
-   "spend_mtd": 8132.61,
-   "impressions_mtd": 23812,
-   "clicks_mtd": 587,
+   "spend_today": 856.23,
+   "impressions_today": 2466,
+   "clicks_today": 76,
+   "ctr_today": 3.08,
+   "spend_mtd": 8211.14,
+   "impressions_mtd": 24154,
+   "clicks_mtd": 596,
    "ctr_mtd": 2.47
   },
   {
