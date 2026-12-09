@@ -1,16 +1,16 @@
 {
  "date": "2026-12-10",
- "pulled_at": "2026-12-10T00:08:00+05:30",
+ "pulled_at": "2026-12-10T01:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0,
-  "impressions": 0,
-  "reach": 0,
-  "link_clicks": 0,
+  "spend": 29.67,
+  "impressions": 136,
+  "reach": 125,
+  "link_clicks": 1,
   "leads": 0,
   "purchases": 0
  },
@@ -23,12 +23,11 @@
  },
  "ad_sync_stale_days": 8,
  "notes": [
-  "Run at 2026-12-10T00:08+05:30 (10 Dec, first hourly run of the India day). Meta returned no metrics for 10 Dec yet (account-level, campaign and ACTIVE-today pulls all empty), so spend, impressions, reach, link clicks and leads are recorded as 0. Zero is the honest figure at this hour, not a failed pull.",
-  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC so far. Sanity check 0 = 0 + 0 + 0.",
-  "Bookings: 0 CRM deals created 10 Dec IST in any booked stage. Newest records: Appointment Booked (newest created 30 Nov), Show up (newest 5 Dec), No show up (newest 5 Dec), Reschedule (none), Won (none created today).",
+  "Run at 2026-12-10T01:09+05:30 (10 Dec, first hour of the India day). Meta shows Rs 29.67 spent today (136 impressions, 125 reach, 1 link click) on campaign 'Schedule | ADV | Video | 19Nov26'. Meta's own lead count is 0.",
+  "CRM: 0 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC so far. An unfiltered query for the same window also returned 0 submissions, so this is not a form-id mismatch. Sanity check 0 = 0 + 0 + 0.",
+  "Bookings: 0 CRM deals created 10 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). The newest records in each stage were created on or before 5 Dec.",
   "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 8. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: ACTIVE-today pull returned one campaign (Schedule | ADV | Video | 19Nov26) with no spend yet today. Month-to-date pull (1-10 Dec, amount_spent > 0, no status filter) returned three campaigns; merged by id. Campaign MTD spend (Rs 14,357.55) agrees with the account's 1-9 Dec daily rows (Rs 14,357.79), a difference of Rs 0.24.",
-  "Dec 9 row in data/raw_month/2026-12.json was written from the 23:10 IST partial snapshot (spend 944.46). Meta's Dec 9 figure now reads 993.39. Per RUNBOOK only today's row is rewritten here, so the Dec 9 row was left unchanged and the monthly spend total is slightly low until that row is refreshed."
+  "Campaigns: ACTIVE-today pull returned one campaign (Schedule | ADV | Video | 19Nov26), spend Rs 29.67 today. Month-to-date pull (1-10 Dec, amount_spent > 0, no status filter) returned three campaigns, merged by id. Campaign MTD spend for 1-10 Dec sums to Rs 14,388.32, which matches the account's own 1-10 Dec daily rows from Meta (Rs 14,358.65 for 1-9 Dec plus Rs 29.67 today)."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,14 +41,14 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-09",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 8348.06,
-   "impressions_mtd": 24818,
-   "clicks_mtd": 616,
+   "last_active": "2026-12-10",
+   "spend_today": 29.67,
+   "impressions_today": 136,
+   "clicks_today": 3,
+   "ctr_today": 2.21,
+   "spend_mtd": 8378.64,
+   "impressions_mtd": 24961,
+   "clicks_mtd": 619,
    "ctr_mtd": 2.48
   },
   {
@@ -64,10 +63,10 @@
    "impressions_today": 0,
    "clicks_today": 0,
    "ctr_today": null,
-   "spend_mtd": 3558.3,
-   "impressions_mtd": 11677,
+   "spend_mtd": 3558.49,
+   "impressions_mtd": 11678,
    "clicks_mtd": 261,
-   "ctr_mtd": 2.24
+   "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
