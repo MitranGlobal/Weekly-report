@@ -1,15 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T03:08:36+05:30",
+ "generated_at": "2026-12-10T04:08:33+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 55.22,
-  "impressions": 236.0,
-  "reach": 232.0,
+  "spend": 58.25,
+  "impressions": 249.0,
+  "reach": 246.0,
   "link_clicks": 2.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-10",
-   "spend_today": 55.22,
-   "impressions_today": 236,
+   "spend_today": 58.25,
+   "impressions_today": 249,
    "clicks_today": 4,
-   "ctr_today": 1.69,
-   "spend_mtd": 8405.28,
-   "impressions_mtd": 25062,
+   "ctr_today": 1.61,
+   "spend_mtd": 8408.31,
+   "impressions_mtd": 25075,
    "clicks_mtd": 620,
    "ctr_mtd": 2.47
   },
@@ -92,15 +92,15 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-10T03:08:36+05:30 (10 Dec, first hours of the India day). Meta account totals for 10 Dec IST so far: Rs 55.22 spent, 236 impressions, 232 reach, 2 link clicks. Meta's own lead count is 0 and purchases are 0; the CRM count (0) is the headline."
+   "text": "Run at 2026-12-10T04:08:33+05:30 (10 Dec, early India day). Meta account totals for 10 Dec IST so far: Rs 58.25 spent, 249 impressions, 246 reach, 2 link clicks. Meta's own lead count is 0 and purchases are 0; the CRM count (0) is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC so far. The form-filtered and the unfiltered query for the same window both returned 0, so this is not a form-id mismatch. Sanity check 0 = 0 + 0 + 0."
+   "text": "CRM: 0 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC so far. The form-filtered and unfiltered queries for the same window both returned 0, and the same query for the previous window returns real rows, so this is a genuine zero, not a query fault. Sanity check 0 = 0 + 0 + 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 10 Dec IST in any booked stage. Newest created dates per stage: Appointment Booked 30 Nov, Reschedule none, Show up 5 Dec, No show up 5 Dec, Payment done 6 Sep, Won 3 Sep."
+   "text": "Bookings: 0 CRM deals created 10 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Newest created dates per stage: Appointment Booked 30 Nov, Reschedule none, Show up 5 Dec, No show up 5 Dec, Payment done 6 Sep, Won 3 Sep."
   },
   {
    "level": "warn",
@@ -108,7 +108,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's ACTIVE pull plus month-to-date pull (amount_spent > 0, no status filter) merged by id, per data/raw_today/README.md. The two PAUSED December campaigns that spent this month are included with their month-to-date figures; they show zero spend today. Campaign-row spend today (Rs 55.22) matches the account total."
+   "text": "Campaigns: today's ACTIVE pull plus month-to-date pull (amount_spent > 0, no status filter) merged by id, per data/raw_today/README.md. The two PAUSED December campaigns that spent this month are included with their month-to-date figures; they show zero spend today. Campaign-row spend today (Rs 58.25) matches the account total."
   }
  ]
 }
