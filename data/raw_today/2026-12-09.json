@@ -1,17 +1,17 @@
 {
  "date": "2026-12-09",
- "pulled_at": "2026-12-09T10:08:41+05:30",
+ "pulled_at": "2026-12-09T11:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 289.26,
-  "impressions": 708,
-  "reach": 651,
-  "link_clicks": 21,
-  "leads": 2,
+  "spend": 331.24,
+  "impressions": 806,
+  "reach": 750,
+  "link_clicks": 23,
+  "leads": 3,
   "purchases": 0
  },
  "crm": {
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 7,
  "notes": [
-  "Run at 2026-12-09T10:08:41+05:30 (9 Dec, hourly refresh). Meta account totals for 9 Dec IST so far: Rs 289.26 spent, 708 impressions, 651 reach, 21 link clicks. Meta's own lead count is 2 and purchase field is empty (0); the CRM count (3) is the headline.",
-  "CRM: 3 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC, all from Meta ads (fb-ad, fbclid present), no tests found, 3 distinct contacts. Sanity check 3 = 3 + 0.",
-  "Bookings: 0 CRM deals created 9 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Newest creation dates in those stages are 5 Dec (Show up, No show up), 30 Nov (Appointment Booked).",
+  "Run at 2026-12-09T11:12:00+05:30 (9 Dec, hourly refresh). Meta account totals for 9 Dec IST so far: Rs 331.24 spent, 806 impressions, 750 reach, 23 link clicks. Meta's own lead count is 3 and purchases (omni_purchase) is 0; the CRM count (3) is the headline.",
+  "CRM: 3 'Condtioning Lead 2.0' submissions in the window 8 Dec 18:30 UTC to 9 Dec 18:30 UTC, all from Meta ads (fb-ad, fbclid present), no tests found, 3 distinct contacts, none with an earlier December submission. Sanity check 3 = 3 + 0.",
+  "Bookings: 0 CRM deals created 9 Dec IST in any booked stage (Appointment Booked, Reschedule, Show up, No show up, Won; the 2.0 Vsl Pipeline has no Payment done stage). Newest creation dates in those stages are 5 Dec (Show up, No show up) and 30 Nov (Appointment Booked).",
   "Ad sync: get_ad_connection_health reports 'degraded' (stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 7. Leads and bookings are still live; the CRM's own cost-per-lead may lag. Fix in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: built per data/raw_today/README.md (today's slice merged with the month-to-date list, paused campaigns with spend this month included). Campaign MTD spend sums to Rs 13,650.36 vs account MTD Rs 13,651.14 (Meta)."
+  "Campaigns: built per data/raw_today/README.md (today's ACTIVE slice merged with the month-to-date list, paused campaigns with spend this month included). Campaign MTD spend sums to Rs 13,692.37, matching the account MTD Rs 13,692.37 (Meta)."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-09",
-   "spend_today": 289.26,
-   "impressions_today": 708,
-   "clicks_today": 27,
-   "ctr_today": 3.81,
-   "spend_mtd": 7642.75,
-   "impressions_mtd": 22393,
-   "clicks_mtd": 547,
+   "spend_today": 331.24,
+   "impressions_today": 806,
+   "clicks_today": 28,
+   "ctr_today": 3.47,
+   "spend_mtd": 7684.76,
+   "impressions_mtd": 22492,
+   "clicks_mtd": 548,
    "ctr_mtd": 2.44
   },
   {
