@@ -1,16 +1,16 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T03:07:00+05:30",
+ "generated_at": "2026-12-11T04:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 4.72,
-  "impressions": 27.0,
-  "reach": 27.0,
-  "link_clicks": 0.0,
+  "spend": 7.08,
+  "impressions": 30.0,
+  "reach": 29.0,
+  "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,15 +22,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-10",
-   "spend_today": 4.72,
-   "impressions_today": 27,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 8954.81,
-   "impressions_mtd": 26576,
-   "clicks_mtd": 660,
-   "ctr_mtd": 2.48
+   "last_active": "2026-12-11",
+   "spend_today": 7.08,
+   "impressions_today": 30,
+   "clicks_today": 1,
+   "ctr_today": 3.33,
+   "spend_mtd": 8957.5,
+   "impressions_mtd": 26580,
+   "clicks_mtd": 661,
+   "ctr_mtd": 2.49
   },
   {
    "id": "120252838300310412",
@@ -78,8 +78,8 @@
    "impressions_today": 0,
    "clicks_today": 0,
    "ctr_today": null,
-   "spend_mtd": 267.24,
-   "impressions_mtd": 1114,
+   "spend_mtd": 267.53,
+   "impressions_mtd": 1115,
    "clicks_mtd": 31,
    "ctr_mtd": 2.78
   }
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Pull at 03:07 IST on 11 Dec 2026 (scheduled run). Meta shows Rs 4.72 spent, 27 impressions, 27 reach, no link clicks and no leads. Meta's ad-account query returned null for link_click, lead and omni_purchase, which is read here as 0."
+   "text": "Pull at 04:10 IST on 11 Dec 2026 (scheduled run). Meta shows Rs 7.08 spent, 30 impressions, 29 reach, 1 link click and no leads. Meta's ad-account query returned null for lead and omni_purchase, which is read here as 0."
   },
   {
    "level": "warn",
-   "text": "CRM: 'Condtioning Lead 2.0' form, window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, returned 0 submissions (has_more false) so far. The same query produced 8 submissions for the previous India day in an earlier run, so the query itself is working."
+   "text": "CRM: 'Condtioning Lead 2.0' form, window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, returned 0 submissions (has_more false) so far. The same query for the previous India day (9 Dec 18:30 UTC to 10 Dec 18:30 UTC) returned 8 submissions, 5 of them Meta-ad visitors, which matches the 5 in the monthly file, so the query itself is working."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 11 Dec IST. Checked Appointment Booked (newest created 30 Nov), Reschedule (none), Show up (newest 5 Dec), No show up (newest 5 Dec) and Won (none). This pipeline has no Payment done stage."
+   "text": "Bookings: 0 CRM deals created 11 Dec IST. Checked Appointment Booked (newest created 30 Nov), Reschedule (none), Show up (newest 5 Dec), No show up (newest 5 Dec), Won (none). The 2.0 Vsl Pipeline has no Payment done stage."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice has one ACTIVE campaign spending (19Nov26, Rs 4.72, 27 impressions, 0 clicks). Month-to-date was pulled as campaign rows with amount_spent > 0, so paused campaigns that spent this month stay listed, per data/raw_today/README.md."
+   "text": "Campaigns: today's slice has one ACTIVE campaign spending (19Nov26, Rs 7.08, 30 impressions, 1 click). Month-to-date was pulled as campaign rows with amount_spent > 0, so paused campaigns that spent this month stay listed, per data/raw_today/README.md."
   }
  ]
 }
