@@ -1,15 +1,15 @@
 {
  "date": "2026-12-11",
- "pulled_at": "2026-12-11T00:08:45+05:30",
+ "pulled_at": "2026-12-11T01:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0,
-  "impressions": 0,
-  "reach": 0,
+  "spend": 2.5,
+  "impressions": 16,
+  "reach": 14,
   "link_clicks": 0,
   "leads": 0,
   "purchases": 0
@@ -23,12 +23,11 @@
  },
  "ad_sync_stale_days": 9,
  "notes": [
-  "First pull of the India day 11 Dec 2026 (00:08 IST). Meta shows no spend, impressions or leads yet, and no campaign has spent today; the CRM window (10 Dec 18:30 UTC to 11 Dec 18:30 UTC) has no form submissions yet. Zeros are the real numbers for this hour.",
-  "CRM: 0 'Condtioning Lead 2.0' submissions in the window so far. Sanity check 0 = 0 + 0 dropped.",
-  "Bookings: 0 CRM deals created 11 Dec IST across the booked stages in 2.0 Vsl Pipeline. Newest Appointment Booked deal is from 30 Nov, newest Show up and No show up from 5 Dec; Reschedule and Won are empty.",
-  "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 9. The connection shows status connected but a disconnected_at stamp of 10 Dec 2026 09:51 UTC, worth checking in Lead Generation -> Ad Launcher -> Settings.",
-  "Dec 10 was last refreshed at 23:08 IST and was not re-pulled. Month-to-date spend on 19Nov26 has risen by about Rs 3.73 since then (8,946.29 to 8,950.02), so Dec 10 may be a few rupees short, or the spend landed in the first minutes of Dec 11. Not known which.",
-  "Campaigns: today's slice has no spend yet. The month-to-date list keeps paused campaigns that spent earlier this month (04dec26, 01Dec26, 10Dec26), per data/raw_today/README.md, so the Campaign explorer still shows them."
+  "Pull at 01:12 IST on 11 Dec 2026, the first hour of the India day. Meta shows Rs 2.50 spent, 16 impressions, 14 reach, no link clicks and no leads. The CRM window (10 Dec 18:30 UTC to 11 Dec 18:30 UTC) has 0 'Condtioning Lead 2.0' submissions so far. These are the real numbers for this hour.",
+  "Bookings: 0 CRM deals created 11 Dec IST across Appointment Booked, Reschedule, Show up, No show up and Won in the 2.0 Vsl Pipeline. That pipeline has no 'Payment done' stage. The newest deals in the booked stages were created 5 Dec.",
+  "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 9. The connection shows status connected but a disconnected_at stamp of 10 Dec 2026 09:51 UTC. Worth checking in Lead Generation -> Ad Launcher -> Settings.",
+  "Month-to-date was re-pulled at 01:12 IST. Campaign 19Nov26 is at Rs 8,952.59 MTD, up from 8,950.02 at the 23:08 IST run on 10 Dec. Campaign 10Dec26 moved from 266.31 to 267.18. So the 10 Dec daily row in the monthly file (854.84) may be a few rupees short. It was not re-pulled as a day.",
+  "Campaigns: today's slice has one ACTIVE campaign spending (19Nov26, Rs 2.50, 16 impressions, 0 clicks). The month-to-date list keeps paused campaigns that spent earlier this month (04dec26, 01Dec26, 10Dec26), per data/raw_today/README.md, so the Campaign explorer still shows them."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,15 +41,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-10",
-   "spend_today": 0,
-   "impressions_today": 0,
+   "last_active": "2026-12-11",
+   "spend_today": 2.5,
+   "impressions_today": 16,
    "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 8950.02,
-   "impressions_mtd": 26547,
+   "ctr_today": 0,
+   "spend_mtd": 8952.59,
+   "impressions_mtd": 26565,
    "clicks_mtd": 660,
-   "ctr_mtd": 2.49
+   "ctr_mtd": 2.48
   },
   {
    "id": "120252838300310412",
@@ -98,8 +97,8 @@
    "impressions_today": 0,
    "clicks_today": 0,
    "ctr_today": null,
-   "spend_mtd": 266.31,
-   "impressions_mtd": 1111,
+   "spend_mtd": 267.18,
+   "impressions_mtd": 1113,
    "clicks_mtd": 31,
    "ctr_mtd": 2.79
   }
