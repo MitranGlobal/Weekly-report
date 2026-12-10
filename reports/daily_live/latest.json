@@ -1,16 +1,16 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T19:08:35+05:30",
+ "generated_at": "2026-12-10T20:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 700.97,
-  "impressions": 2259.0,
-  "reach": 2144.0,
-  "link_clicks": 42.0,
+  "spend": 768.04,
+  "impressions": 2472.0,
+  "reach": 2303.0,
+  "link_clicks": 45.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-10",
-   "spend_today": 571.18,
-   "impressions_today": 1619,
+   "spend_today": 572.45,
+   "impressions_today": 1624,
    "clicks_today": 43,
-   "ctr_today": 2.66,
-   "spend_mtd": 8927.5,
-   "impressions_mtd": 26468,
+   "ctr_today": 2.65,
+   "spend_mtd": 8928.77,
+   "impressions_mtd": 26473,
    "clicks_mtd": 659,
    "ctr_mtd": 2.49
   },
@@ -74,14 +74,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-10",
-   "spend_today": 129.79,
-   "impressions_today": 640,
-   "clicks_today": 17,
-   "ctr_today": 2.66,
-   "spend_mtd": 129.79,
-   "impressions_mtd": 640,
-   "clicks_mtd": 17,
-   "ctr_mtd": 2.66
+   "spend_today": 195.59,
+   "impressions_today": 848,
+   "clicks_today": 21,
+   "ctr_today": 2.48,
+   "spend_mtd": 195.59,
+   "impressions_mtd": 848,
+   "clicks_mtd": 21,
+   "ctr_mtd": 2.48
   }
  ],
  "crm": {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 5,
- "cost_per_lead": 140.19400000000002,
+ "cost_per_lead": 153.608,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 4.0,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-10T19:08:35+05:30 (hourly refresh, India day 10 Dec 2026). Meta account totals for 10 Dec IST so far: Rs 700.97 spent, 2,259 impressions, 2,144 reach, 42 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count (5) is the headline."
+   "text": "Run at 2026-12-10T20:12+05:30 (hourly refresh, India day 10 Dec 2026). Meta account totals for 10 Dec IST so far: Rs 768.04 spent, 2,472 impressions, 2,303 reach, 45 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count (5) is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 6 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC (10 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), no test entries (checked names and emails), nothing dropped. Shaikh Gulafroze submitted twice (06:14 and 06:37 UTC) and is counted once. Five distinct contacts. Sanity check 6 = 6 + 0 dropped, with one repeat."
+   "text": "CRM: 6 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC (10 Dec IST), all Meta-ad visitors (fb-ad, fbclid present). No test entries (checked names and emails, none match the test rules), nothing dropped. Shaikh Gulafroze submitted twice (06:14 and 06:37 UTC) and is counted once. Five distinct contacts. Sanity check 6 = 6 + 0 dropped, with one repeat."
   },
   {
    "level": "warn",
@@ -121,11 +121,11 @@
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 8. The same tool shows a disconnected_at timestamp of 10 Dec 2026 09:51 UTC while the Meta connection status reads 'connected'; worth checking in Lead Generation -> Ad Launcher -> Settings. Leads and bookings are still live; only the CRM's own cost-per-lead may lag."
+   "text": "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 8. Meta shows as connected but disconnected_at reads 10 Dec 2026 09:51 UTC. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. Check in Lead Generation -> Ad Launcher -> Settings."
   },
   {
    "level": "warn",
-   "text": "Campaigns: built per data/raw_today/README.md. Today's spend comes from a same-day pull with no status filter, so Schedule | ADV | Video | 19Nov26 (PAUSED at 14:34 IST, Rs 571.18 spent today) is counted. Schedule | ADV | Video | 10Dec26 is the one ACTIVE campaign (Rs 129.79 today). Today's campaign spend sums to the account total (Rs 571.18 + Rs 129.79 = Rs 700.97). Schedule | MA | Video | 04dec26 and Schedule | ADV | Video | 01Dec26 are PAUSED with no spend today and are kept because they spent in December."
+   "text": "Campaigns: today's pull has no status filter (spend above 0 today), so the paused 19Nov26 campaign (paused 14:34 IST, Rs 572.45 spent today) is counted alongside the ACTIVE 10Dec26 campaign (Rs 195.59). Today's campaign spend sums to the account total (Rs 572.45 + Rs 195.59 = Rs 768.04). Schedule | MA | Video | 04dec26 and Schedule | ADV | Video | 01Dec26 are PAUSED with no spend today and are kept because they spent in December. Month-to-date campaign spend (Rs 15,134.04) matches the account-level month-to-date pull for 1-10 Dec."
   }
  ]
 }
