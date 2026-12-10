@@ -1,15 +1,15 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T01:12:00+05:30",
+ "generated_at": "2026-12-11T02:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 2.5,
-  "impressions": 16.0,
-  "reach": 14.0,
+  "spend": 4.1,
+  "impressions": 22.0,
+  "reach": 21.0,
   "link_clicks": 0.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,14 +23,31 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-11",
-   "spend_today": 2.5,
-   "impressions_today": 16,
+   "spend_today": 4.1,
+   "impressions_today": 22,
    "clicks_today": 0,
    "ctr_today": 0,
-   "spend_mtd": 8952.59,
-   "impressions_mtd": 26565,
+   "spend_mtd": 8954.19,
+   "impressions_mtd": 26571,
    "clicks_mtd": 660,
    "ctr_mtd": 2.48
+  },
+  {
+   "id": "120252948403310412",
+   "name": "Schedule | ADV | Video | 10Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-10",
+   "last_active": "2026-12-10",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 267.24,
+   "impressions_mtd": 1114,
+   "clicks_mtd": 31,
+   "ctr_mtd": 2.78
   },
   {
    "id": "120252838300310412",
@@ -65,23 +82,6 @@
    "impressions_mtd": 7921,
    "clicks_mtd": 252,
    "ctr_mtd": 3.18
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
-   "last_active": "2026-12-10",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 267.18,
-   "impressions_mtd": 1113,
-   "clicks_mtd": 31,
-   "ctr_mtd": 2.79
   }
  ],
  "crm": {
@@ -109,11 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Pull at 01:12 IST on 11 Dec 2026, the first hour of the India day. Meta shows Rs 2.50 spent, 16 impressions, 14 reach, no link clicks and no leads. The CRM window (10 Dec 18:30 UTC to 11 Dec 18:30 UTC) has 0 'Condtioning Lead 2.0' submissions so far. These are the real numbers for this hour."
+   "text": "Pull at 02:12 IST on 11 Dec 2026 (scheduled run). Meta shows Rs 4.10 spent, 22 impressions, 21 reach, no link clicks and no leads. Meta's ad-account query returned null for link_click, lead and omni_purchase, which is read here as 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 CRM deals created 11 Dec IST across Appointment Booked, Reschedule, Show up, No show up and Won in the 2.0 Vsl Pipeline. That pipeline has no 'Payment done' stage. The newest deals in the booked stages were created 5 Dec."
+   "text": "CRM: 'Condtioning Lead 2.0' form, window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, returned 0 submissions so far. Sanity check on the previous India day (9 Dec 18:30 UTC to 10 Dec 18:30 UTC) returned 8 submissions and came out as expected, so the query itself is working."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: 0 CRM deals created 11 Dec IST. Checked Appointment Booked (newest created 30 Nov), Reschedule (none), Show up (newest 5 Dec), No show up (newest 5 Dec) and Won (newest 9 Sep). Payment done was not queried separately; this pipeline has no such stage per the earlier note."
   },
   {
    "level": "warn",
@@ -121,11 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Month-to-date was re-pulled at 01:12 IST. Campaign 19Nov26 is at Rs 8,952.59 MTD, up from 8,950.02 at the 23:08 IST run on 10 Dec. Campaign 10Dec26 moved from 266.31 to 267.18. So the 10 Dec daily row in the monthly file (854.84) may be a few rupees short. It was not re-pulled as a day."
-  },
-  {
-   "level": "warn",
-   "text": "Campaigns: today's slice has one ACTIVE campaign spending (19Nov26, Rs 2.50, 16 impressions, 0 clicks). The month-to-date list keeps paused campaigns that spent earlier this month (04dec26, 01Dec26, 10Dec26), per data/raw_today/README.md, so the Campaign explorer still shows them."
+   "text": "Campaigns: today's slice has one ACTIVE campaign spending (19Nov26, Rs 4.10, 22 impressions, 0 clicks). Month-to-date was re-pulled at 02:12 IST as campaign rows with amount_spent > 0, per data/raw_today/README.md, so paused campaigns that spent this month stay listed. The run prompt's wording ('only ACTIVE or same-day-spending') conflicts with the README on this point; the README was followed."
   }
  ]
 }
