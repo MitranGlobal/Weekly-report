@@ -1,16 +1,16 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T20:12:00+05:30",
+ "generated_at": "2026-12-10T21:09:09+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 768.04,
-  "impressions": 2472.0,
-  "reach": 2303.0,
-  "link_clicks": 45.0,
+  "spend": 840.07,
+  "impressions": 2718.0,
+  "reach": 2537.0,
+  "link_clicks": 52.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -18,17 +18,17 @@
   {
    "id": "120252592269270412",
    "name": "Schedule | ADV | Video | 19Nov26",
-   "status": "PAUSED",
+   "status": "ACTIVE",
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-10",
-   "spend_today": 572.45,
-   "impressions_today": 1624,
+   "spend_today": 576.96,
+   "impressions_today": 1629,
    "clicks_today": 43,
-   "ctr_today": 2.65,
-   "spend_mtd": 8928.77,
-   "impressions_mtd": 26473,
+   "ctr_today": 2.64,
+   "spend_mtd": 8934.07,
+   "impressions_mtd": 26481,
    "clicks_mtd": 659,
    "ctr_mtd": 2.49
   },
@@ -69,30 +69,30 @@
   {
    "id": "120252948403310412",
    "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-10",
-   "spend_today": 195.59,
-   "impressions_today": 848,
-   "clicks_today": 21,
-   "ctr_today": 2.48,
-   "spend_mtd": 195.59,
-   "impressions_mtd": 848,
-   "clicks_mtd": 21,
-   "ctr_mtd": 2.48
+   "spend_today": 263.11,
+   "impressions_today": 1089,
+   "clicks_today": 30,
+   "ctr_today": 2.75,
+   "spend_mtd": 263.11,
+   "impressions_mtd": 1089,
+   "clicks_mtd": 30,
+   "ctr_mtd": 2.75
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
+  "form_fills_all": 8,
   "form_fills_meta": 6,
   "leads_meta_unique": 5,
   "bookings_created_today": 0
  },
  "final_lead_count": 5,
- "cost_per_lead": 153.608,
+ "cost_per_lead": 168.014,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 4.0,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-10T20:12+05:30 (hourly refresh, India day 10 Dec 2026). Meta account totals for 10 Dec IST so far: Rs 768.04 spent, 2,472 impressions, 2,303 reach, 45 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count (5) is the headline."
+   "text": "Hourly refresh at 2026-12-10T21:09:09+05:30 (India day 10 Dec 2026). Meta account totals for 10 Dec IST: Rs 840.07 spent, 2,718 impressions, 2,537 reach, 52 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 6 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC (10 Dec IST), all Meta-ad visitors (fb-ad, fbclid present). No test entries (checked names and emails, none match the test rules), nothing dropped. Shaikh Gulafroze submitted twice (06:14 and 06:37 UTC) and is counted once. Five distinct contacts. Sanity check 6 = 6 + 0 dropped, with one repeat."
+   "text": "CRM: 8 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC. Two were internal test entries (a 'Test Shreyesh' record, no Meta click data) and were dropped. The other 6 are all Meta-ad visitors (fb-ad, fbclid present). Shaikh Gulafroze submitted twice (06:14 and 06:37 UTC) and is counted once. Five distinct contacts. Sanity check 8 = 6 + 2 dropped, with one repeat."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's pull has no status filter (spend above 0 today), so the paused 19Nov26 campaign (paused 14:34 IST, Rs 572.45 spent today) is counted alongside the ACTIVE 10Dec26 campaign (Rs 195.59). Today's campaign spend sums to the account total (Rs 572.45 + Rs 195.59 = Rs 768.04). Schedule | MA | Video | 04dec26 and Schedule | ADV | Video | 01Dec26 are PAUSED with no spend today and are kept because they spent in December. Month-to-date campaign spend (Rs 15,134.04) matches the account-level month-to-date pull for 1-10 Dec."
+   "text": "Campaigns: today's slice was pulled for any campaign with spend above zero, not only ACTIVE ones, because 'Schedule | ADV | Video | 10Dec26' spent Rs 263.11 today and is now PAUSED. Today's campaign spend sums to the account total (Rs 576.96 + Rs 263.11 = Rs 840.07). Paused campaigns with month-to-date spend but none today are kept (04dec26, 01Dec26). Month-to-date campaign list pulled at the same time as this run."
   }
  ]
 }
