@@ -1,9 +1,19 @@
 {
  "date": "2026-12-10",
- "pulled_at": "2026-12-10T18:08:37+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-10T19:08:35+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
- "meta": {"spend": 660.49, "impressions": 2090, "reach": 2007, "link_clicks": 41, "leads": 4, "purchases": 0},
+ "meta": {
+  "spend": 700.97,
+  "impressions": 2259,
+  "reach": 2144,
+  "link_clicks": 42,
+  "leads": 4,
+  "purchases": 0
+ },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 6,
@@ -13,13 +23,16 @@
  },
  "ad_sync_stale_days": 8,
  "notes": [
-  "Run at 2026-12-10T18:08:37+05:30 (hourly refresh, India day 10 Dec 2026). Meta account totals for 10 Dec IST so far: Rs 660.49 spent, 2,090 impressions, 2,007 reach, 41 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count (5) is the headline.",
-  "CRM: 6 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC (10 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), no test entries (checked names and emails), nothing dropped. Shaikh Gulafroze submitted twice (06:14 and 06:37 UTC) and is counted once. Five distinct contacts. Sanity check 6 = 6 + 0 (one repeat).",
+  "Run at 2026-12-10T19:08:35+05:30 (hourly refresh, India day 10 Dec 2026). Meta account totals for 10 Dec IST so far: Rs 700.97 spent, 2,259 impressions, 2,144 reach, 42 link clicks. Meta's own lead count is 4 and purchases are 0; the CRM count (5) is the headline.",
+  "CRM: 6 'Condtioning Lead 2.0' submissions in the window 9 Dec 18:30 UTC to 10 Dec 18:30 UTC (10 Dec IST), all Meta-ad visitors (fb-ad, fbclid present), no test entries (checked names and emails), nothing dropped. Shaikh Gulafroze submitted twice (06:14 and 06:37 UTC) and is counted once. Five distinct contacts. Sanity check 6 = 6 + 0 dropped, with one repeat.",
   "Bookings: 0 CRM deals created 10 Dec IST. Checked every booked stage in 2.0 Vsl Pipeline: Appointment Booked (33 deals, newest created 30 Nov), Reschedule (none), Show up (32, newest 5 Dec), No show up (19, newest 5 Dec), Won (none). The pipeline has no 'Payment done' stage.",
   "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 8. The same tool shows a disconnected_at timestamp of 10 Dec 2026 09:51 UTC while the Meta connection status reads 'connected'; worth checking in Lead Generation -> Ad Launcher -> Settings. Leads and bookings are still live; only the CRM's own cost-per-lead may lag.",
-  "Campaigns: the list covers every campaign with spend month-to-date (1-10 Dec), ACTIVE or PAUSED, per data/raw_today/README.md. Today's spend was taken from a same-day pull with no status filter, so Schedule | ADV | Video | 19Nov26 (PAUSED at 14:34 IST, Rs 570.33 spent today) is counted. Schedule | ADV | Video | 10Dec26 is the one ACTIVE campaign (Rs 90.16 today). Today's campaign spend sums to the account total (Rs 570.33 + Rs 90.16 = Rs 660.49). Schedule | MA | Video | 04dec26 and Schedule | ADV | Video | 01Dec26 are PAUSED with no spend today and are kept because they spent in December."
+  "Campaigns: built per data/raw_today/README.md. Today's spend comes from a same-day pull with no status filter, so Schedule | ADV | Video | 19Nov26 (PAUSED at 14:34 IST, Rs 571.18 spent today) is counted. Schedule | ADV | Video | 10Dec26 is the one ACTIVE campaign (Rs 129.79 today). Today's campaign spend sums to the account total (Rs 571.18 + Rs 129.79 = Rs 700.97). Schedule | MA | Video | 04dec26 and Schedule | ADV | Video | 01Dec26 are PAUSED with no spend today and are kept because they spent in December."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-10"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-10"
+ },
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -29,8 +42,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-10",
-   "spend_today": 570.33, "impressions_today": 1616, "clicks_today": 43, "ctr_today": 2.66,
-   "spend_mtd": 8926.65, "impressions_mtd": 26465, "clicks_mtd": 659, "ctr_mtd": 2.49
+   "spend_today": 571.18,
+   "impressions_today": 1619,
+   "clicks_today": 43,
+   "ctr_today": 2.66,
+   "spend_mtd": 8927.5,
+   "impressions_mtd": 26468,
+   "clicks_mtd": 659,
+   "ctr_mtd": 2.49
   },
   {
    "id": "120252838300310412",
@@ -40,8 +59,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 3558.49,
+   "impressions_mtd": 11678,
+   "clicks_mtd": 261,
+   "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
@@ -51,8 +76,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-03",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 2451.19,
+   "impressions_mtd": 7921,
+   "clicks_mtd": 252,
+   "ctr_mtd": 3.18
   },
   {
    "id": "120252948403310412",
@@ -62,8 +93,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-10",
-   "spend_today": 90.16, "impressions_today": 474, "clicks_today": 13, "ctr_today": 2.74,
-   "spend_mtd": 90.16, "impressions_mtd": 474, "clicks_mtd": 13, "ctr_mtd": 2.74
+   "spend_today": 129.79,
+   "impressions_today": 640,
+   "clicks_today": 17,
+   "ctr_today": 2.66,
+   "spend_mtd": 129.79,
+   "impressions_mtd": 640,
+   "clicks_mtd": 17,
+   "ctr_mtd": 2.66
   }
  ]
 }
