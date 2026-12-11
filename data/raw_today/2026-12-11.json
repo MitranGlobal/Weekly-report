@@ -1,38 +1,32 @@
 {
  "date": "2026-12-11",
- "pulled_at": "2026-12-11T14:09:04+05:30",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
+ "pulled_at": "2026-12-11T15:12:00+05:30",
+ "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 183.27,
-  "impressions": 423,
-  "reach": 379,
-  "link_clicks": 10,
-  "leads": 1,
+  "spend": 223.09,
+  "impressions": 524,
+  "reach": 478,
+  "link_clicks": 13,
+  "leads": 2,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 2,
-  "form_fills_meta": 2,
-  "leads_meta_unique": 2,
+  "form_fills_all": 3,
+  "form_fills_meta": 3,
+  "leads_meta_unique": 3,
   "bookings_created_today": 2
  },
  "ad_sync_stale_days": 9,
  "notes": [
-  "Refresh at 2026-12-11T14:09:04+05:30 (India day 11 Dec 2026, partial day). Meta account totals for 11 Dec IST so far: Rs 183.27 spent, 423 impressions, 379 reach, 10 link clicks. Meta's own lead count is 1 and purchases are 0; the CRM count is the headline.",
-  "CRM: 2 'Condtioning Lead 2.0' submissions in the window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, both from Meta ads (fb-ad with fbclid): Lalit shah (06:58 UTC, Instagram feed) and Rapeti NAVEENA (02:36 UTC, WhatsApp status). Both are distinct contacts, no tests, nothing dropped. Sanity check 2 = 2 + 0 dropped.",
-  "Bookings: 2 CRM deals created 11 Dec IST at Appointment Booked (Lalit shah and Rapeti NAVEENA). Checked Reschedule, Show up, No show up and Won: nothing created 11 Dec. The pipeline has no 'Payment done' stage.",
-  "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last successful full sync and data_up_to are 2 Dec 2026, so ad_sync_stale_days is 9. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. The health check also shows the Meta connection's disconnected_at as 10 Dec 2026 09:51 IST while status reads connected; worth checking in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: built from two pulls per data/raw_today/README.md. Today's slice is ACTIVE campaigns only (one campaign spent today). Month-to-date covers all campaigns with amount_spent > 0 from 1-11 Dec 2026, including paused ones, per the README and the meta.html note ('active or paused'). Three paused campaigns with MTD spend are therefore included, as in the 13:09 run."
+  "Partial day: snapshot taken at about 15:12 IST on 11 Dec 2026.",
+  "CRM count 3 vs Meta's own lead count 2 (Meta lag, within normal range). CRM count is the headline number.",
+  "Bookings: 2 CRM deals created today in Appointment Booked (Lalit shah, Rapeti NAVEENA); no Reschedule, Show up, No show up, Payment done or Won deals created today.",
+  "CRM's Meta ad data was last synced on 2 Dec 2026 (9 days stale), so its own cost-per-lead view may lag. Connection status shows 'connected' but disconnected_at is 10 Dec 2026: check Lead Generation > Ad Launcher > Settings.",
+  "Campaigns: only 'Schedule | ADV | Video | 19Nov26' spent today (its spend equals the account total). Three other campaigns with December spend are PAUSED with no spend today, so they are left out of the array per the run rule."
  ],
- "campaigns_month_range": {
-  "since": "2026-12-01",
-  "until": "2026-12-11"
- },
+ "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-11"},
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -41,66 +35,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-11",
-   "spend_today": 183.27,
-   "impressions_today": 423,
-   "clicks_today": 11,
-   "ctr_today": 2.6,
-   "spend_mtd": 9136.75,
-   "impressions_mtd": 26977,
-   "clicks_mtd": 671,
-   "ctr_mtd": 2.49
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 3558.49,
-   "impressions_mtd": 11678,
-   "clicks_mtd": 261,
-   "ctr_mtd": 2.23
-  },
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
    "last_active": "2026-12-10",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 268.55,
-   "impressions_mtd": 1119,
-   "clicks_mtd": 31,
-   "ctr_mtd": 2.77
+   "spend_today": 223.09,
+   "impressions_today": 524,
+   "clicks_today": 18,
+   "ctr_today": 3.44,
+   "spend_mtd": 9176.57,
+   "impressions_mtd": 27078,
+   "clicks_mtd": 678,
+   "ctr_mtd": 2.50
   }
  ]
 }
