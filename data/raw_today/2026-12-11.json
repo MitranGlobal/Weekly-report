@@ -1,25 +1,25 @@
 {
  "date": "2026-12-11",
- "pulled_at": "2026-12-11T07:08:39+05:30",
+ "pulled_at": "2026-12-11T08:08:14+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 24.04, "impressions": 57, "reach": 55, "link_clicks": 1, "leads": 0, "purchases": 0
+  "spend": 54.6, "impressions": 110, "reach": 92, "link_clicks": 2, "leads": 0, "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 0,
-  "form_fills_meta": 0,
-  "leads_meta_unique": 0,
+  "form_fills_all": 1,
+  "form_fills_meta": 1,
+  "leads_meta_unique": 1,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 9,
  "notes": [
-  "Pull at 07:08 IST on 11 Dec 2026 (scheduled run, hourly). Meta shows Rs 24.04 spent, 57 impressions, 55 reach, 1 link click and no leads. Meta's ad-account query returned null for lead and omni_purchase, which is read here as 0.",
-  "CRM: 'Condtioning Lead 2.0' form, window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, returned 0 submissions so far (has_more false, next_cursor null). Only about seven hours of the India day have elapsed.",
-  "Bookings: 0 CRM deals created 11 Dec IST. Checked Appointment Booked (33 deals, newest created 30 Nov), Reschedule (none), Show up (41, newest 5 Dec), No show up (19, newest 5 Dec), Payment done (6, newest created 6 Sep), Won (2, created Aug/Sep).",
+  "Pull at 08:08 IST on 11 Dec 2026 (scheduled run, hourly). Meta shows Rs 54.60 spent, 110 impressions, 92 reach, 2 link clicks and no leads. Meta's ad-account query returned null for lead and omni_purchase, which is read here as 0.",
+  "CRM: 'Condtioning Lead 2.0' form, window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, returned 1 submission so far (has_more false, next_cursor null): a Meta-ad visitor (fb-ad, has_fbclid), not a test. Its contact has no other submission to this form, so it is counted once in December too. Only about seven hours of the India day have elapsed.",
+  "Bookings: 0 CRM deals created 11 Dec IST. Checked Appointment Booked (33 deals, newest created 30 Nov), Reschedule (none), Show up (32, newest 5 Dec), No show up (19, newest 5 Dec), Payment done (6, newest created 6 Sep), Won (2, created Aug/Sep).",
   "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 9. The connection shows status connected but carries a disconnected_at stamp of 10 Dec 2026 09:51 UTC. Leads and bookings are still live; only the CRM's own cost-per-lead calc may lag. Worth checking in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: today's slice is the one ACTIVE campaign spending (19Nov26, Rs 24.04, 57 impressions, 1 click), which equals the account total. Month-to-date was pulled as campaign rows with amount_spent > 0 for 1-11 Dec, so paused campaigns that spent this month stay listed, per data/raw_today/README.md."
+  "Campaigns: today's slice is the one ACTIVE campaign spending (19Nov26, Rs 54.60, 110 impressions, 4 clicks), which equals the account total. Month-to-date was pulled as campaign rows with amount_spent > 0 for 1-11 Dec, so paused campaigns that spent this month stay listed, per data/raw_today/README.md."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-11"},
  "campaigns": [
@@ -31,8 +31,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-11",
-   "spend_today": 24.04, "impressions_today": 57, "clicks_today": 1, "ctr_today": 1.75,
-   "spend_mtd": 8974.89, "impressions_mtd": 26608, "clicks_mtd": 661, "ctr_mtd": 2.48
+   "spend_today": 54.6, "impressions_today": 110, "clicks_today": 4, "ctr_today": 3.64,
+   "spend_mtd": 9005.45, "impressions_mtd": 26661, "clicks_mtd": 664, "ctr_mtd": 2.49
   },
   {
    "id": "120252838300310412",
@@ -65,7 +65,7 @@
    "created_time": "2026-12-10",
    "last_active": "2026-12-10",
    "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 267.53, "impressions_mtd": 1115, "clicks_mtd": 31, "ctr_mtd": 2.78
+   "spend_mtd": 267.54, "impressions_mtd": 1116, "clicks_mtd": 31, "ctr_mtd": 2.78
   }
  ]
 }
