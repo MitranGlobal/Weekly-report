@@ -1,15 +1,15 @@
 {
  "date": "2026-12-11",
- "pulled_at": "2026-12-11T11:10:00+05:30",
+ "pulled_at": "2026-12-11T12:08:44+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 116.34,
-  "impressions": 260,
-  "reach": 242,
+  "spend": 127.78,
+  "impressions": 275,
+  "reach": 252,
   "link_clicks": 6,
   "leads": 1,
   "purchases": 0
@@ -23,11 +23,12 @@
  },
  "ad_sync_stale_days": 9,
  "notes": [
-  "Refresh at 2026-12-11T11:10:00+05:30 (India day 11 Dec 2026, partial day). Meta account totals for 11 Dec IST so far: Rs 116.34 spent, 260 impressions, 242 reach, 6 link clicks. Meta's own lead count is 1 and purchases are 0; the CRM count is the headline.",
-  "CRM: 1 'Condtioning Lead 2.0' submission in the window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC (Rapeti NAVEENA, from a Meta ad, fb-ad with fbclid). No tests, no repeats, nothing dropped. Sanity check 1 = 1 + 0 dropped.",
-  "Bookings: 1 CRM deal created 11 Dec IST at Appointment Booked (Rapeti NAVEENA, the same contact as today's form fill). No deals created today in Reschedule, Show up, No show up, Won or Payment done (the 2.0 Vsl Pipeline has no Payment done stage).",
-  "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last report date is 2 Dec 2026, so ad_sync_stale_days is 9. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. The health check also shows the Meta connection's disconnected_at as 10 Dec 2026 09:51 IST while status reads connected; worth checking in Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: this run lists only campaigns that are ACTIVE or spent today, per the run's instructions. Only 'Schedule | ADV | Video | 19Nov26' is ACTIVE and it spent today (Rs 116.34), matching the account total. Paused campaigns with month-to-date spend (04dec26, 01Dec26, 10Dec26) are left out of this run's array, unlike the 10:08 IST file, which kept them; the run instructions and the data README disagree on this point."
+  "Refresh at 2026-12-11T12:08:44+05:30 (India day 11 Dec 2026, partial day). Meta account totals for 11 Dec IST so far: Rs 127.78 spent, 275 impressions, 252 reach, 6 link clicks. Meta's own lead count is 1 and purchases are 0; the CRM count is the headline.",
+  "CRM: 1 'Condtioning Lead 2.0' submission in the window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC (Rapeti NAVEENA, from a Meta ad, fb-ad with fbclid, contact_source fb-ad). No tests, no repeats, nothing dropped. Sanity check 1 = 1 + 0 dropped.",
+  "Bookings: 1 CRM deal created 11 Dec IST at Appointment Booked (Rapeti NAVEENA, the same contact as today's form fill). Checked every later stage (Reschedule, Show up, No show up, Payment done, Won): none created 11 Dec.",
+  "Ad sync: get_ad_connection_health reports 'degraded' (reason: stale). Last successful full sync and data_up_to are 2 Dec 2026, so ad_sync_stale_days is 9. Leads and bookings are still live; only the CRM's own cost-per-lead may lag. The health check also shows the Meta connection's disconnected_at as 10 Dec 2026 09:51 IST while status reads connected; worth checking in Lead Generation -> Ad Launcher -> Settings.",
+  "Campaigns: this run lists only campaigns that are ACTIVE or spent today, per the run's instructions. A second pull for campaigns with any spend today returned only 'Schedule | ADV | Video | 19Nov26', so nothing is missing from that angle. Paused campaigns with month-to-date spend earlier this month are left out of this array, as the run instructions say; data/raw_today/README.md describes the array as month-to-date including paused campaigns, so the two disagree and this is worth settling.",
+  "Campaign month-to-date figures come from a separate pull for 1-11 Dec 2026 (ACTIVE campaigns only)."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,12 +43,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-11",
-   "spend_today": 116.34,
-   "impressions_today": 260,
+   "spend_today": 127.78,
+   "impressions_today": 275,
    "clicks_today": 6,
-   "ctr_today": 2.31,
-   "spend_mtd": 9069.62,
-   "impressions_mtd": 26813,
+   "ctr_today": 2.18,
+   "spend_mtd": 9081.26,
+   "impressions_mtd": 26829,
    "clicks_mtd": 666,
    "ctr_mtd": 2.48
   }
