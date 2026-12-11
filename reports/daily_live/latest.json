@@ -1,16 +1,16 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T13:09:53+05:30",
+ "generated_at": "2026-12-11T14:09:04+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 154.27,
-  "impressions": 339.0,
-  "reach": 306.0,
-  "link_clicks": 8.0,
+  "spend": 183.27,
+  "impressions": 423.0,
+  "reach": 379.0,
+  "link_clicks": 10.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-11",
-   "spend_today": 154.27,
-   "impressions_today": 339,
-   "clicks_today": 9,
-   "ctr_today": 2.65,
-   "spend_mtd": 9107.75,
-   "impressions_mtd": 26893,
-   "clicks_mtd": 669,
+   "spend_today": 183.27,
+   "impressions_today": 423,
+   "clicks_today": 11,
+   "ctr_today": 2.6,
+   "spend_mtd": 9136.75,
+   "impressions_mtd": 26977,
+   "clicks_mtd": 671,
    "ctr_mtd": 2.49
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 2,
- "cost_per_lead": 77.135,
- "cost_per_booking": 77.135,
+ "cost_per_lead": 91.635,
+ "cost_per_booking": 91.635,
  "reconciliation": {
   "meta_leads": 1.0,
   "crm_leads_deduped": 2,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Refresh at 2026-12-11T13:09:53+05:30 (India day 11 Dec 2026, partial day). Meta account totals for 11 Dec IST so far: Rs 154.27 spent, 339 impressions, 306 reach, 8 link clicks. Meta's own lead count is 1 and purchases are 0; the CRM count is the headline."
+   "text": "Refresh at 2026-12-11T14:09:04+05:30 (India day 11 Dec 2026, partial day). Meta account totals for 11 Dec IST so far: Rs 183.27 spent, 423 impressions, 379 reach, 10 link clicks. Meta's own lead count is 1 and purchases are 0; the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, both from Meta ads (fb-ad with fbclid): Lalit shah (06:58 UTC, Instagram feed) and Rapeti NAVEENA (02:36 UTC, WhatsApp status). Both are distinct contacts, neither has any other form submission on record, no tests, nothing dropped. Sanity check 2 = 2 + 0 dropped."
+   "text": "CRM: 2 'Condtioning Lead 2.0' submissions in the window 10 Dec 18:30 UTC to 11 Dec 18:30 UTC, both from Meta ads (fb-ad with fbclid): Lalit shah (06:58 UTC, Instagram feed) and Rapeti NAVEENA (02:36 UTC, WhatsApp status). Both are distinct contacts, no tests, nothing dropped. Sanity check 2 = 2 + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 2 CRM deals created 11 Dec IST at Appointment Booked (Lalit shah and Rapeti NAVEENA, both from today's form fills). Checked every other stage in 2.0 Vsl Pipeline: Show up, No show up, Reschedule and Won have nothing created 11 Dec. The pipeline has no 'Payment done' stage."
+   "text": "Bookings: 2 CRM deals created 11 Dec IST at Appointment Booked (Lalit shah and Rapeti NAVEENA). Checked Reschedule, Show up, No show up and Won: nothing created 11 Dec. The pipeline has no 'Payment done' stage."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: built from two pulls per data/raw_today/README.md. Today's slice is ACTIVE campaigns only (one campaign spent today). Month-to-date covers all campaigns with amount_spent > 0 from 1-11 Dec 2026, including paused ones. This follows the README and the meta.html note ('active or paused'), not the run prompt's wording to omit paused campaigns with no spend today; three paused campaigns with MTD spend are therefore included."
+   "text": "Campaigns: built from two pulls per data/raw_today/README.md. Today's slice is ACTIVE campaigns only (one campaign spent today). Month-to-date covers all campaigns with amount_spent > 0 from 1-11 Dec 2026, including paused ones, per the README and the meta.html note ('active or paused'). Three paused campaigns with MTD spend are therefore included, as in the 13:09 run."
   }
  ]
 }
