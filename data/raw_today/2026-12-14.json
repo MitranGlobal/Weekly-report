@@ -1,14 +1,14 @@
 {
  "date": "2026-12-14",
- "pulled_at": "2026-12-14T20:08:00+05:30",
+ "pulled_at": "2026-12-14T21:08:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
   "spend": 352.15,
   "impressions": 594,
   "reach": 594,
-  "link_clicks": 19,
-  "leads": 1,
+  "link_clicks": 20,
+  "leads": 2,
   "purchases": 0
  },
  "crm": {
@@ -20,10 +20,11 @@
  },
  "ad_sync_stale_days": 12,
  "notes": [
-  "Partial day: snapshot taken at about 20:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day.",
-  "CRM count is 5 (five Meta-ad form fills from five different contacts, none dropped as a test or internal). Meta counts 1 lead. CRM figure is the headline, as usual.",
+  "Late-day snapshot taken at about 21:08 IST on 14 Dec 2026; this supersedes the 20:08 snapshot. Spend and impressions are unchanged since then, so the day is effectively complete.",
+  "CRM count is 5 (five Meta-ad form fills from five different contacts, none dropped as a test or internal; names and contact sources checked). Meta counts 2 leads. CRM figure is the headline, as usual. The 3-lead gap is wider than usual, so it is flagged for a second look.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded' with last full ad-data sync on 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
   "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). Checked every later booked stage too: no deals created today in Reschedule, Show up, No show up, Payment done or Won.",
+  "Link clicks are the account-level link_click figure (20). The campaign-level clicks on 10Dec26 (15) are a different Meta metric, so the two do not need to match.",
   "Campaign table: today's slice is ACTIVE-only (10Dec26 is the only campaign with spend today; 19Nov26 is ACTIVE with no spend today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month stay listed."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-14"},

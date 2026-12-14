@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T20:08:00+05:30",
+ "generated_at": "2026-12-14T21:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
@@ -10,8 +10,8 @@
   "spend": 352.15,
   "impressions": 594.0,
   "reach": 594.0,
-  "link_clicks": 19.0,
-  "leads": 1.0,
+  "link_clicks": 20.0,
+  "leads": 2.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -95,10 +95,10 @@
  "cost_per_lead": 70.42999999999999,
  "cost_per_booking": 352.15,
  "reconciliation": {
-  "meta_leads": 1.0,
+  "meta_leads": 2.0,
   "crm_leads_deduped": 5,
   "match": false,
-  "gap": -4.0,
+  "gap": -3.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: snapshot taken at about 20:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
+   "text": "Late-day snapshot taken at about 21:08 IST on 14 Dec 2026; this supersedes the 20:08 snapshot. Spend and impressions are unchanged since then, so the day is effectively complete."
   },
   {
    "level": "warn",
-   "text": "CRM count is 5 (five Meta-ad form fills from five different contacts, none dropped as a test or internal). Meta counts 1 lead. CRM figure is the headline, as usual."
+   "text": "CRM count is 5 (five Meta-ad form fills from five different contacts, none dropped as a test or internal; names and contact sources checked). Meta counts 2 leads. CRM figure is the headline, as usual. The 3-lead gap is wider than usual, so it is flagged for a second look."
   },
   {
    "level": "warn",
@@ -122,6 +122,10 @@
   {
    "level": "warn",
    "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). Checked every later booked stage too: no deals created today in Reschedule, Show up, No show up, Payment done or Won."
+  },
+  {
+   "level": "warn",
+   "text": "Link clicks are the account-level link_click figure (20). The campaign-level clicks on 10Dec26 (15) are a different Meta metric, so the two do not need to match."
   },
   {
    "level": "warn",
