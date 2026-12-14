@@ -1,17 +1,17 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T02:08:14+05:30",
+ "generated_at": "2026-12-15T03:08:21+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 100.44,
-  "impressions": 251.0,
-  "reach": 251.0,
-  "link_clicks": 1.0,
-  "leads": 1.0,
+  "spend": 187.02,
+  "impressions": 410.0,
+  "reach": 410.0,
+  "link_clicks": 11.0,
+  "leads": 2.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 61.58,
-   "impressions_today": 135,
-   "clicks_today": 4,
-   "ctr_today": 2.96,
-   "spend_mtd": 10790.19,
-   "impressions_mtd": 30859,
-   "clicks_mtd": 765,
+   "spend_today": 120.21,
+   "impressions_today": 261,
+   "clicks_today": 9,
+   "ctr_today": 3.45,
+   "spend_mtd": 10850.73,
+   "impressions_mtd": 30986,
+   "clicks_mtd": 770,
    "ctr_mtd": 2.48
   },
   {
@@ -40,12 +40,12 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-12",
-   "spend_today": 38.86,
-   "impressions_today": 116,
+   "spend_today": 66.81,
+   "impressions_today": 149,
    "clicks_today": 6,
-   "ctr_today": 5.17,
-   "spend_mtd": 3797.18,
-   "impressions_mtd": 9810,
+   "ctr_today": 4.03,
+   "spend_mtd": 3825.43,
+   "impressions_mtd": 9844,
    "clicks_mtd": 228,
    "ctr_mtd": 2.32
   },
@@ -60,7 +60,7 @@
    "spend_today": 0,
    "impressions_today": 0,
    "clicks_today": 0,
-   "ctr_today": null,
+   "ctr_today": 0,
    "spend_mtd": 3558.49,
    "impressions_mtd": 11678,
    "clicks_mtd": 261,
@@ -77,7 +77,7 @@
    "spend_today": 0,
    "impressions_today": 0,
    "clicks_today": 0,
-   "ctr_today": null,
+   "ctr_today": 0,
    "spend_mtd": 2451.19,
    "impressions_mtd": 7921,
    "clicks_mtd": 252,
@@ -86,17 +86,17 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 3,
-  "form_fills_meta": 3,
-  "leads_meta_unique": 3,
+  "form_fills_all": 4,
+  "form_fills_meta": 4,
+  "leads_meta_unique": 4,
   "bookings_created_today": 0
  },
- "final_lead_count": 3,
- "cost_per_lead": 33.48,
+ "final_lead_count": 4,
+ "cost_per_lead": 46.755,
  "cost_per_booking": null,
  "reconciliation": {
-  "meta_leads": 1.0,
-  "crm_leads_deduped": 3,
+  "meta_leads": 2.0,
+  "crm_leads_deduped": 4,
   "match": false,
   "gap": -2.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at 02:08 IST on 15 Dec 2026. Meta figures were pulled live for today only. Later runs today will replace these numbers."
+   "text": "Snapshot taken at 2026-12-15T03:08:21+05:30. Meta figures were pulled live for today only (account level: spend 187.02, impressions 410, link clicks 11, Meta leads 2). Later runs today will replace these numbers."
   },
   {
    "level": "warn",
-   "text": "CRM: 3 Meta-ad form fills so far today (all three are the same 3 submissions seen in the 01:08 snapshot, between 00:28 and 00:51 IST). All came from Meta ads (fbclid and fb-ad source), each from a different contact, none looked like a test or internal address. Meta has counted 1 lead. The CRM count is the headline, as usual."
+   "text": "CRM: 4 Meta-ad form fills so far today (IST 00:28 to 02:40), each from a different contact, all from Meta ads (fbclid and fb-ad source). None looked like a test or internal address. Meta has counted 2 leads. The CRM count is the headline, as usual."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (IST). Checked Appointment Booked, Reschedule, Show up, No show up, Won and Payment done (Payment done exists only outside the 2.0 Vsl Pipeline; checked across all pipelines). The newest deal in each stage was created on 14 Dec or earlier."
+   "text": "Bookings: 0 deals created today (IST). Checked Appointment Booked, Reschedule (no deals), Show up, No show up, Payment done and Won across all pipelines. The newest deal in each stage was created on 14 Dec or earlier."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns (19Nov26 and 10Dec26) sum to 100.44, matching the account-level figure exactly."
+   "text": "Campaign spend today: the two ACTIVE campaigns (19Nov26 and 10Dec26) sum to 187.02, matching the account-level figure exactly."
   },
   {
    "level": "warn",
