@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T12:12:00+05:30",
+ "generated_at": "2026-12-14T13:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
@@ -109,27 +109,27 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: pulled at 12:12 IST, so today's totals are current as of that time and will rise through the rest of the day."
+   "text": "Partial day: snapshot taken at about 13:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
   },
   {
    "level": "warn",
-   "text": "CRM count is 3 (Kalaiarasi Manickam, Tina, Soniya: all Meta-ad form fills, real people, no tests, three different contacts); Meta counts 1 lead. CRM figure is the headline, as usual."
+   "text": "CRM count is 3 (three different Meta-ad form fills, no tests, three different contacts); Meta counts 1 lead. CRM figure is the headline, as usual."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' — last full ad-data sync 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale."
+   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' — last full ad-data sync 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Back-fill: no raw_today file or daily commit exists for 12 Dec or 13 Dec 2026. Those two days were added to data/raw_month only this run (Meta daily pull + CRM per-day pull + bookings by created date), so the monthly calendar has no gap."
+   "text": "Bookings: 0 deals created today (IST) across all six booked stages (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won)."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 'Appointment Booked' or later-stage deals created today (IST). Latest created-today check across all six booked stages found none."
+   "text": "Spend unchanged from the 12:12 IST pull (Rs 352.15): Meta's account total for today has not moved since then."
   },
   {
    "level": "warn",
-   "text": "Campaign table: MTD list pulled with amount_spent > 0 and no status filter (data/raw_today/README.md rule), so paused campaigns that spent this month stay listed. Today's slice is ACTIVE-only. Campaign MTD spend sums to more than the account MTD spend by about Rs 1,300; not investigated further in this run."
+   "text": "Campaign table: MTD list pulled with amount_spent > 0 and no status filter (data/raw_today/README.md rule; meta.html lists paused campaigns that ran this month), so the three paused campaigns that spent this month stay listed. Today's slice is ACTIVE-only. Campaign MTD spend sums to about Rs 1,300 more than the account MTD spend; a Meta reporting gap, not investigated further in this run."
   }
  ]
 }
