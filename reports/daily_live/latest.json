@@ -1,16 +1,16 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T22:10:00+05:30",
+ "generated_at": "2026-12-14T23:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 572.92,
-  "impressions": 948.0,
-  "reach": 948.0,
-  "link_clicks": 23.0,
+  "spend": 928.69,
+  "impressions": 1590.0,
+  "reach": 1590.0,
+  "link_clicks": 27.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 54.71,
-   "impressions_today": 84,
-   "clicks_today": 5,
-   "ctr_today": 5.95,
-   "spend_mtd": 10192.96,
-   "impressions_mtd": 29687,
-   "clicks_mtd": 738,
+   "spend_today": 257.3,
+   "impressions_today": 436,
+   "clicks_today": 16,
+   "ctr_today": 3.67,
+   "spend_mtd": 10395.55,
+   "impressions_mtd": 30039,
+   "clicks_mtd": 749,
    "ctr_mtd": 2.49
   },
   {
@@ -57,14 +57,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-14",
-   "spend_today": 463.23,
-   "impressions_today": 795,
-   "clicks_today": 18,
-   "ctr_today": 2.26,
-   "spend_mtd": 3341.19,
-   "impressions_mtd": 8621,
-   "clicks_mtd": 197,
-   "ctr_mtd": 2.29
+   "spend_today": 625.59,
+   "impressions_today": 1092,
+   "clicks_today": 26,
+   "ctr_today": 2.38,
+   "spend_mtd": 3504.13,
+   "impressions_mtd": 8920,
+   "clicks_mtd": 205,
+   "ctr_mtd": 2.3
   },
   {
    "id": "120252751248830412",
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 5,
-  "form_fills_meta": 5,
-  "leads_meta_unique": 5,
+  "form_fills_all": 6,
+  "form_fills_meta": 6,
+  "leads_meta_unique": 6,
   "bookings_created_today": 1
  },
- "final_lead_count": 5,
- "cost_per_lead": 114.58399999999999,
- "cost_per_booking": 572.92,
+ "final_lead_count": 6,
+ "cost_per_lead": 154.78166666666667,
+ "cost_per_booking": 928.69,
  "reconciliation": {
   "meta_leads": 2.0,
-  "crm_leads_deduped": 5,
+  "crm_leads_deduped": 6,
   "match": false,
-  "gap": -3.0,
+  "gap": -4.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Late-evening snapshot taken at about 22:10 IST on 14 Dec 2026; this supersedes the 21:08 snapshot. Meta spend has risen from 352.15 to 572.92 since then, impressions from 594 to 948, link clicks from 20 to 23. Meta figures were pulled live for today only."
+   "text": "Late-evening snapshot taken at about 23:12 IST on 14 Dec 2026; this supersedes the 22:10 snapshot. Meta spend has risen from 572.92 to 928.69 since then, impressions from 948 to 1590, link clicks from 23 to 27. Meta figures were pulled live for today only."
   },
   {
    "level": "warn",
-   "text": "CRM count is 5: five Meta-ad form fills from five different contacts, none dropped as a test or internal (all from fb-ad with fbclid, gmail-type addresses, no test markers). Meta counts 2 leads. CRM figure is the headline, as usual. The 3-lead gap is wider than usual, so it is flagged for a second look."
+   "text": "CRM count is 6: six Meta-ad form fills from six different contacts, none dropped as a test or internal (all from fb-ad with fbclid, personal-looking addresses, no test markers in name or email). The sixth arrived at about 23:04 IST. Meta counts 2 leads. CRM figure is the headline, as usual. The 4-lead gap is wider than usual, so it is flagged for a second look."
   },
   {
    "level": "warn",
@@ -121,15 +121,15 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (IST) in Appointment Booked. Checked every later booked stage too: no deals created today in Reschedule, Show up, No show up, Payment done or Won."
+   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). Checked every later booked stage too (Reschedule, Show up, No show up, Payment done, Won): no deals created today in any of them."
   },
   {
    "level": "warn",
-   "text": "Link clicks are the account-level link_click figure (23). Campaign-level clicks today (18 + 5 = 23) match it."
+   "text": "Campaign spend today: the two ACTIVE campaigns sum to 882.89 against 928.69 at account level. The 45.80 difference is not attributable to any campaign in the list (paused campaigns have no spend today), so it is flagged for a second look. The account-level figure is the headline."
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns sum to 517.94 against 572.92 at account level. The 54.98 difference is not attributable to any campaign in the list (paused campaigns have no spend today), so it is flagged for a second look. The account-level figure is the headline."
+   "text": "Campaign clicks are all clicks (26 + 16 = 42 today), while the account-level link_clicks figure (27) counts link clicks only, so the two are not expected to match."
   },
   {
    "level": "warn",
