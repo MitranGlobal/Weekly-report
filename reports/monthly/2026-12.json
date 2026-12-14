@@ -7,7 +7,7 @@
  "currency": "INR",
  "lead_methodology": "crm_deduped",
  "bookings_available": true,
- "generated_at": "2026-12-11T10:38:37.390976+00:00",
+ "generated_at": "2026-12-14T06:39:43.751870+00:00",
  "notes": [
   "leads = CRM-deduped final count (Meta-ad visitors, tests removed, one contact counted once). meta_leads is Meta's own figure, kept only for reference \u2014 it undercounts, same as every other report in this repo.",
   "reach is intentionally not included: daily reach cannot be summed into a valid running total (it would double-count people reached on more than one day).",
@@ -242,7 +242,7 @@
     "link_clicks": 13,
     "meta_leads": 2,
     "leads": 3,
-    "bookings": 2
+    "bookings": 5
    },
    "cumulative": {
     "spend": 15109.93,
@@ -250,9 +250,75 @@
     "link_clicks": 783,
     "meta_leads": 11,
     "leads": 71,
-    "bookings": 6,
+    "bookings": 9,
     "cost_per_lead": 212.82,
-    "cost_per_booking": 2518.32
+    "cost_per_booking": 1678.88
+   },
+   "bookings_is_floor": false
+  },
+  {
+   "date": "2026-12-12",
+   "day": {
+    "spend": 1745.35,
+    "impressions": 4907,
+    "link_clicks": 71,
+    "meta_leads": 4,
+    "leads": 5,
+    "bookings": 1
+   },
+   "cumulative": {
+    "spend": 16855.28,
+    "impressions": 51096,
+    "link_clicks": 854,
+    "meta_leads": 15,
+    "leads": 76,
+    "bookings": 10,
+    "cost_per_lead": 221.78,
+    "cost_per_booking": 1685.53
+   },
+   "bookings_is_floor": false
+  },
+  {
+   "date": "2026-12-13",
+   "day": {
+    "spend": 859.33,
+    "impressions": 1795,
+    "link_clicks": 28,
+    "meta_leads": 3,
+    "leads": 4,
+    "bookings": 1
+   },
+   "cumulative": {
+    "spend": 17714.61,
+    "impressions": 52891,
+    "link_clicks": 882,
+    "meta_leads": 18,
+    "leads": 80,
+    "bookings": 11,
+    "cost_per_lead": 221.43,
+    "cost_per_booking": 1610.42
+   },
+   "bookings_is_floor": false
+  },
+  {
+   "date": "2026-12-14",
+   "day": {
+    "spend": 352.15,
+    "impressions": 594,
+    "link_clicks": 11,
+    "meta_leads": 1,
+    "leads": 3,
+    "bookings": 0
+   },
+   "cumulative": {
+    "spend": 18066.76,
+    "impressions": 53485,
+    "link_clicks": 893,
+    "meta_leads": 19,
+    "leads": 83,
+    "bookings": 11,
+    "cost_per_lead": 217.67,
+    "cost_per_booking": 1642.43
    },
    "bookings_is_floor": false
   }

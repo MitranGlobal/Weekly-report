@@ -128,7 +128,40 @@
     "leads": 2
    },
    "crm_leads_deduped": 3,
-   "bookings": 2
+   "bookings": 5
+  },
+  {
+   "date": "2026-12-12",
+   "meta": {
+    "spend": 1745.35,
+    "impressions": 4907,
+    "link_clicks": 71,
+    "leads": 4
+   },
+   "crm_leads_deduped": 5,
+   "bookings": 1
+  },
+  {
+   "date": "2026-12-13",
+   "meta": {
+    "spend": 859.33,
+    "impressions": 1795,
+    "link_clicks": 28,
+    "leads": 3
+   },
+   "crm_leads_deduped": 4,
+   "bookings": 1
+  },
+  {
+   "date": "2026-12-14",
+   "meta": {
+    "spend": 352.15,
+    "impressions": 594,
+    "link_clicks": 11,
+    "leads": 1
+   },
+   "crm_leads_deduped": 3,
+   "bookings": 0
   }
  ]
 }
