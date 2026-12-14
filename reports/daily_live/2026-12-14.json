@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T14:08:00+05:30",
+ "generated_at": "2026-12-14T15:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
@@ -9,8 +9,8 @@
  "meta": {
   "spend": 352.15,
   "impressions": 594.0,
-  "reach": 497.0,
-  "link_clicks": 11.0,
+  "reach": 594.0,
+  "link_clicks": 12.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -109,31 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: snapshot taken at about 14:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
+   "text": "Partial day: snapshot taken at about 15:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
   },
   {
    "level": "warn",
-   "text": "CRM count is 3 (three different Meta-ad form fills from three different contacts, none matching a test name or internal address); Meta counts 1 lead. CRM figure is the headline, as usual."
+   "text": "CRM count is 3 (three different Meta-ad form fills from three different contacts, none a test name or internal address); Meta counts 1 lead. CRM figure is the headline, as usual."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' — last full ad-data sync 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
+   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' with last full ad-data sync on 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (IST) across all six booked stages (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Newest deal in each stage was created on 13 Dec or earlier."
+   "text": "Bookings: 0 deals created today (IST) across the booked stages. The newest deal in Appointment Booked was created on 13 Dec; Show up and No show up are older. 'Payment done' does not exist in the 2.0 Vsl Pipeline and Reschedule and Won are empty."
   },
   {
    "level": "warn",
-   "text": "Spend unchanged from the 13:08 IST pull (Rs 352.15): Meta's account total for today has not moved since then."
-  },
-  {
-   "level": "warn",
-   "text": "Campaign '19Nov26' shows ACTIVE now (it was PAUSED at the 13:08 pull; its status changed at about 13:13 IST) but has no spend yet today."
-  },
-  {
-   "level": "warn",
-   "text": "Campaign table: MTD list pulled with amount_spent > 0 and no status filter (data/raw_today/README.md rule), so the two paused campaigns that spent this month stay listed. Today's slice is ACTIVE-only. Campaign MTD spend sums to about Rs 19,372 across the four campaigns; the account MTD total was not re-pulled this run."
+   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 is the only campaign with spend today; 19Nov26 is ACTIVE with no spend yet). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month stay listed."
   }
  ]
 }
