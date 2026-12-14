@@ -157,11 +157,11 @@
    "meta": {
     "spend": 352.15,
     "impressions": 594,
-    "link_clicks": 12,
+    "link_clicks": 13,
     "leads": 1
    },
-   "crm_leads_deduped": 4,
-   "bookings": 0
+   "crm_leads_deduped": 5,
+   "bookings": 1
   }
  ]
 }

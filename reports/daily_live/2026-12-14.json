@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T16:12:00+05:30",
+ "generated_at": "2026-12-14T17:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
@@ -10,7 +10,7 @@
   "spend": 352.15,
   "impressions": 594.0,
   "reach": 594.0,
-  "link_clicks": 12.0,
+  "link_clicks": 13.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 4,
-  "bookings_created_today": 0
+  "form_fills_all": 5,
+  "form_fills_meta": 5,
+  "leads_meta_unique": 5,
+  "bookings_created_today": 1
  },
- "final_lead_count": 4,
- "cost_per_lead": 88.0375,
- "cost_per_booking": null,
+ "final_lead_count": 5,
+ "cost_per_lead": 70.42999999999999,
+ "cost_per_booking": 352.15,
  "reconciliation": {
   "meta_leads": 1.0,
-  "crm_leads_deduped": 4,
+  "crm_leads_deduped": 5,
   "match": false,
-  "gap": -3.0,
+  "gap": -4.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: snapshot taken at about 16:12 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
+   "text": "Partial day: snapshot taken at about 17:10 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
   },
   {
    "level": "warn",
-   "text": "CRM count is 4 (four Meta-ad form fills from four different contacts, all with real names, none a test and none internal). Meta counts 1 lead. CRM figure is the headline, as usual."
+   "text": "CRM count is 5 (five Meta-ad form fills from five different contacts, none dropped as a test or internal). Meta counts 1 lead. CRM figure is the headline, as usual."
   },
   {
    "level": "warn",
@@ -121,11 +121,11 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (IST) across Appointment Booked, Reschedule, Show up, No show up and Won in the 2.0 Vsl Pipeline. The 2.0 Vsl Pipeline has no Payment done stage."
+   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). No deals created today in Reschedule, Show up, No show up or Won in the 2.0 Vsl Pipeline."
   },
   {
    "level": "warn",
-   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 is the only campaign with spend today; 19Nov26 is ACTIVE with no spend today). MTD list pulled with amount_spent > 0 and no status filter, as data/raw_today/README.md asks, so the paused campaigns that spent this month stay listed."
+   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 is the only campaign with spend today; 19Nov26 is ACTIVE with no spend today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month stay listed."
   }
  ]
 }
