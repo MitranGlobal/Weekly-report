@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T19:10:00+05:30",
+ "generated_at": "2026-12-14T20:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
@@ -10,7 +10,7 @@
   "spend": 352.15,
   "impressions": 594.0,
   "reach": 594.0,
-  "link_clicks": 17.0,
+  "link_clicks": 19.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Partial day: snapshot taken at about 19:10 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
+   "text": "Partial day: snapshot taken at about 20:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day."
   },
   {
    "level": "warn",
@@ -121,7 +121,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). No deals created today in Reschedule, Show up, No show up, Payment done or Won."
+   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). Checked every later booked stage too: no deals created today in Reschedule, Show up, No show up, Payment done or Won."
   },
   {
    "level": "warn",
