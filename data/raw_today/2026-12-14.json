@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "pulled_at": "2026-12-14T15:08:00+05:30",
+ "pulled_at": "2026-12-14T15:49:23+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
@@ -20,7 +20,7 @@
  },
  "ad_sync_stale_days": 12,
  "notes": [
-  "Partial day: snapshot taken at about 15:08 IST on 14 Dec 2026; today's totals will rise through the rest of the day.",
+  "Partial day: snapshot taken at about 15:49 IST on 14 Dec 2026; today's totals will rise through the rest of the day.",
   "CRM count is 3 (three different Meta-ad form fills from three different contacts, none a test name or internal address); Meta counts 1 lead. CRM figure is the headline, as usual.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded' with last full ad-data sync on 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
   "Bookings: 0 deals created today (IST) across the booked stages. The newest deal in Appointment Booked was created on 13 Dec; Show up and No show up are older. 'Payment done' does not exist in the 2.0 Vsl Pipeline and Reschedule and Won are empty.",
