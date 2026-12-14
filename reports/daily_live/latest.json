@@ -1,15 +1,15 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T00:08:00+05:30",
+ "generated_at": "2026-12-15T01:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
+  "spend": 12.85,
+  "impressions": 35.0,
+  "reach": 35.0,
   "link_clicks": 0.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 10561.69,
-   "impressions_mtd": 30313,
-   "clicks_mtd": 755,
+   "spend_today": 7.15,
+   "impressions_today": 15,
+   "clicks_today": 2,
+   "ctr_today": 13.33,
+   "spend_mtd": 10719.61,
+   "impressions_mtd": 30693,
+   "clicks_mtd": 763,
    "ctr_mtd": 2.49
   },
   {
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-12",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 3627.25,
-   "impressions_mtd": 9315,
-   "clicks_mtd": 219,
-   "ctr_mtd": 2.35
+   "spend_today": 5.7,
+   "impressions_today": 20,
+   "clicks_today": 4,
+   "ctr_today": 20.0,
+   "spend_mtd": 3730.81,
+   "impressions_mtd": 9638,
+   "clicks_mtd": 226,
+   "ctr_mtd": 2.34
   },
   {
    "id": "120252838300310412",
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 0,
-  "form_fills_meta": 0,
-  "leads_meta_unique": 0,
+  "form_fills_all": 3,
+  "form_fills_meta": 3,
+  "leads_meta_unique": 3,
   "bookings_created_today": 0
  },
- "final_lead_count": 0,
- "cost_per_lead": null,
+ "final_lead_count": 3,
+ "cost_per_lead": 4.283333333333333,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
-  "crm_leads_deduped": 0,
-  "match": true,
-  "gap": 0.0,
+  "crm_leads_deduped": 3,
+  "match": false,
+  "gap": -3.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at 00:08 IST on 15 Dec 2026, the first minutes of the India day. Meta returned no spend, impressions or clicks for today yet, so every figure for 15 Dec is zero. This is expected at this hour, not a failed pull. Later runs today will replace these numbers."
+   "text": "Snapshot taken at 01:08 IST on 15 Dec 2026, early in the India day. Meta shows Rs 12.85 spent and 35 impressions so far today across two active campaigns. Later runs today will replace these numbers."
   },
   {
    "level": "warn",
-   "text": "CRM: 0 Meta-ad form fills in the window 14 Dec 18:30 UTC to 15 Dec 18:30 UTC. The last fill from 14 Dec (about 23:04 IST) belongs to yesterday's row."
+   "text": "CRM: 3 Meta-ad form fills between 00:28 and 00:51 IST today (18:58 to 19:21 UTC on 14 Dec). All three came from Meta ads, none looked like a test, and each is a different contact. Meta itself has reported 0 leads so far, so the CRM count is the headline."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (IST) in Appointment Booked, Show up, No show up, Reschedule or Won. The 2.0 Vsl Pipeline has no Payment done stage, so that stage could not be checked. Latest Appointment Booked deal was created 14 Dec."
+   "text": "Bookings: 0 deals created today (IST) in Appointment Booked, Reschedule, Show up, No show up, Won or Payment done. The newest deal in each stage was created on 14 Dec or earlier."
   },
   {
    "level": "warn",
@@ -125,11 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign table: today's slice is ACTIVE-only and shows no spend yet (10Dec26 and 19Nov26 are both ACTIVE). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns (04Dec26, 01Dec26) stay listed. last_active follows the README rule (Meta updated_time date)."
-  },
-  {
-   "level": "warn",
-   "text": "Month-to-date campaign totals are about 289 rupees higher than the 14 Dec 23:12 IST snapshot (19Nov26 +166.14, 10Dec26 +123.12). That suggests late-evening 14 Dec spend settled after the snapshot. The 14 Dec monthly row was not changed."
+   "text": "Campaign table: today's slice is ACTIVE-only (19Nov26 and 10Dec26). The month-to-date list was pulled with amount_spent > 0 and no status filter, so the paused campaigns (04dec26, 01Dec26) stay listed. last_active follows the README rule (Meta updated_time date)."
   }
  ]
 }
