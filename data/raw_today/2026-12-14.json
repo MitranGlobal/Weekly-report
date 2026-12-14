@@ -1,13 +1,13 @@
 {
  "date": "2026-12-14",
- "pulled_at": "2026-12-14T21:08:00+05:30",
+ "pulled_at": "2026-12-14T22:10:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 352.15,
-  "impressions": 594,
-  "reach": 594,
-  "link_clicks": 20,
+  "spend": 572.92,
+  "impressions": 948,
+  "reach": 948,
+  "link_clicks": 23,
   "leads": 2,
   "purchases": 0
  },
@@ -20,12 +20,13 @@
  },
  "ad_sync_stale_days": 12,
  "notes": [
-  "Late-day snapshot taken at about 21:08 IST on 14 Dec 2026; this supersedes the 20:08 snapshot. Spend and impressions are unchanged since then, so the day is effectively complete.",
-  "CRM count is 5 (five Meta-ad form fills from five different contacts, none dropped as a test or internal; names and contact sources checked). Meta counts 2 leads. CRM figure is the headline, as usual. The 3-lead gap is wider than usual, so it is flagged for a second look.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded' with last full ad-data sync on 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
-  "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). Checked every later booked stage too: no deals created today in Reschedule, Show up, No show up, Payment done or Won.",
-  "Link clicks are the account-level link_click figure (20). The campaign-level clicks on 10Dec26 (15) are a different Meta metric, so the two do not need to match.",
-  "Campaign table: today's slice is ACTIVE-only (10Dec26 is the only campaign with spend today; 19Nov26 is ACTIVE with no spend today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month stay listed."
+  "Late-evening snapshot taken at about 22:10 IST on 14 Dec 2026; this supersedes the 21:08 snapshot. Meta spend has risen from 352.15 to 572.92 since then, impressions from 594 to 948, link clicks from 20 to 23. Meta figures were pulled live for today only.",
+  "CRM count is 5: five Meta-ad form fills from five different contacts, none dropped as a test or internal (all from fb-ad with fbclid, gmail-type addresses, no test markers). Meta counts 2 leads. CRM figure is the headline, as usual. The 3-lead gap is wider than usual, so it is flagged for a second look.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded' with the last full ad-data sync on 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
+  "Bookings: 1 deal created today (IST) in Appointment Booked. Checked every later booked stage too: no deals created today in Reschedule, Show up, No show up, Payment done or Won.",
+  "Link clicks are the account-level link_click figure (23). Campaign-level clicks today (18 + 5 = 23) match it.",
+  "Campaign spend today: the two ACTIVE campaigns sum to 517.94 against 572.92 at account level. The 54.98 difference is not attributable to any campaign in the list (paused campaigns have no spend today), so it is flagged for a second look. The account-level figure is the headline.",
+  "Campaign table: today's slice is ACTIVE-only (10Dec26 and 19Nov26 both spent today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month (04Dec26, 01Dec26) stay listed."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-14"},
  "campaigns": [
@@ -37,8 +38,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null,
-   "spend_mtd": 10138.25, "impressions_mtd": 29603, "clicks_mtd": 733, "ctr_mtd": 2.48
+   "spend_today": 54.71, "impressions_today": 84, "clicks_today": 5, "ctr_today": 5.95,
+   "spend_mtd": 10192.96, "impressions_mtd": 29687, "clicks_mtd": 738, "ctr_mtd": 2.49
   },
   {
    "id": "120252838300310412",
@@ -59,8 +60,8 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-14",
-   "spend_today": 352.15, "impressions_today": 594, "clicks_today": 15, "ctr_today": 2.53,
-   "spend_mtd": 3224.36, "impressions_mtd": 8413, "clicks_mtd": 194, "ctr_mtd": 2.31
+   "spend_today": 463.23, "impressions_today": 795, "clicks_today": 18, "ctr_today": 2.26,
+   "spend_mtd": 3341.19, "impressions_mtd": 8621, "clicks_mtd": 197, "ctr_mtd": 2.29
   },
   {
    "id": "120252751248830412",
