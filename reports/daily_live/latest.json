@@ -1,17 +1,17 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T23:12:00+05:30",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T00:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 928.69,
-  "impressions": 1590.0,
-  "reach": 1590.0,
-  "link_clicks": 27.0,
-  "leads": 2.0,
+  "spend": 0.0,
+  "impressions": 0.0,
+  "reach": 0.0,
+  "link_clicks": 0.0,
+  "leads": 0.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,14 +23,31 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 257.3,
-   "impressions_today": 436,
-   "clicks_today": 16,
-   "ctr_today": 3.67,
-   "spend_mtd": 10395.55,
-   "impressions_mtd": 30039,
-   "clicks_mtd": 749,
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 10561.69,
+   "impressions_mtd": 30313,
+   "clicks_mtd": 755,
    "ctr_mtd": 2.49
+  },
+  {
+   "id": "120252948403310412",
+   "name": "Schedule | ADV | Video | 10Dec26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-10",
+   "last_active": "2026-12-12",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 3627.25,
+   "impressions_mtd": 9315,
+   "clicks_mtd": 219,
+   "ctr_mtd": 2.35
   },
   {
    "id": "120252838300310412",
@@ -48,23 +65,6 @@
    "impressions_mtd": 11678,
    "clicks_mtd": 261,
    "ctr_mtd": 2.23
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "ACTIVE",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
-   "last_active": "2026-12-14",
-   "spend_today": 625.59,
-   "impressions_today": 1092,
-   "clicks_today": 26,
-   "ctr_today": 2.38,
-   "spend_mtd": 3504.13,
-   "impressions_mtd": 8920,
-   "clicks_mtd": 205,
-   "ctr_mtd": 2.3
   },
   {
    "id": "120252751248830412",
@@ -86,54 +86,50 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 6,
-  "bookings_created_today": 1
+  "form_fills_all": 0,
+  "form_fills_meta": 0,
+  "leads_meta_unique": 0,
+  "bookings_created_today": 0
  },
- "final_lead_count": 6,
- "cost_per_lead": 154.78166666666667,
- "cost_per_booking": 928.69,
+ "final_lead_count": 0,
+ "cost_per_lead": null,
+ "cost_per_booking": null,
  "reconciliation": {
-  "meta_leads": 2.0,
-  "crm_leads_deduped": 6,
-  "match": false,
-  "gap": -4.0,
+  "meta_leads": 0.0,
+  "crm_leads_deduped": 0,
+  "match": true,
+  "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
  "flags": [
   {
    "level": "warn",
-   "text": "CRM's Meta ad-spend sync is 12 days old. Lead and booking counts above are live CRM data either way; only the CRM's own cost-per-lead view may lag until it's resynced."
+   "text": "CRM's Meta ad-spend sync is 13 days old. Lead and booking counts above are live CRM data either way; only the CRM's own cost-per-lead view may lag until it's resynced."
   },
   {
    "level": "warn",
-   "text": "Late-evening snapshot taken at about 23:12 IST on 14 Dec 2026; this supersedes the 22:10 snapshot. Meta spend has risen from 572.92 to 928.69 since then, impressions from 948 to 1590, link clicks from 23 to 27. Meta figures were pulled live for today only."
+   "text": "Snapshot taken at 00:08 IST on 15 Dec 2026, the first minutes of the India day. Meta returned no spend, impressions or clicks for today yet, so every figure for 15 Dec is zero. This is expected at this hour, not a failed pull. Later runs today will replace these numbers."
   },
   {
    "level": "warn",
-   "text": "CRM count is 6: six Meta-ad form fills from six different contacts, none dropped as a test or internal (all from fb-ad with fbclid, personal-looking addresses, no test markers in name or email). The sixth arrived at about 23:04 IST. Meta counts 2 leads. CRM figure is the headline, as usual. The 4-lead gap is wider than usual, so it is flagged for a second look."
+   "text": "CRM: 0 Meta-ad form fills in the window 14 Dec 18:30 UTC to 15 Dec 18:30 UTC. The last fill from 14 Dec (about 23:04 IST) belongs to yesterday's row."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' with the last full ad-data sync on 2 Dec 2026 (12 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
+   "text": "Bookings: 0 deals created today (IST) in Appointment Booked, Show up, No show up, Reschedule or Won. The 2.0 Vsl Pipeline has no Payment done stage, so that stage could not be checked. Latest Appointment Booked deal was created 14 Dec."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Ami). Checked every later booked stage too (Reschedule, Show up, No show up, Payment done, Won): no deals created today in any of them."
+   "text": "Ad sync: get_ad_connection_health reports Meta as degraded. The last full ad-data sync was 2 Dec 2026 (13 days old). Today's Meta figures were pulled live. Only the CRM's own ad-spend sync is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns sum to 882.89 against 928.69 at account level. The 45.80 difference is not attributable to any campaign in the list (paused campaigns have no spend today), so it is flagged for a second look. The account-level figure is the headline."
+   "text": "Campaign table: today's slice is ACTIVE-only and shows no spend yet (10Dec26 and 19Nov26 are both ACTIVE). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns (04Dec26, 01Dec26) stay listed. last_active follows the README rule (Meta updated_time date)."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks are all clicks (26 + 16 = 42 today), while the account-level link_clicks figure (27) counts link clicks only, so the two are not expected to match."
-  },
-  {
-   "level": "warn",
-   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 and 19Nov26 both spent today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month (04Dec26, 01Dec26) stay listed."
+   "text": "Month-to-date campaign totals are about 289 rupees higher than the 14 Dec 23:12 IST snapshot (19Nov26 +166.14, 10Dec26 +123.12). That suggests late-evening 14 Dec spend settled after the snapshot. The 14 Dec monthly row was not changed."
   }
  ]
 }
