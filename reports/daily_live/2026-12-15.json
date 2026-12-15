@@ -1,16 +1,16 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T13:08:00+05:30",
+ "generated_at": "2026-12-15T14:08:44+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1182.82,
-  "impressions": 2057.0,
-  "reach": 1998.0,
-  "link_clicks": 35.0,
+  "spend": 1283.44,
+  "impressions": 2253.0,
+  "reach": 2148.0,
+  "link_clicks": 38.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 739.76,
-   "impressions_today": 1323,
-   "clicks_today": 28,
-   "ctr_today": 2.12,
-   "spend_mtd": 11473.38,
-   "impressions_mtd": 32057,
-   "clicks_mtd": 792,
+   "spend_today": 801.37,
+   "impressions_today": 1444,
+   "clicks_today": 31,
+   "ctr_today": 2.15,
+   "spend_mtd": 11534.99,
+   "impressions_mtd": 32178,
+   "clicks_mtd": 795,
    "ctr_mtd": 2.47
   },
   {
@@ -40,13 +40,13 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 443.06,
-   "impressions_today": 734,
-   "clicks_today": 14,
-   "ctr_today": 1.91,
-   "spend_mtd": 4203.18,
-   "impressions_mtd": 10437,
-   "clicks_mtd": 236,
+   "spend_today": 482.07,
+   "impressions_today": 809,
+   "clicks_today": 16,
+   "ctr_today": 1.98,
+   "spend_mtd": 4248.07,
+   "impressions_mtd": 10515,
+   "clicks_mtd": 238,
    "ctr_mtd": 2.26
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 3
  },
  "final_lead_count": 4,
- "cost_per_lead": 295.705,
- "cost_per_booking": 394.2733333333333,
+ "cost_per_lead": 320.86,
+ "cost_per_booking": 427.81333333333333,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 4,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Partial-day snapshot taken at about 13:08 IST on 15 Dec 2026, so today's figures cover only the first thirteen hours of the India day. This supersedes the 12:10 snapshot."
+   "text": "Partial-day snapshot taken at about 14:08 IST on 15 Dec 2026, so today's figures cover only the part of the India day so far. This supersedes the 13:08 snapshot."
   },
   {
    "level": "warn",
-   "text": "CRM count is 4 new leads. Five Meta-ad form fills came in from five contacts, none of them tests. One of them (Abdul samad, first submitted 10 Dec, deal 'Abdul Poyill') submitted again on the India day 15 Dec, so it is a repeat and is counted once, on 10 Dec, not again here. Meta also counts 4 leads."
+   "text": "CRM count is 4 new leads (Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty, shweta Shetty). Five Meta-ad form fills came in from five contacts, none of them tests. Abdul samad submitted again on the India day 15 Dec (00:51 IST), but that contact first submitted on 10 Dec, so it is a repeat and is counted once, on 10 Dec, not again here. Meta also counts 4 leads."
   },
   {
    "level": "warn",
@@ -121,15 +121,15 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 deals created on the India day 15 Dec (Mamta Bhati, Darrshan Surresh B., shweta Shetty), all in Appointment Booked. Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived at 02:40 IST and 00:28 IST on 15 Dec, so they belong to today's India day. Later booked stages (Reschedule, Show up, No show up, Payment done, Won) hold no deals created today."
+   "text": "Bookings: 3 deals created on the India day 15 Dec (Mamta Bhati, Darrshan Surresh B., shweta Shetty), all in Appointment Booked. Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived at 02:40 IST and 00:28 IST on 15 Dec, so they belong to today's India day. Ami's deal is also dated 14 Dec, but its form submission was at 16:14 IST on 14 Dec, so it is not counted here. No deal created today is in Reschedule, Show up, No show up, Won or any later stage."
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns sum to 1182.82 (443.06 + 739.76), exactly the account-level figure, so the campaign table reconciles this run."
+   "text": "Campaign spend today: the two ACTIVE campaigns sum to 1283.44 (801.37 + 482.07), exactly the account-level figure, so the campaign table reconciles this run."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks are all clicks (14 + 28 = 42 today), while the account-level link_clicks figure (35) counts link clicks only, so the two are not expected to match."
+   "text": "Campaign clicks are all clicks (31 + 16 = 47 today), while the account-level link_clicks figure (38) counts link clicks only, so the two are not expected to match."
   },
   {
    "level": "warn",
