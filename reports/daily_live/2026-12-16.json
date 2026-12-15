@@ -1,15 +1,15 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T03:10:00+05:30",
+ "generated_at": "2026-12-16T04:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 97.99,
-  "impressions": 264.0,
-  "reach": 252.0,
+  "spend": 105.73,
+  "impressions": 289.0,
+  "reach": 278.0,
   "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 97.99,
-   "impressions_today": 264,
+   "spend_today": 105.73,
+   "impressions_today": 289,
    "clicks_today": 3,
-   "ctr_today": 1.14,
-   "spend_mtd": 12237.71,
-   "impressions_mtd": 34111,
+   "ctr_today": 1.04,
+   "spend_mtd": 12245.51,
+   "impressions_mtd": 34137,
    "clicks_mtd": 835,
    "ctr_mtd": 2.45
   },
@@ -109,23 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 03:10 IST on 16 Dec 2026, supersedes the 02:10 snapshot. Meta spend 97.99 (02:10 snapshot: 87.60), impressions 264, reach 252, link clicks 1, Meta leads 0. Meta figures were pulled live from Meta and are current."
+   "text": "Snapshot taken at about 04:10 IST on 16 Dec 2026, supersedes the 03:10 snapshot. Meta spend 105.73 (03:10 snapshot: 97.99), impressions 289, reach 278, link clicks 1, Meta leads 0. Meta figures were pulled live from Meta and are current."
   },
   {
    "level": "warn",
-   "text": "CRM count is 0. query_form_submissions returned no Condtioning Lead 2.0 submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to 03:10 IST). An unfiltered query for the same window returned no submissions from any form either. Sanity check: 0 fills = 0 unique + 0 repeat + 0 dropped."
+   "text": "CRM count is 0. query_form_submissions returned no submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to about 04:10 IST). The same tool returned 9 submissions for the previous window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), so the query itself is working. Sanity check: 0 fills = 0 unique + 0 repeat + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' (reason: stale). Last full ad-data sync 2 Dec 2026, 14 days old; the Meta connection was marked disconnected on 10 Dec in the CRM. Only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
+   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' (reason: stale). Last full ad-data sync 2 Dec 2026, 14 days old. The Meta connection in the CRM was marked disconnected on 10 Dec. Only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created on 16 Dec (IST). Appointment Booked (40 deals, newest created 15 Dec), Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec), Won (2 deals, created Aug/Sep). Count stays 0 until the day progresses."
+   "text": "Bookings: no deal created on 16 Dec (IST). Appointment Booked (40 deals, newest created 15 Dec), Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec), Payment done (1, created Sep), Won (2 deals, created Aug/Sep). Count stays 0 until the day progresses."
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE, 97.99), which matches the account-level spend of 97.99 exactly. The 10Dec26, 04dec26 and 01Dec26 campaigns are paused with no spend today; their figures are month-to-date (1-16 Dec) only."
+   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE, 105.73), which matches the account-level spend of 105.73 exactly. The 10Dec26, 04dec26 and 01Dec26 campaigns are paused with no spend today; their figures are month-to-date (1-16 Dec) only."
   },
   {
    "level": "warn",
