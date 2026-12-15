@@ -1,13 +1,13 @@
 {
  "date": "2026-12-15",
- "pulled_at": "2026-12-15T09:08:00+05:30",
+ "pulled_at": "2026-12-15T10:10:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 817.48,
-  "impressions": 1334,
-  "reach": 1311,
-  "link_clicks": 25,
+  "spend": 928.14,
+  "impressions": 1532,
+  "reach": 1476,
+  "link_clicks": 28,
   "leads": 4,
   "purchases": 0
  },
@@ -20,12 +20,12 @@
  },
  "ad_sync_stale_days": 13,
  "notes": [
-  "Partial-day snapshot taken at about 09:08 IST on 15 Dec 2026, so today's figures cover only the first nine hours of the India day.",
-  "CRM count is 4 new leads. Five Meta-ad form fills came in from five different contacts, none dropped as a test or internal. One of them (Abdul samad) had already submitted the form on 10 Dec 2026, so he is counted once in the month (on 10 Dec) and is a repeat here. Meta counts 4 leads, which matches the CRM figure.",
+  "Partial-day snapshot taken at about 10:10 IST on 15 Dec 2026, so today's figures cover only the first ten hours of the India day.",
+  "CRM count is 4 new leads. Five Meta-ad form fills came in from five different contacts, none dropped as a test or internal. Abdul samad (the same contact as 10 Dec, when he first submitted) is a repeat, so he is counted once in the month on 10 Dec and not again here. Meta counts 4 leads, which matches the CRM figure.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded' with the last full ad-data sync on 2 Dec 2026 (13 days old). Today's Meta spend, impressions and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
   "Bookings: 1 deal created today (IST) in Appointment Booked (Mamta Bhati). Checked every later booked stage too (Reschedule, Show up, No show up, Payment done, Won): no deals created today in any of them. The 2.0 Vsl Pipeline has no 'Payment done' stage.",
-  "Campaign spend today: the two ACTIVE campaigns sum to 821.58 against 817.48 at account level. The 4.10 difference is not attributable to any campaign in the list, so it is flagged for a second look. The account-level figure is the headline.",
-  "Campaign clicks are all clicks (10 + 21 = 31 today), while the account-level link_clicks figure (25) counts link clicks only, so the two are not expected to match.",
+  "Campaign spend today: the two ACTIVE campaigns sum to 928.14 (357.48 + 570.66), exactly the account-level figure, so the campaign table reconciles this run.",
+  "Campaign clicks are all clicks (13 + 21 = 34 today), while the account-level link_clicks figure (28) counts link clicks only, so the two are not expected to match.",
   "Campaign table: today's slice is ACTIVE-only (10Dec26 and 19Nov26 both spent today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month (04dec26, 01Dec26) stay listed."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-15"},
@@ -38,8 +38,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 491.17, "impressions_today": 864, "clicks_today": 21, "ctr_today": 2.43,
-   "spend_mtd": 11222.82, "impressions_mtd": 31593, "clicks_mtd": 784, "ctr_mtd": 2.48
+   "spend_today": 570.66, "impressions_today": 989, "clicks_today": 21, "ctr_today": 2.12,
+   "spend_mtd": 11302.53, "impressions_mtd": 31719, "clicks_mtd": 784, "ctr_mtd": 2.47
   },
   {
    "id": "120252948403310412",
@@ -49,8 +49,8 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 330.41, "impressions_today": 487, "clicks_today": 10, "ctr_today": 2.05,
-   "spend_mtd": 4089.52, "impressions_mtd": 10186, "clicks_mtd": 232, "ctr_mtd": 2.28
+   "spend_today": 357.48, "impressions_today": 543, "clicks_today": 13, "ctr_today": 2.39,
+   "spend_mtd": 4116.59, "impressions_mtd": 10242, "clicks_mtd": 235, "ctr_mtd": 2.29
   },
   {
    "id": "120252838300310412",
