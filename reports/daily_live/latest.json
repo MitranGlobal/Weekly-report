@@ -1,17 +1,17 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T14:08:44+05:30",
+ "generated_at": "2026-12-15T15:09:06+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1283.44,
-  "impressions": 2253.0,
-  "reach": 2148.0,
-  "link_clicks": 38.0,
-  "leads": 4.0,
+  "spend": 1361.3,
+  "impressions": 2463.0,
+  "reach": 2327.0,
+  "link_clicks": 43.0,
+  "leads": 5.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,31 +23,31 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 801.37,
-   "impressions_today": 1444,
-   "clicks_today": 31,
-   "ctr_today": 2.15,
-   "spend_mtd": 11534.99,
-   "impressions_mtd": 32178,
-   "clicks_mtd": 795,
+   "spend_today": 854.46,
+   "impressions_today": 1600,
+   "clicks_today": 36,
+   "ctr_today": 2.25,
+   "spend_mtd": 11588.31,
+   "impressions_mtd": 32335,
+   "clicks_mtd": 800,
    "ctr_mtd": 2.47
   },
   {
    "id": "120252948403310412",
    "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 482.07,
-   "impressions_today": 809,
-   "clicks_today": 16,
-   "ctr_today": 1.98,
-   "spend_mtd": 4248.07,
-   "impressions_mtd": 10515,
-   "clicks_mtd": 238,
-   "ctr_mtd": 2.26
+   "spend_today": 506.84,
+   "impressions_today": 863,
+   "clicks_today": 18,
+   "ctr_today": 2.09,
+   "spend_mtd": 4272.84,
+   "impressions_mtd": 10569,
+   "clicks_mtd": 240,
+   "ctr_mtd": 2.27
   },
   {
    "id": "120252838300310412",
@@ -86,17 +86,17 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 5,
-  "form_fills_meta": 5,
-  "leads_meta_unique": 4,
+  "form_fills_all": 6,
+  "form_fills_meta": 6,
+  "leads_meta_unique": 5,
   "bookings_created_today": 3
  },
- "final_lead_count": 4,
- "cost_per_lead": 320.86,
- "cost_per_booking": 427.81333333333333,
+ "final_lead_count": 5,
+ "cost_per_lead": 272.26,
+ "cost_per_booking": 453.76666666666665,
  "reconciliation": {
-  "meta_leads": 4.0,
-  "crm_leads_deduped": 4,
+  "meta_leads": 5.0,
+  "crm_leads_deduped": 5,
   "match": true,
   "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Partial-day snapshot taken at about 14:08 IST on 15 Dec 2026, so today's figures cover only the part of the India day so far. This supersedes the 13:08 snapshot."
+   "text": "Snapshot taken at about 15:09 IST on 15 Dec 2026; supersedes the 14:08 snapshot. Meta spend rose from 1283.44 to 1361.30, impressions from 2253 to 2463, Meta leads from 4 to 5, CRM leads from 4 to 5. Meta figures pulled live for today only."
   },
   {
    "level": "warn",
-   "text": "CRM count is 4 new leads (Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty, shweta Shetty). Five Meta-ad form fills came in from five contacts, none of them tests. Abdul samad submitted again on the India day 15 Dec (00:51 IST), but that contact first submitted on 10 Dec, so it is a repeat and is counted once, on 10 Dec, not again here. Meta also counts 4 leads."
+   "text": "CRM count is 5. Six Meta-ad form fills from six contacts, none dropped as a test or internal. Sanjay M Barot is new (form at 14:20 IST). Abdul samad submitted again on 15 Dec (00:51 IST) but first submitted on 10 Dec, so he is a repeat and is counted on 10 Dec, not here. Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty and shweta Shetty are carried from earlier in the day. Meta counts 5 leads, so the two counts agree."
   },
   {
    "level": "warn",
@@ -121,19 +121,15 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 deals created on the India day 15 Dec (Mamta Bhati, Darrshan Surresh B., shweta Shetty), all in Appointment Booked. Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived at 02:40 IST and 00:28 IST on 15 Dec, so they belong to today's India day. Ami's deal is also dated 14 Dec, but its form submission was at 16:14 IST on 14 Dec, so it is not counted here. No deal created today is in Reschedule, Show up, No show up, Won or any later stage."
+   "text": "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked (Mamta Bhati, Darrshan Surresh B., shweta Shetty). Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived at 02:40 IST and 00:28 IST on 15 Dec, so they belong to today's India day. Ami's deal is also dated 14 Dec, but its form submission was at 16:14 IST on 14 Dec, so it is not counted. No deal created today is in Reschedule, Show up, No show up or Won. The 2.0 Vsl Pipeline has no 'Payment done' stage, so nothing was found there."
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns sum to 1283.44 (801.37 + 482.07), exactly the account-level figure, so the campaign table reconciles this run."
+   "text": "Campaign spend today: 19Nov26 (ACTIVE) 854.46 plus 10Dec26 (now PAUSED, updated 14:28 IST) 506.84 sum to 1361.30, exactly the account-level figure, so the campaign rows reconcile this run. Campaign impressions 1600 + 863 = 2463, matching the account. The 04dec26 and 01Dec26 campaigns are paused with no spend today."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks are all clicks (31 + 16 = 47 today), while the account-level link_clicks figure (38) counts link clicks only, so the two are not expected to match."
-  },
-  {
-   "level": "warn",
-   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 and 19Nov26 both spent today). MTD list pulled with amount_spent > 0 and no status filter, per data/raw_today/README.md, so the paused campaigns that spent this month (04dec26, 01Dec26) stay listed."
+   "text": "Campaign table: built from the month-to-date list (amount_spent > 0, no status filter, so paused campaigns that spent this month stay listed) with today's spend from a same-day pull of all campaigns that spent today. Campaign MTD sum is 21,870.83 against 20,004.60 from the account's daily rows (Dec 1-15). The gap of about 1,866 is not explained by this run and is flagged for a second look."
   }
  ]
 }

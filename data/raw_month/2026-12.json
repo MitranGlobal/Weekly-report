@@ -166,12 +166,12 @@
   {
    "date": "2026-12-15",
    "meta": {
-    "spend": 1283.44,
-    "impressions": 2253,
-    "link_clicks": 38,
-    "leads": 4
+    "spend": 1361.3,
+    "impressions": 2463,
+    "link_clicks": 43,
+    "leads": 5
    },
-   "crm_leads_deduped": 4,
+   "crm_leads_deduped": 5,
    "bookings": 3
   }
  ]
