@@ -164,13 +164,7 @@
    "bookings": 1
   },
   {
-   "date": "2026-12-15",
-   "meta": {
-    "spend": 1551.13,
-    "impressions": 2939,
-    "link_clicks": 54,
-    "leads": 5
-   },
+   "date": "2026-12-15", "meta": {"spend": 1595.63, "impressions": 3039, "link_clicks": 54, "leads": 5},
    "crm_leads_deduped": 5,
    "bookings": 3
   }

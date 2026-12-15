@@ -1,19 +1,9 @@
 {
  "date": "2026-12-15",
- "pulled_at": "2026-12-15T18:07:00+05:30",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
+ "pulled_at": "2026-12-15T19:08:43+05:30",
+ "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {
-  "spend": 1551.13,
-  "impressions": 2939,
-  "reach": 2758,
-  "link_clicks": 54,
-  "leads": 5,
-  "purchases": 0
- },
+ "meta": {"spend": 1595.63, "impressions": 3039, "reach": 2856, "link_clicks": 54, "leads": 5, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 6,
@@ -23,17 +13,14 @@
  },
  "ad_sync_stale_days": 13,
  "notes": [
-  "Snapshot taken at about 18:07 IST on 15 Dec 2026; supersedes the 17:07 snapshot. Meta spend rose from 1484.60 to 1551.13, impressions from 2769 to 2939, reach from 2612 to 2758, link clicks from 50 to 54. Meta leads stayed at 5; CRM leads stayed at 5. Meta figures pulled live for today only.",
-  "CRM count is 5. Six Meta-ad form fills in the India-day window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), all from Meta ads (fb-ad, fbclid present), none dropped as a test or internal. Sanjay M Barot, Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty and shweta Shetty are counted today. Abdul samad submitted again in the window but his first touch was 10 Dec, so he is a repeat and is counted on 10 Dec, not here.",
+  "Snapshot taken at about 19:08 IST on 15 Dec 2026; supersedes the 18:07 snapshot. Meta spend rose from 1551.13 to 1595.63, impressions from 2939 to 3039, reach from 2758 to 2856, link clicks from 54 (unchanged). Meta leads stayed at 5; CRM leads stayed at 5. Meta figures pulled live for today only.",
+  "CRM count is 5. Six Meta-ad form fills in the India-day window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), all from Meta ads (fb-ad, fbclid present), none dropped as a test or internal. Five contacts had their first touch inside today's window. The sixth fill is a repeat contact whose first touch was 10 Dec, so it is counted on 10 Dec, not here.",
   "Ad sync: get_ad_connection_health still reports Meta as 'degraded', with the last full ad-data sync on 2 Dec 2026 (13 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
-  "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked (Mamta Bhati, Darrshan Surresh B., shweta Shetty). Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived after 18:30 UTC on 14 Dec, so they belong to today's India day. Ami's deal is also dated 14 Dec, but it has no form submission in the window (its form was at 16:14 IST on 14 Dec), so it is not counted. No deal created today is in Reschedule, Show up, No show up, Won or Payment done.",
-  "Campaign spend today: 19Nov26 (ACTIVE) 1039.38 plus 10Dec26 (PAUSED, paused 14:28 IST) 511.75 sum to 1551.13, exactly the account-level figure, so the campaign rows reconcile this run. Campaign impressions 2069 + 870 = 2939, matching the account. The 04dec26 and 01Dec26 campaigns are paused with no spend today and are left out of this run's campaign list, per this run's instructions (they still carry month-to-date spend of 3558.49 and 2451.19).",
-  "Campaign table: ACTIVE campaigns plus campaigns with spend today. Month-to-date figures come from the MTD pull (amount_spent > 0, 1-15 Dec)."
+  "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked (Mamta Bhati, Darrshan Surresh B., shweta Shetty). Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived after 18:30 UTC on 14 Dec, so they belong to today's India day. Ami's deal is dated 14 Dec with its form at 16:14 IST on 14 Dec, so it is not counted. Checked Reschedule, Show up, No show up, Payment done and Won: none has a deal created today (latest in those stages is 12 Dec).",
+  "Campaign spend today: 19Nov26 (ACTIVE) 1083.87 plus 10Dec26 (PAUSED, paused 14:28 IST) 511.76 sum to 1595.63, exactly the account-level figure, so the campaign rows reconcile this run. Campaign impressions 2168 + 871 = 3039, matching the account. Campaign table: every campaign with MTD spend, per RUNBOOK and data/raw_today/README.md (the 04dec26 and 01Dec26 campaigns are paused with no spend today but still carry month-to-date spend). Month-to-date figures come from the MTD pull (amount_spent > 0, 1-15 Dec).",
+  "Campaign pulls: today's slice used amount_spent > 0 (no status filter) so that ACTIVE campaigns and paused-with-spend-today campaigns are both captured."
  ],
- "campaigns_month_range": {
-  "since": "2026-12-01",
-  "until": "2026-12-15"
- },
+ "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-15"},
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -43,14 +30,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 1039.38,
-   "impressions_today": 2069,
-   "clicks_today": 47,
-   "ctr_today": 2.27,
-   "spend_mtd": 11773.23,
-   "impressions_mtd": 32804,
-   "clicks_mtd": 811,
-   "ctr_mtd": 2.47
+   "spend_today": 1083.87, "impressions_today": 2168, "clicks_today": 48, "ctr_today": 2.21,
+   "spend_mtd": 11817.86, "impressions_mtd": 32904, "clicks_mtd": 812, "ctr_mtd": 2.47
   },
   {
    "id": "120252948403310412",
@@ -60,14 +41,30 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 511.75,
-   "impressions_today": 870,
-   "clicks_today": 18,
-   "ctr_today": 2.07,
-   "spend_mtd": 4277.75,
-   "impressions_mtd": 10576,
-   "clicks_mtd": 240,
-   "ctr_mtd": 2.27
+   "spend_today": 511.76, "impressions_today": 871, "clicks_today": 18, "ctr_today": 2.07,
+   "spend_mtd": 4277.76, "impressions_mtd": 10577, "clicks_mtd": 240, "ctr_mtd": 2.27
+  },
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-04",
+   "last_active": "2026-12-08",
+   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
+   "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23
+  },
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-12-03",
+   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
+   "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18
   }
  ]
 }
