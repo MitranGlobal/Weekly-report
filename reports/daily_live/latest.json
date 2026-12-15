@@ -1,17 +1,17 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T20:08:00+05:30",
+ "generated_at": "2026-12-15T21:07:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1658.89,
-  "impressions": 3181.0,
-  "reach": 2975.0,
-  "link_clicks": 58.0,
-  "leads": 5.0,
+  "spend": 1736.89,
+  "impressions": 3337.0,
+  "reach": 3114.0,
+  "link_clicks": 62.0,
+  "leads": 6.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 1145.52,
-   "impressions_today": 2308,
-   "clicks_today": 52,
-   "ctr_today": 2.25,
-   "spend_mtd": 11879.51,
-   "impressions_mtd": 33044,
-   "clicks_mtd": 816,
+   "spend_today": 1219.45,
+   "impressions_today": 2463,
+   "clicks_today": 56,
+   "ctr_today": 2.27,
+   "spend_mtd": 11953.44,
+   "impressions_mtd": 33199,
+   "clicks_mtd": 820,
    "ctr_mtd": 2.47
   },
   {
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 513.37,
-   "impressions_today": 873,
-   "clicks_today": 18,
-   "ctr_today": 2.06,
-   "spend_mtd": 4279.37,
-   "impressions_mtd": 10579,
-   "clicks_mtd": 240,
-   "ctr_mtd": 2.27
+   "spend_today": 517.44,
+   "impressions_today": 874,
+   "clicks_today": 19,
+   "ctr_today": 2.17,
+   "spend_mtd": 4283.55,
+   "impressions_mtd": 10581,
+   "clicks_mtd": 241,
+   "ctr_mtd": 2.28
   },
   {
    "id": "120252838300310412",
@@ -86,17 +86,17 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 7,
-  "form_fills_meta": 7,
-  "leads_meta_unique": 6,
+  "form_fills_all": 8,
+  "form_fills_meta": 8,
+  "leads_meta_unique": 7,
   "bookings_created_today": 3
  },
- "final_lead_count": 6,
- "cost_per_lead": 276.4816666666667,
- "cost_per_booking": 552.9633333333334,
+ "final_lead_count": 7,
+ "cost_per_lead": 248.12714285714287,
+ "cost_per_booking": 578.9633333333334,
  "reconciliation": {
-  "meta_leads": 5.0,
-  "crm_leads_deduped": 6,
+  "meta_leads": 6.0,
+  "crm_leads_deduped": 7,
   "match": false,
   "gap": -1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 20:08 IST on 15 Dec 2026; supersedes the 19:08 snapshot. Meta spend rose from 1595.63 to 1658.89, impressions from 3039 to 3181, reach from 2856 to 2975, link clicks from 54 to 58. Meta leads stayed at 5."
+   "text": "Snapshot taken at about 21:07 IST on 15 Dec 2026; supersedes the 20:08 snapshot. Meta spend rose from 1658.89 to 1736.89, impressions from 3181 to 3337, reach from 2975 to 3114, link clicks from 58 to 62, Meta leads from 5 to 6."
   },
   {
    "level": "warn",
-   "text": "CRM count is 6 (was 5 at 19:08). The CRM returned 7 Meta-ad form fills in the India-day window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), none dropped as a test or internal. Six contacts had their first touch inside today's window: Anita lohar, Sanjay M Barot, Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty (first touch 14 Dec 19:10 UTC, i.e. 00:40 IST today, newly in this pull) and shweta Shetty. The seventh fill is Abdul samad, a repeat contact whose first touch was 10 Dec, so it is counted on 10 Dec, not here. Sanity check: 7 fills = 6 unique + 1 repeat + 0 dropped."
+   "text": "CRM count is 7 (was 6 at 20:08). The CRM returned 8 Meta-ad form fills in the India-day window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), none dropped as a test or internal. Seven contacts had their first touch inside today's window: Ritika Periwal (new since 20:08, submitted 20:08 IST), Anita lohar, Sanjay M Barot, Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty and shweta Shetty. The eighth fill is Abdul samad, a repeat contact whose first touch was 10 Dec, so it is counted on 10 Dec, not here. Sanity check: 8 fills = 7 unique + 1 repeat + 0 dropped."
   },
   {
    "level": "warn",
@@ -121,11 +121,11 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked: Mamta Bhati, Darrshan Surresh B. and shweta Shetty. Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived after 18:30 UTC on 14 Dec, so they belong to today's India day. Ami's deal is dated 14 Dec with its form at 16:14 IST on 14 Dec, so it is not counted. Checked Reschedule (none), Show up and No show up (latest created 12 Dec and 11 Dec), Payment done (no such stage in this pipeline) and Won (none): none has a deal created today."
+   "text": "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked: Mamta Bhati, Darrshan Surresh B. and shweta Shetty. Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived after 18:30 UTC on 14 Dec, so they belong to today's India day. Ami's deal is dated 14 Dec with its form at 16:14 IST on 14 Dec, so it is not counted. Re-checked Reschedule (none), Show up (latest created 12 Dec), No show up (latest created 11 Dec) and Won (none): none has a deal created today."
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: 19Nov26 (ACTIVE) 1145.52 plus 10Dec26 (PAUSED, paused 14:28 IST) 513.37 sum to 1658.89, exactly the account-level figure. Campaign impressions 2308 + 873 = 3181, matching the account. The 04dec26 and 01Dec26 campaigns are paused with no spend today but still carry month-to-date spend. Month-to-date figures come from the 1-15 Dec pull (amount_spent > 0)."
+   "text": "Campaign reconciliation: 19Nov26 (ACTIVE) 1219.45 plus 10Dec26 (PAUSED, paused 14:28 IST) 517.44 sum to 1736.89, exactly the account-level figure. Campaign impressions 2463 + 874 = 3337, matching the account. The 04dec26 and 01Dec26 campaigns are paused with no spend today but still carry month-to-date spend. Month-to-date figures come from the 1-15 Dec pull (amount_spent > 0)."
   },
   {
    "level": "warn",
