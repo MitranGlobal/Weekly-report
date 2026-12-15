@@ -1,16 +1,16 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T05:07:00+05:30",
+ "generated_at": "2026-12-15T06:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 268.41,
-  "impressions": 553.0,
-  "reach": 553.0,
-  "link_clicks": 16.0,
+  "spend": 351.42,
+  "impressions": 693.0,
+  "reach": 676.0,
+  "link_clicks": 19.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 181.4,
-   "impressions_today": 360,
-   "clicks_today": 13,
-   "ctr_today": 3.61,
-   "spend_mtd": 10911.92,
-   "impressions_mtd": 31085,
-   "clicks_mtd": 774,
+   "spend_today": 216.81,
+   "impressions_today": 439,
+   "clicks_today": 15,
+   "ctr_today": 3.42,
+   "spend_mtd": 10947.55,
+   "impressions_mtd": 31165,
+   "clicks_mtd": 777,
    "ctr_mtd": 2.49
   },
   {
@@ -40,14 +40,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-12",
-   "spend_today": 87.01,
-   "impressions_today": 193,
-   "clicks_today": 6,
-   "ctr_today": 3.11,
-   "spend_mtd": 3845.85,
-   "impressions_mtd": 9890,
-   "clicks_mtd": 228,
-   "ctr_mtd": 2.31
+   "spend_today": 134.61,
+   "impressions_today": 254,
+   "clicks_today": 7,
+   "ctr_today": 2.76,
+   "spend_mtd": 3893.64,
+   "impressions_mtd": 9952,
+   "clicks_mtd": 229,
+   "ctr_mtd": 2.3
   },
   {
    "id": "120252838300310412",
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 4,
- "cost_per_lead": 67.1025,
- "cost_per_booking": 268.41,
+ "cost_per_lead": 87.855,
+ "cost_per_booking": 351.42,
  "reconciliation": {
   "meta_leads": 3.0,
   "crm_leads_deduped": 4,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at 2026-12-15T05:07:00+05:30 (hourly run). Meta figures pulled live for today only: spend 268.41, impressions 553, link clicks 16, Meta leads 3. This supersedes the 04:08 snapshot (spend 232.79)."
+   "text": "Snapshot taken at 2026-12-15T06:12:00+05:30 (hourly run). Meta figures pulled live for today only: spend 351.42, impressions 693, link clicks 19, Meta leads 3. Supersedes the 05:07 snapshot (spend 268.41)."
   },
   {
    "level": "warn",
-   "text": "CRM: 4 Meta-ad form fills so far today (IST 00:28 to 02:40), each from a different contact, all fb-ad with fbclid, none looking like a test or internal address. Meta counts 3 leads. The CRM count is the headline, as usual."
+   "text": "CRM: 4 Meta-ad form fills so far today (IST 00:28 to 02:40), each from a different contact, all fb-ad with fbclid. Checked each contact record (Shantanu Chakraborty, shweta Shetty, Abdul samad, Darrshan Surresh B.): personal addresses, no test markers, none dropped. Meta counts 3 leads. The CRM count is the headline, as usual."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (IST): Darrshan Surresh B., Appointment Booked, from the 02:40 IST Meta-ad form. Checked Reschedule (none), Show up, No show up and Won (none created today). This pipeline has no Payment done stage."
+   "text": "Bookings: 1 deal created today (IST): Darrshan Surresh B., Appointment Booked, from the 02:40 IST Meta-ad form (appointment_booked activity at 03:43 IST). The only other deal with a 14 Dec record date is Ami, booked on 14 Dec IST. No deals created today in Reschedule, Show up, No show up, Payment done or Won."
   },
   {
    "level": "warn",
@@ -125,11 +125,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns (10Dec26 and 19Nov26) sum to 268.41, matching the account-level figure exactly."
+   "text": "Campaign spend today: the two ACTIVE campaigns (19Nov26 at 216.81 and 10Dec26 at 134.61) sum to 351.42, matching the account-level figure exactly."
   },
   {
    "level": "warn",
-   "text": "Campaign table: today's slice is ACTIVE-only. The month-to-date list was pulled with amount_spent > 0 and no status filter, so the paused campaigns (04dec26, 01Dec26) stay listed because they spent earlier this month. last_active follows the README rule (Meta updated_time date)."
+   "text": "Campaign table: today's slice is ACTIVE-only. The month-to-date list was pulled with amount_spent > 0 and no status filter, so the paused campaigns (04Dec26, 01Dec26) stay listed because they spent earlier this month. last_active follows the README rule (Meta updated_time date)."
   }
  ]
 }
