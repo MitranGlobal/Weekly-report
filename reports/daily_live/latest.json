@@ -1,15 +1,15 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T01:08:00+05:30",
+ "generated_at": "2026-12-16T02:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 48.53,
-  "impressions": 141.0,
-  "reach": 132.0,
+  "spend": 87.6,
+  "impressions": 217.0,
+  "reach": 203.0,
   "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 48.53,
-   "impressions_today": 141,
+   "spend_today": 87.6,
+   "impressions_today": 217,
    "clicks_today": 2,
-   "ctr_today": 1.42,
-   "spend_mtd": 12186.87,
-   "impressions_mtd": 33986,
+   "ctr_today": 0.92,
+   "spend_mtd": 12226.83,
+   "impressions_mtd": 34063,
    "clicks_mtd": 834,
    "ctr_mtd": 2.45
   },
@@ -109,27 +109,27 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 01:08 IST on 16 Dec 2026, about an hour into the India day. Meta (account 392337929851918, today only, pulled live): spend 48.53, impressions 141, reach 132, link clicks 1, Meta leads 0, purchases 0."
+   "text": "Snapshot taken at about 02:10 IST on 16 Dec 2026, two hours into the India day; supersedes the 01:08 snapshot. Meta spend 87.60 (01:08 snapshot: 48.53), impressions 217, reach 203, link clicks 1, Meta leads 0."
   },
   {
    "level": "warn",
-   "text": "CRM window: 15 Dec 18:30 UTC to 16 Dec 18:30 UTC. No submissions on Condtioning Lead 2.0 yet, so nothing to drop. Sanity check: 0 fills = 0 Meta + 0 dropped."
+   "text": "CRM count is 0. query_form_submissions returned no Condtioning Lead 2.0 submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to 02:10 IST). Sanity check: 0 fills = 0 unique + 0 repeat + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: none of the booking stages (Appointment Booked, Reschedule, Show up, No show up, Won) has a created date of 16 Dec yet. The latest Appointment Booked deal is Mamta Bhati, dated 15 Dec, already counted on 15 Dec. The 2.0 Vsl Pipeline has no Payment done stage."
+   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded', with the last full ad-data sync on 2 Dec 2026 (14 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded'. The last full CRM ad-data sync was 2 Dec 2026 (14 days old), and the connection log shows a disconnect on 10 Dec. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Check Lead Generation > Ad Launcher > Settings."
+   "text": "Bookings: no deal created on 16 Dec (IST) in Appointment Booked (40 deals, newest created 15 Dec). Also checked Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec), Won (none); 'Payment done' is not a stage in this pipeline. Count stays 0 until the day progresses."
   },
   {
    "level": "warn",
-   "text": "Campaigns: the ACTIVE-only pull for today returned 19Nov26 with 48.53 spend, which equals the account total for today exactly, so no other campaign has spent today. The month-to-date pull (1-16 Dec, amount_spent > 0) returned four campaigns: 19Nov26 (ACTIVE), 10Dec26, 04dec26 and 01Dec26 (all PAUSED)."
+   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE, 87.60), which matches the account-level spend of 87.60 exactly. The 10Dec26, 04dec26 and 01Dec26 campaigns are paused with no spend today; their figures are month-to-date (1-16 Dec) only."
   },
   {
    "level": "warn",
-   "text": "Late movement on 15 Dec (not restated in this run): Meta's month-to-date for 19Nov26 has moved again, now 12186.87 (12137.41 in the 00:08 snapshot, 12069.40 at 23:08 on 15 Dec). The 15 Dec daily row and the December monthly row keep the 23:08 figures until someone decides to restate them."
+   "text": "Campaign pulls: today's ACTIVE-only pull returned 19Nov26; the MTD pull (amount_spent > 0, 1-16 Dec) returned 19Nov26, 10Dec26, 04dec26 and 01Dec26."
   }
  ]
 }
