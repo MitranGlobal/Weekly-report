@@ -1,16 +1,16 @@
 {
  "date": "2026-12-15",
- "pulled_at": "2026-12-15T17:07:00+05:30",
+ "pulled_at": "2026-12-15T18:07:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1484.6,
-  "impressions": 2769,
-  "reach": 2612,
-  "link_clicks": 50,
+  "spend": 1551.13,
+  "impressions": 2939,
+  "reach": 2758,
+  "link_clicks": 54,
   "leads": 5,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 13,
  "notes": [
-  "Snapshot taken at about 17:07 IST on 15 Dec 2026; supersedes the 16:08 snapshot. Meta spend rose from 1407.62 to 1484.60, impressions from 2568 to 2769, reach from 2444 to 2612, link clicks from 44 to 50. Meta leads stayed at 5; CRM leads stayed at 5. Meta figures pulled live for today only.",
-  "CRM count is 5. Six Meta-ad form fills in the India-day window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), all from Meta ads, none dropped as a test or internal. Sanjay M Barot, Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty and shweta Shetty are counted today. Abdul samad submitted again in the window but his first touch was 10 Dec, so he is a repeat and is counted on 10 Dec, not here.",
+  "Snapshot taken at about 18:07 IST on 15 Dec 2026; supersedes the 17:07 snapshot. Meta spend rose from 1484.60 to 1551.13, impressions from 2769 to 2939, reach from 2612 to 2758, link clicks from 50 to 54. Meta leads stayed at 5; CRM leads stayed at 5. Meta figures pulled live for today only.",
+  "CRM count is 5. Six Meta-ad form fills in the India-day window (14 Dec 18:30 UTC to 15 Dec 18:30 UTC), all from Meta ads (fb-ad, fbclid present), none dropped as a test or internal. Sanjay M Barot, Mamta Bhati, Darrshan Surresh B., Shantanu Chakraborty and shweta Shetty are counted today. Abdul samad submitted again in the window but his first touch was 10 Dec, so he is a repeat and is counted on 10 Dec, not here.",
   "Ad sync: get_ad_connection_health still reports Meta as 'degraded', with the last full ad-data sync on 2 Dec 2026 (13 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
-  "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked (Mamta Bhati, Darrshan Surresh B., shweta Shetty). Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived after 18:30 UTC on 14 Dec, so they belong to today's India day. Ami's deal is also dated 14 Dec, but its form submission was at 16:14 IST on 14 Dec, so it is not counted. No deal created today is in Reschedule, Show up, No show up, Won or Payment done.",
-  "Campaign spend today: 19Nov26 (ACTIVE) 972.85 plus 10Dec26 (PAUSED, updated 14:28 IST) 511.75 sum to 1484.60, exactly the account-level figure, so the campaign rows reconcile this run. Campaign impressions 1899 + 870 = 2769, matching the account. The 04dec26 and 01Dec26 campaigns are paused with no spend today and are left out of this run's campaign list, per this run's instructions (they were listed in the 16:08 snapshot with month-to-date spend of 3558.49 and 2451.19).",
+  "Bookings: 3 deals created on the India day 15 Dec in Appointment Booked (Mamta Bhati, Darrshan Surresh B., shweta Shetty). Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived after 18:30 UTC on 14 Dec, so they belong to today's India day. Ami's deal is also dated 14 Dec, but it has no form submission in the window (its form was at 16:14 IST on 14 Dec), so it is not counted. No deal created today is in Reschedule, Show up, No show up, Won or Payment done.",
+  "Campaign spend today: 19Nov26 (ACTIVE) 1039.38 plus 10Dec26 (PAUSED, paused 14:28 IST) 511.75 sum to 1551.13, exactly the account-level figure, so the campaign rows reconcile this run. Campaign impressions 2069 + 870 = 2939, matching the account. The 04dec26 and 01Dec26 campaigns are paused with no spend today and are left out of this run's campaign list, per this run's instructions (they still carry month-to-date spend of 3558.49 and 2451.19).",
   "Campaign table: ACTIVE campaigns plus campaigns with spend today. Month-to-date figures come from the MTD pull (amount_spent > 0, 1-15 Dec)."
  ],
  "campaigns_month_range": {
@@ -43,13 +43,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 972.85,
-   "impressions_today": 1899,
-   "clicks_today": 43,
-   "ctr_today": 2.26,
-   "spend_mtd": 11706.7,
-   "impressions_mtd": 32634,
-   "clicks_mtd": 807,
+   "spend_today": 1039.38,
+   "impressions_today": 2069,
+   "clicks_today": 47,
+   "ctr_today": 2.27,
+   "spend_mtd": 11773.23,
+   "impressions_mtd": 32804,
+   "clicks_mtd": 811,
    "ctr_mtd": 2.47
   },
   {
