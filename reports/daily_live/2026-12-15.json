@@ -1,16 +1,16 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T11:08:00+05:30",
+ "generated_at": "2026-12-15T12:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1011.05,
-  "impressions": 1693.0,
-  "reach": 1648.0,
-  "link_clicks": 29.0,
+  "spend": 1117.27,
+  "impressions": 1878.0,
+  "reach": 1799.0,
+  "link_clicks": 33.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-15",
-   "spend_today": 621.05,
-   "impressions_today": 1082,
-   "clicks_today": 22,
-   "ctr_today": 2.03,
-   "spend_mtd": 11354.46,
-   "impressions_mtd": 31814,
-   "clicks_mtd": 786,
+   "spend_today": 695.98,
+   "impressions_today": 1207,
+   "clicks_today": 25,
+   "ctr_today": 2.07,
+   "spend_mtd": 11429.6,
+   "impressions_mtd": 31941,
+   "clicks_mtd": 789,
    "ctr_mtd": 2.47
   },
   {
@@ -40,13 +40,13 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 390.0,
-   "impressions_today": 611,
-   "clicks_today": 13,
-   "ctr_today": 2.13,
-   "spend_mtd": 4149.13,
-   "impressions_mtd": 10311,
-   "clicks_mtd": 235,
+   "spend_today": 421.29,
+   "impressions_today": 671,
+   "clicks_today": 14,
+   "ctr_today": 2.09,
+   "spend_mtd": 4180.9,
+   "impressions_mtd": 10372,
+   "clicks_mtd": 236,
    "ctr_mtd": 2.28
   },
   {
@@ -89,11 +89,11 @@
   "form_fills_all": 5,
   "form_fills_meta": 5,
   "leads_meta_unique": 4,
-  "bookings_created_today": 1
+  "bookings_created_today": 3
  },
  "final_lead_count": 4,
- "cost_per_lead": 252.7625,
- "cost_per_booking": 1011.05,
+ "cost_per_lead": 279.3175,
+ "cost_per_booking": 372.42333333333335,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 4,
@@ -109,31 +109,31 @@
   },
   {
    "level": "warn",
-   "text": "Partial-day snapshot taken at about 11:08 IST on 15 Dec 2026, so today's figures cover only the first eleven hours of the India day."
+   "text": "Partial-day snapshot taken at about 12:10 IST on 15 Dec 2026, so today's figures cover only the first twelve hours of the India day."
   },
   {
    "level": "warn",
-   "text": "CRM count is 4 new leads. Five Meta-ad form fills came in from five contacts; none were tests. Abdul samad (contact first submitted on 10 Dec) submitted again today, so he is a repeat and is counted once, on 10 Dec, not again here. Meta also counts 4 leads."
+   "text": "CRM count is 4 new leads. Five Meta-ad form fills came in from five contacts; none were tests. One of them (contact first submitted on 10 Dec, deal 'Abdul Poyill') submitted again today, so it is a repeat and is counted once, on 10 Dec, not again here. Meta also counts 4 leads."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded', with the last full ad-data sync on 2 Dec 2026 (13 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
+   "text": "Ad sync: get_ad_connection_health still reports Meta as 'degraded', with the last full ad-data sync on 2 Dec 2026 (13 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (Mamta Bhati, Appointment Booked). Checked every later booked stage too (Reschedule, Show up, No show up, Payment done, Won): no deals dated today in any of them. Two deals from this morning's form fills (Darrshan Surresh B. and shweta Shetty) carry a created date of 14 Dec, because their form submissions arrived just after midnight IST (UTC date 14 Dec); they are not counted under the created-date rule, but the CRM's date may be stamped in UTC, so this figure could read 3 if counted by IST time."
+   "text": "Bookings: 3 deals created on the India day 15 Dec (Mamta Bhati, Darrshan Surresh B., shweta Shetty), all in Appointment Booked. Darrshan and shweta carry a CRM created date of 14 Dec because the CRM stores dates in UTC; their form submissions arrived at 02:40 IST and 00:28 IST on 15 Dec, so they belong to today's India day. The earlier snapshot of this file counted only 1 booking, before this check. Later booked stages (Reschedule, Show up, No show up, Payment done, Won) hold no deals created today."
   },
   {
    "level": "warn",
-   "text": "Campaign spend today: the two ACTIVE campaigns sum to 1011.05 (390.00 + 621.05), exactly the account-level figure, so the campaign table reconciles this run."
+   "text": "Campaign spend today: the two ACTIVE campaigns sum to 1117.27 (421.29 + 695.98), exactly the account-level figure, so the campaign table reconciles this run."
   },
   {
    "level": "warn",
-   "text": "Campaign clicks are all clicks (13 + 22 = 35 today), while the account-level link_clicks figure (29) counts link clicks only, so the two are not expected to match."
+   "text": "Campaign clicks are all clicks (14 + 25 = 39 today), while the account-level link_clicks figure (33) counts link clicks only, so the two are not expected to match."
   },
   {
    "level": "warn",
-   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 and 19Nov26 both spent today). MTD list pulled with amount_spent > 0 and no status filter, so the paused campaigns that spent this month (04dec26, 01Dec26) stay listed."
+   "text": "Campaign table: today's slice is ACTIVE-only (10Dec26 and 19Nov26 both spent today). MTD list pulled with amount_spent > 0 and no status filter, per data/raw_today/README.md, so the paused campaigns that spent this month (04dec26, 01Dec26) stay listed."
   }
  ]
 }
