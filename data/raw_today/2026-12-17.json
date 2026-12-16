@@ -1,9 +1,19 @@
 {
  "date": "2026-12-17",
- "pulled_at": "2026-12-17T03:08:26+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-17T04:08:32+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
- "meta": {"spend": 65.86, "impressions": 182, "reach": 174, "link_clicks": 4, "leads": 2, "purchases": 0},
+ "meta": {
+  "spend": 69.18,
+  "impressions": 202,
+  "reach": 198,
+  "link_clicks": 5,
+  "leads": 2,
+  "purchases": 0
+ },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 2,
@@ -13,17 +23,33 @@
  },
  "ad_sync_stale_days": 15,
  "notes": [
-  "Snapshot at about 03:08 IST on 17 Dec 2026, the first hours of the India day, so today's figures are partial and will grow.",
-  "CRM: the India-day window (16 Dec 18:30 UTC to 17 Dec 18:30 UTC) returned 2 Condtioning Lead 2.0 submissions, both from fb-ad with fbclid. Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped.",
-  "Bookings: 0 created today so far. Newest Appointment Booked was created 16 Dec; Reschedule, Payment done and Won have none; Show up and No show up are older.",
+  "Snapshot at about 04:08 IST on 17 Dec 2026, the first hours of the India day, so today's figures are partial and will grow.",
+  "CRM: the India-day window (16 Dec 18:30 UTC to 17 Dec 18:30 UTC) returned 2 Condtioning Lead 2.0 submissions, both from fb-ad with fbclid, no test names. Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped.",
+  "Bookings: 0 created today so far. No deal in the Reschedule or Won stage; Payment done is not a stage in this pipeline. The newest Appointment Booked was created 16 Dec.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (15 days old). Today's Meta figures are pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Fix in Lead Generation > Ad Launcher > Settings.",
-  "Campaigns: one ACTIVE campaign spent today (19Nov26, 65.86, matching the account-level spend). Paused December campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today and stay in the array for their month-to-date spend. Month-to-date runs from Meta, 1 to 17 Dec."
+  "Campaigns: only the one ACTIVE campaign (19Nov26) is listed; its month-to-date figures come from Meta, 1 to 17 Dec."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-17"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-17"
+ },
  "campaigns": [
-  {"id": "120252592269270412", "name": "Schedule | ADV | Video | 19Nov26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-19", "last_active": "2026-12-14", "spend_today": 65.86, "impressions_today": 182, "clicks_today": 4, "ctr_today": 2.20, "spend_mtd": 13589.99, "impressions_mtd": 37202, "clicks_mtd": 919, "ctr_mtd": 2.47},
-  {"id": "120252948403310412", "name": "Schedule | ADV | Video | 10Dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-12-10", "last_active": "2026-12-15", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0, "spend_mtd": 4284.88, "impressions_mtd": 10589, "clicks_mtd": 241, "ctr_mtd": 2.28},
-  {"id": "120252838300310412", "name": "Schedule | MA | Video | 04dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-12-04", "last_active": "2026-12-08", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0, "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23},
-  {"id": "120252751248830412", "name": "Schedule | ADV | Video | 01Dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-30", "last_active": "2026-12-03", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0, "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18}
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-12-14",
+   "spend_today": 69.18,
+   "impressions_today": 202,
+   "clicks_today": 5,
+   "ctr_today": 2.48,
+   "spend_mtd": 13593.31,
+   "impressions_mtd": 37222,
+   "clicks_mtd": 920,
+   "ctr_mtd": 2.47
+  }
  ]
 }
