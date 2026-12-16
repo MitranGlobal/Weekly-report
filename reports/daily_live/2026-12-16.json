@@ -1,16 +1,16 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T22:08:00+05:30",
+ "generated_at": "2026-12-16T23:08:26+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1225.72,
-  "impressions": 2829.0,
-  "reach": 2591.0,
-  "link_clicks": 55.0,
+  "spend": 1318.62,
+  "impressions": 3040.0,
+  "reach": 2843.0,
+  "link_clicks": 58.0,
   "leads": 5.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 1225.72,
-   "impressions_today": 2829,
-   "clicks_today": 78,
-   "ctr_today": 2.76,
-   "spend_mtd": 13372.17,
-   "impressions_mtd": 36692,
-   "clicks_mtd": 910,
-   "ctr_mtd": 2.48
+   "spend_today": 1315.8,
+   "impressions_today": 3030,
+   "clicks_today": 80,
+   "ctr_today": 2.64,
+   "spend_mtd": 13462.29,
+   "impressions_mtd": 36894,
+   "clicks_mtd": 912,
+   "ctr_mtd": 2.47
   },
   {
    "id": "120252948403310412",
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 5,
- "cost_per_lead": 245.144,
- "cost_per_booking": 1225.72,
+ "cost_per_lead": 263.724,
+ "cost_per_booking": 1318.62,
  "reconciliation": {
   "meta_leads": 5.0,
   "crm_leads_deduped": 5,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 22:08 IST on 16 Dec 2026; supersedes the 21:12 snapshot. Meta spend rose from 1170.03 to 1225.72, impressions from 2629 to 2829, reach from 2429 to 2591, link clicks from 53 to 55. Meta leads unchanged at 5."
+   "text": "Snapshot taken at about 23:10 IST on 16 Dec 2026; supersedes the 22:08 snapshot. Meta spend rose from 1225.72 to 1318.62, impressions from 2829 to 3040, reach from 2591 to 2843, link clicks from 55 to 58. Meta leads 5 (unchanged)."
   },
   {
    "level": "warn",
-   "text": "CRM count is 5, unchanged since 21:12. The India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC) returned 5 Meta-ad submissions from 5 different contacts, none dropped as a test or internal. Sanity check: 5 fills = 5 unique + 0 repeat + 0 dropped."
+   "text": "CRM count is 5, unchanged since 22:08. The India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC) returned 5 Meta-ad submissions from 5 different contacts (Seema ahuja, Mahipal Singh, Satish Kadam, Noorafshan, MUBASHRA); none dropped as a test or internal. Sanity check: 5 fills = 5 unique + 0 repeat + 0 dropped."
   },
   {
    "level": "warn",
@@ -121,15 +121,15 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 (Seema ahuja, Appointment Booked, created 16 Dec). No Reschedule, Show up, No show up or Won deal was created today; the 2.0 Vsl Pipeline has no Payment done stage. Bookings counted across all booked stages, per the created-any-booked-stage method."
+   "text": "Bookings: 1 (Seema ahuja, Appointment Booked, created 16 Dec). No Reschedule, Show up, No show up, Payment done or Won deal was created today. Bookings counted across all booked stages, per the created-any-booked-stage method."
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE), 1225.72, which matches the account-level 1225.72 exactly. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 1315.80, versus 1318.62 at account level (2.82 gap, likely spend by a campaign paused today or Meta reporting lag; not reconciled in this run). Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Campaign month-to-date rows sum to about 23667, while the account-level month-to-date total (raw_month daily rows, 1-16 Dec) is about 21721, a gap of about 1946. Not reconciled in this run; campaign-level figures are shown as pulled from Meta."
+   "text": "Campaign month-to-date rows sum to about 23757, while the account-level month-to-date total (raw_month daily rows, 1-16 Dec plus today) differs; not reconciled in this run. Campaign-level figures are shown as pulled from Meta."
   }
  ]
 }
