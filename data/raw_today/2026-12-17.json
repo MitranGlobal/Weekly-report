@@ -1,34 +1,33 @@
 {
  "date": "2026-12-17",
- "pulled_at": "2026-12-17T01:10:00+05:30",
+ "pulled_at": "2026-12-17T02:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 29.66,
-  "impressions": 98,
-  "reach": 89,
-  "link_clicks": 3,
-  "leads": 0,
+  "spend": 52.19,
+  "impressions": 155,
+  "reach": 148,
+  "link_clicks": 4,
+  "leads": 2,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 1,
-  "form_fills_meta": 1,
-  "leads_meta_unique": 1,
+  "form_fills_all": 2,
+  "form_fills_meta": 2,
+  "leads_meta_unique": 2,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 15,
  "notes": [
-  "Snapshot at about 01:10 IST on 17 Dec 2026, superseding the 00:10 zero-spend snapshot. Meta now returns today's account-level figures: spend 29.66, 98 impressions, 89 reach, 3 link clicks. Meta's own lead count is 0 (null in the response).",
-  "CRM: the India-day window (16 Dec 18:30 UTC to 17 Dec 18:30 UTC) returned 1 Condtioning Lead 2.0 submission, from fb-ad with fbclid (Meta-ad visitor, not a test). Sanity check: 1 fill = 1 unique + 0 repeat + 0 dropped.",
-  "Bookings: 0 created today. Checked Appointment Booked (newest created 16 Dec), Reschedule (none), Show up (newest 12 Dec), No show up (newest 15 Dec), Payment done and Won (all older). Nothing was created on 17 Dec yet.",
+  "Snapshot at about 02:12 IST on 17 Dec 2026, superseding the 01:10 snapshot. Meta's account-level figures for today are live: spend 52.19, 155 impressions, 148 reach, 4 link clicks, Meta lead count 2.",
+  "CRM: the India-day window (16 Dec 18:30 UTC to 17 Dec 18:30 UTC) returned 2 Condtioning Lead 2.0 submissions, both from fb-ad with fbclid (Meta-ad visitors, no tests). Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped.",
+  "Bookings: 0 created today. Newest Appointment Booked was created 16 Dec; Reschedule has none; Show up (newest 12 Dec), No show up (newest 15 Dec), Payment done and Won are all older. Nothing was created on 17 Dec yet.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (15 days old). Today's Meta figures are pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Fix in Lead Generation > Ad Launcher > Settings.",
-  "Campaigns: the today-only pull shows one ACTIVE campaign spending today (19Nov26, 29.66, which matches the account-level spend). Paused December campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today and stay in the array for their month-to-date spend. Month-to-date is from Meta, 1 to 17 Dec; the 19Nov26 figure rose from 13521.13 at the 00:10 snapshot to 13551.87.",
-  "Meta leads 0 vs CRM-deduped 1: a one-lead gap, within the usual Meta lag. The CRM count is the headline figure."
+  "Campaigns: one ACTIVE campaign spent today (19Nov26, 52.19, matching the account-level spend). Paused December campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today and stay in the array for their month-to-date spend. Month-to-date runs from Meta, 1 to 17 Dec."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 29.66,
-   "impressions_today": 98,
-   "clicks_today": 3,
-   "ctr_today": 3.06,
-   "spend_mtd": 13551.87,
-   "impressions_mtd": 37113,
-   "clicks_mtd": 918,
+   "spend_today": 52.19,
+   "impressions_today": 155,
+   "clicks_today": 4,
+   "ctr_today": 2.58,
+   "spend_mtd": 13576.32,
+   "impressions_mtd": 37175,
+   "clicks_mtd": 919,
    "ctr_mtd": 2.47
   },
   {
