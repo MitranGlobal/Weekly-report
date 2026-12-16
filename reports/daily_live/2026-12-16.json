@@ -1,16 +1,16 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T21:12:00+05:30",
+ "generated_at": "2026-12-16T22:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1170.03,
-  "impressions": 2629.0,
-  "reach": 2429.0,
-  "link_clicks": 53.0,
+  "spend": 1225.72,
+  "impressions": 2829.0,
+  "reach": 2591.0,
+  "link_clicks": 55.0,
   "leads": 5.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 1170.03,
-   "impressions_today": 2629,
-   "clicks_today": 74,
-   "ctr_today": 2.81,
-   "spend_mtd": 13316.48,
-   "impressions_mtd": 36492,
-   "clicks_mtd": 906,
+   "spend_today": 1225.72,
+   "impressions_today": 2829,
+   "clicks_today": 78,
+   "ctr_today": 2.76,
+   "spend_mtd": 13372.17,
+   "impressions_mtd": 36692,
+   "clicks_mtd": 910,
    "ctr_mtd": 2.48
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 5,
- "cost_per_lead": 234.006,
- "cost_per_booking": 1170.03,
+ "cost_per_lead": 245.144,
+ "cost_per_booking": 1225.72,
  "reconciliation": {
   "meta_leads": 5.0,
   "crm_leads_deduped": 5,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 21:12 IST on 16 Dec 2026; supersedes the 20:10 snapshot. Meta spend rose from 1112.77 to 1170.03, impressions from 2441 to 2629, reach from 2285 to 2429, link clicks from 47 to 53, Meta leads from 2 to 5."
+   "text": "Snapshot taken at about 22:08 IST on 16 Dec 2026; supersedes the 21:12 snapshot. Meta spend rose from 1170.03 to 1225.72, impressions from 2629 to 2829, reach from 2429 to 2591, link clicks from 53 to 55. Meta leads unchanged at 5."
   },
   {
    "level": "warn",
-   "text": "CRM count is 5 (up from 3 at 20:10). The India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC) returned 5 Meta-ad submissions from 5 different contacts, none dropped as a test or internal. Sanity check: 5 fills = 5 unique + 0 repeat + 0 dropped. The earlier 20:10 snapshot counted only 3 of these."
+   "text": "CRM count is 5, unchanged since 21:12. The India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC) returned 5 Meta-ad submissions from 5 different contacts, none dropped as a test or internal. Sanity check: 5 fills = 5 unique + 0 repeat + 0 dropped."
   },
   {
    "level": "warn",
@@ -121,15 +121,15 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 (Seema ahuja, Appointment Booked, created 16 Dec). No Reschedule, Show up, No show up, Payment done or Won deal was created today. Bookings counted across all booked stages, per the created-any-booked-stage method."
+   "text": "Bookings: 1 (Seema ahuja, Appointment Booked, created 16 Dec). No Reschedule, Show up, No show up or Won deal was created today; the 2.0 Vsl Pipeline has no Payment done stage. Bookings counted across all booked stages, per the created-any-booked-stage method."
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE), 1170.03, which matches the account-level 1170.03 exactly. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
+   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE), 1225.72, which matches the account-level 1225.72 exactly. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Campaign month-to-date rows sum to about 23611, while the account-level month-to-date total is about 21666, a gap of about 1945. Not reconciled in this run; campaign-level figures are shown as pulled from Meta."
+   "text": "Campaign month-to-date rows sum to about 23667, while the account-level month-to-date total (raw_month daily rows, 1-16 Dec) is about 21721, a gap of about 1946. Not reconciled in this run; campaign-level figures are shown as pulled from Meta."
   }
  ]
 }
