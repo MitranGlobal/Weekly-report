@@ -1,24 +1,24 @@
 {
  "date": "2026-12-16",
- "pulled_at": "2026-12-16T19:08:00+05:30",
+ "pulled_at": "2026-12-16T20:10:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 1074.98, "impressions": 2326, "reach": 2181, "link_clicks": 45, "leads": 2, "purchases": 0},
+ "meta": {"spend": 1112.77, "impressions": 2441, "reach": 2285, "link_clicks": 47, "leads": 2, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 2,
-  "form_fills_meta": 2,
-  "leads_meta_unique": 2,
+  "form_fills_all": 3,
+  "form_fills_meta": 3,
+  "leads_meta_unique": 3,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 14,
  "notes": [
-  "Snapshot taken at about 19:08 IST on 16 Dec 2026; supersedes the 18:08 snapshot. Meta spend rose from 1031.69 to 1074.98, impressions from 2204 to 2326, reach from 2072 to 2181, link clicks from 43 to 45. Meta leads stay at 2.",
-  "CRM count is 2. The CRM returned 2 Meta-ad form fills in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC), both from fb-ad with fbclid, two different contacts, none dropped as a test or internal. No new submissions since the 18:08 snapshot. Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded', with the last full ad-data sync on 2 Dec 2026 (14 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
-  "Bookings: 0. No deal created on 16 Dec appears in any booking stage (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Latest-created deals in those stages are dated 15 Dec (Mamta Bhati, already counted on 15 Dec) and earlier.",
-  "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE), 1074.98, which matches the account-level 1074.98 exactly. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today and are omitted from the live table per this run's rules; they still carry month-to-date spend (MTD figures for 1-16 Dec in the campaigns array come from the amount_spent > 0 pull).",
-  "Campaign pulls: today's ACTIVE-only pull returned 19Nov26; the amount_spent > 0 pull for today returned 19Nov26 only. Month-to-date figures come from the 1-16 Dec pull (amount_spent > 0)."
+  "Snapshot taken at about 20:10 IST on 16 Dec 2026; supersedes the 19:08 snapshot. Meta spend rose from 1074.98 to 1112.77, impressions from 2326 to 2441, reach from 2181 to 2285, link clicks from 45 to 47. Meta leads stay at 2.",
+  "CRM count is 3 (up from 2 at 19:08). The CRM returned 3 Meta-ad form fills in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC), all from fb-ad with fbclid, three different contacts, none dropped as a test or internal. The new one is the 14:30 UTC (20:00 IST) submission. Sanity check: 3 fills = 3 unique + 0 repeat + 0 dropped.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (14 days old). Today's Meta spend, impressions, reach and clicks were pulled live from Meta, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings.",
+  "Bookings: 0. No deal created on 16 Dec appears in any booking stage (Appointment Booked, Reschedule, Show up, No show up, Won; the 2.0 Vsl Pipeline has no 'Payment done' stage). Latest-created deals in those stages are dated 15 Dec (Mamta Bhati, No show up) and earlier. Bookings counted across all booked stages, per the created-any-booked-stage method.",
+  "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE), 1112.77, which matches the account-level 1112.77 exactly. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today and are omitted from the live table per this run's rules (they still carry December month-to-date spend, which is not shown in the array).",
+  "Campaign pulls: today's ACTIVE-only pull returned 19Nov26; the spend-today pull (all campaigns with spend) returned 19Nov26 only. Month-to-date figures come from the 1-16 Dec pull (amount_spent > 0)."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-16"},
  "campaigns": [
@@ -30,8 +30,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 1074.98, "impressions_today": 2326, "clicks_today": 65, "ctr_today": 2.79,
-   "spend_mtd": 13219.92, "impressions_mtd": 36187, "clicks_mtd": 897, "ctr_mtd": 2.48
+   "spend_today": 1112.77, "impressions_today": 2441, "clicks_today": 68, "ctr_today": 2.79,
+   "spend_mtd": 13259.22, "impressions_mtd": 36304, "clicks_mtd": 900, "ctr_mtd": 2.48
   }
  ]
 }
