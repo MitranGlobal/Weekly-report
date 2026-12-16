@@ -1,19 +1,9 @@
 {
  "date": "2026-12-16",
- "pulled_at": "2026-12-16T17:10:00+05:30",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
+ "pulled_at": "2026-12-16T18:08:20+05:30",
+ "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {
-  "spend": 1010.93,
-  "impressions": 2141,
-  "reach": 2033,
-  "link_clicks": 42,
-  "leads": 2,
-  "purchases": 0
- },
+ "meta": {"spend": 1031.69, "impressions": 2204, "reach": 2072, "link_clicks": 43, "leads": 2, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 2,
@@ -26,10 +16,7 @@
   "CRM reports Meta ad data last synced 2 Dec 2026 (connection degraded). Leads and bookings are live; the CRM's own cost-per-lead may lag. Re-sync in Lead Generation → Ad Launcher → Settings.",
   "Campaign list limited to campaigns that are ACTIVE or spent today, per this run's instructions; paused campaigns that spent earlier this month are not listed."
  ],
- "campaigns_month_range": {
-  "since": "2026-12-01",
-  "until": "2026-12-16"
- },
+ "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-16"},
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -39,14 +26,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 1010.93,
-   "impressions_today": 2141,
-   "clicks_today": 61,
-   "ctr_today": 2.85,
-   "spend_mtd": 13155.87,
-   "impressions_mtd": 36002,
-   "clicks_mtd": 893,
-   "ctr_mtd": 2.48
+   "spend_today": 1031.69, "impressions_today": 2204, "clicks_today": 62, "ctr_today": 2.81,
+   "spend_mtd": 13176.63, "impressions_mtd": 36065, "clicks_mtd": 894, "ctr_mtd": 2.48
   }
  ]
 }

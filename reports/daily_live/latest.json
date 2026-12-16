@@ -1,16 +1,16 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T17:10:00+05:30",
+ "generated_at": "2026-12-16T18:08:20+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 1010.93,
-  "impressions": 2141.0,
-  "reach": 2033.0,
-  "link_clicks": 42.0,
+  "spend": 1031.69,
+  "impressions": 2204.0,
+  "reach": 2072.0,
+  "link_clicks": 43.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 1010.93,
-   "impressions_today": 2141,
-   "clicks_today": 61,
-   "ctr_today": 2.85,
-   "spend_mtd": 13155.87,
-   "impressions_mtd": 36002,
-   "clicks_mtd": 893,
+   "spend_today": 1031.69,
+   "impressions_today": 2204,
+   "clicks_today": 62,
+   "ctr_today": 2.81,
+   "spend_mtd": 13176.63,
+   "impressions_mtd": 36065,
+   "clicks_mtd": 894,
    "ctr_mtd": 2.48
   }
  ],
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 505.465,
+ "cost_per_lead": 515.845,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 2.0,
