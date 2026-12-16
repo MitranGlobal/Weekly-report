@@ -1,17 +1,17 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T12:08:00+05:30",
+ "generated_at": "2026-12-16T13:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 766.66,
-  "impressions": 1610.0,
-  "reach": 1528.0,
-  "link_clicks": 31.0,
-  "leads": 1.0,
+  "spend": 806.34,
+  "impressions": 1714.0,
+  "reach": 1643.0,
+  "link_clicks": 32.0,
+  "leads": 2.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 766.66,
-   "impressions_today": 1610,
-   "clicks_today": 45,
-   "ctr_today": 2.8,
-   "spend_mtd": 12910.05,
-   "impressions_mtd": 35467,
-   "clicks_mtd": 877,
+   "spend_today": 806.34,
+   "impressions_today": 1714,
+   "clicks_today": 47,
+   "ctr_today": 2.74,
+   "spend_mtd": 12950.61,
+   "impressions_mtd": 35572,
+   "clicks_mtd": 879,
    "ctr_mtd": 2.47
   }
  ],
@@ -41,13 +41,13 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 383.33,
+ "cost_per_lead": 403.17,
  "cost_per_booking": null,
  "reconciliation": {
-  "meta_leads": 1.0,
+  "meta_leads": 2.0,
   "crm_leads_deduped": 2,
-  "match": false,
-  "gap": -1.0,
+  "match": true,
+  "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -58,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 12:08 IST on 16 Dec 2026, supersedes the 11:08 snapshot. Meta spend 766.66 (11:08 snapshot: 685.96), impressions 1610, reach 1528, link clicks 31, Meta leads 1. Meta figures were pulled live from Meta for account 392337929851918 only."
+   "text": "Snapshot taken at about 13:08 IST on 16 Dec 2026, supersedes the 12:08 snapshot. Meta spend rose from 766.66 to 806.34, impressions from 1610 to 1714, reach from 1528 to 1643, link clicks from 31 to 32. Meta leads 2 (was 1). Meta figures were pulled live from Meta for account 392337929851918 only, time_range 16 Dec only."
   },
   {
    "level": "warn",
-   "text": "CRM count is 2: query_form_submissions returned two submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to about 12:08 IST). Both are Meta-ad visitors (has_fbclid true, utm_source fb-ad) and neither is a test (no internal address or test name). Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped. The 08:53 IST submission was the one in the 11:08 snapshot; the second, at about 11:51 IST, is new since then."
+   "text": "CRM count is 2: query_form_submissions for the form Condtioning Lead 2.0 returned two submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to about 13:08 IST). Both are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad) and neither is a test. Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped. These are the same two submissions as the 12:08 snapshot (08:53 IST and 11:51 IST); no new submission since then."
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE, 766.66), which matches the account-level spend of 766.66 exactly. Month-to-date, the account total is 23,204.01, which equals the sum of the four campaigns with MTD spend (19Nov26 12,910.05; 10Dec26 4,284.28; 04dec26 3,558.49; 01Dec26 2,451.19). The paused campaigns have no spend today and are left out of the array this run, following the scheduled task's wording (ACTIVE or same-day-spending only)."
+   "text": "Campaign reconciliation: the only campaign with spend today is 19Nov26 (ACTIVE, 806.34), which matches the account-level spend of 806.34 exactly. Month-to-date, the account total is 23,204.01 per the 12:08 run; the MTD campaign pull now gives 19Nov26 12,950.61, 10Dec26 4,284.28, 04Dec26 3,558.49 and 01Dec26 2,451.19, which sum to 23,244.57 (includes today's spend). The three paused campaigns have no spend today and are left out of the campaigns array this run, following the scheduled task's wording (ACTIVE or same-day-spending only)."
   },
   {
    "level": "warn",
@@ -74,7 +74,11 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created on 16 Dec (IST) in any booked stage. Checked Appointment Booked (40 deals, newest created 15 Dec), Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec), Payment done (no such stage in this pipeline) and Won (none). Count stays 0 until the day progresses."
+   "text": "Purchases: the purchase action returned no value at account level for 16 Dec, so purchases is 0."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: no deal dated 16 Dec in any booked stage. Checked Appointment Booked (40 deals, newest created 15 Dec, which is already counted in the 15 Dec row), Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec), Payment done (no such stage in this pipeline) and Won (newest created 30 Aug/3 Sep, none today). Count stays 0 until the day progresses."
   }
  ]
 }
