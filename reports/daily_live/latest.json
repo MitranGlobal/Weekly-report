@@ -1,16 +1,16 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T14:07:00+05:30",
+ "generated_at": "2026-12-16T15:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 850.7,
-  "impressions": 1822.0,
-  "reach": 1753.0,
-  "link_clicks": 36.0,
+  "spend": 912.8,
+  "impressions": 1925.0,
+  "reach": 1855.0,
+  "link_clicks": 37.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-16",
-   "spend_today": 850.7,
-   "impressions_today": 1822,
-   "clicks_today": 51,
-   "ctr_today": 2.8,
-   "spend_mtd": 12995.62,
-   "impressions_mtd": 35682,
-   "clicks_mtd": 883,
-   "ctr_mtd": 2.47
+   "spend_today": 912.8,
+   "impressions_today": 1925,
+   "clicks_today": 54,
+   "ctr_today": 2.81,
+   "spend_mtd": 13057.74,
+   "impressions_mtd": 35786,
+   "clicks_mtd": 886,
+   "ctr_mtd": 2.48
   }
  ],
  "crm": {
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 425.35,
+ "cost_per_lead": 456.4,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 2.0,
@@ -58,27 +58,27 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 14:07 IST on 16 Dec 2026, supersedes the 13:08 snapshot. Meta spend rose from 806.34 to 850.70, impressions from 1714 to 1822, reach from 1643 to 1753, link clicks from 32 to 36. Meta leads still 2. Meta figures were pulled live from Meta for account 392337929851918 only, time_range 16 Dec only."
+   "text": "Snapshot taken at about 15:08 IST on 16 Dec 2026, supersedes the 14:07 snapshot. Meta spend rose from 850.70 to 912.80, impressions from 1822 to 1925, reach from 1753 to 1855, link clicks from 36 to 37. Meta leads still 2. Meta figures were pulled live for account 392337929851918 only, time_range 16 Dec only."
   },
   {
    "level": "warn",
-   "text": "CRM count is 2: query_form_submissions for the form Condtioning Lead 2.0 returned two submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to about 14:07 IST). Both are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad) and neither is a test: contacts Noorafshan (fb-ad, Schedule | ADV | Video | 19Nov26) and MUBASHRA (fb-ad, Schedule | ADV | Video | 19Nov26) have ordinary personal email addresses. Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped. No new submission since the 13:08 snapshot."
+   "text": "CRM count is 2: query_form_submissions for form Condtioning Lead 2.0 returned two submissions in the India-day window (15 Dec 18:30 UTC to 16 Dec 18:30 UTC, so far up to about 15:08 IST). Both are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), both first touched today, and neither is a test. Sanity check: 2 fills = 2 unique + 0 repeat + 0 dropped. No new submission since the 14:07 snapshot."
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 (ACTIVE, 850.70), which matches the account-level spend of 850.70 exactly. Month-to-date, the 19Nov26 campaign is at 12,995.62 (35,682 impressions, 883 clicks). The three paused campaigns (10Dec26, 04dec26, 01Dec26) have no spend today and are left out of the campaigns array this run, following the scheduled task's wording (ACTIVE or same-day-spending only)."
+   "text": "Campaigns: the only campaign with spend today is 19Nov26 (ACTIVE, 912.80), which matches the account-level spend exactly. Per this run's rule (ACTIVE or same-day-spending only), the paused campaigns 10Dec26, 04dec26 and 01Dec26 are left out of the campaigns array because they have no spend today. Their month-to-date spend is still in the pull."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' (reason: stale). Last full ad-data sync 2 Dec 2026, 14 days old (last_report_date 2026-12-02). Only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Check Lead Generation > Ad Launcher > Settings."
+   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded' (reason: stale). Last full ad-data sync 2 Dec 2026, 14 days old (last_report_date 2026-12-02). Only the CRM's own ad-spend sync is stale. Check Lead Generation > Ad Launcher > Settings."
   },
   {
    "level": "warn",
-   "text": "Purchases: the omni_purchase field returned no value at account level for 16 Dec, so purchases is 0."
+   "text": "Purchases: omni_purchase returned null at account level for 16 Dec, so purchases is 0."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created 16 Dec in any booked stage. Checked Appointment Booked (40 deals, newest created 15 Dec), Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec), Payment done (newest created 6 Sep, the only 'Test' entry there is an old test record, not today) and Won (newest created 3 Sep, none today). Count stays 0 until the day progresses."
+   "text": "Bookings: 0 deals created 16 Dec in any booked stage. Checked Appointment Booked (40 deals, newest created 15 Dec), Reschedule (none), Show up (newest created 12 Dec), No show up (newest created 11 Dec) and Won (none). This pipeline has no 'Payment done' stage, so that check returned 0. Count stays 0 until the day progresses."
   }
  ]
 }
