@@ -1,16 +1,16 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T18:10:00+05:30",
+ "generated_at": "2026-12-17T19:08:57+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 844.86,
-  "impressions": 1677.0,
-  "reach": 1562.0,
-  "link_clicks": 44.0,
+  "spend": 881.42,
+  "impressions": 1783.0,
+  "reach": 1655.0,
+  "link_clicks": 45.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-17",
-   "spend_today": 844.86,
-   "impressions_today": 1677,
-   "clicks_today": 65,
-   "ctr_today": 3.88,
-   "spend_mtd": 14379.65,
-   "impressions_mtd": 38713,
-   "clicks_mtd": 980,
+   "spend_today": 880.61,
+   "impressions_today": 1777,
+   "clicks_today": 66,
+   "ctr_today": 3.71,
+   "spend_mtd": 14416.22,
+   "impressions_mtd": 38820,
+   "clicks_mtd": 981,
    "ctr_mtd": 2.53
   }
  ],
@@ -41,8 +41,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 5,
- "cost_per_lead": 168.972,
- "cost_per_booking": 422.43,
+ "cost_per_lead": 176.284,
+ "cost_per_booking": 440.71,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 5,
@@ -58,7 +58,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at about 18:10 IST on 17 Dec 2026. Meta figures pulled live for today only (account 392337929851918, time_range = 17 Dec IST)."
+   "text": "Snapshot taken at about 19:08 IST on 17 Dec 2026. Meta figures pulled live for today only (account 392337929851918, time_range = 17 Dec IST)."
   },
   {
    "level": "warn",
@@ -78,7 +78,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: only ACTIVE campaigns are listed, per this run's instructions. The only active campaign is 'Schedule | ADV | Video | 19Nov26', and its spend today (844.86) equals the account total, so no other campaign spent today. Its month-to-date figures come from a separate Meta pull for 1-17 Dec. Paused campaigns that spent this month (10 Dec, 4 Dec, 1 Dec builds) were left out per this run's instructions."
+   "text": "Campaigns: only ACTIVE campaigns are listed, per this run's instructions. The only active campaign is 'Schedule | ADV | Video | 19Nov26', spend today 880.61 vs account total 881.42 (the 0.81 difference is spend not attributed to any active campaign in the campaign pull). Its month-to-date figures come from a separate Meta pull for 1-17 Dec. Paused campaigns that spent this month were left out per this run's instructions."
   }
  ]
 }
