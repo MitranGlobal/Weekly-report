@@ -1,13 +1,13 @@
 {
  "date": "2026-12-18",
- "pulled_at": "2026-12-18T00:09:00+05:30",
+ "pulled_at": "2026-12-18T01:07:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 0,
-  "impressions": 0,
-  "reach": 0,
-  "link_clicks": 0,
+  "spend": 54.58,
+  "impressions": 81,
+  "reach": 74,
+  "link_clicks": 2,
   "leads": 0,
   "purchases": 0
  },
@@ -20,10 +20,9 @@
  },
  "ad_sync_stale_days": 16,
  "notes": [
-  "Snapshot taken at 00:09 IST, seven minutes into the India day: Meta returned no delivery for 18 Dec yet and the CRM window (17 Dec 18:30 UTC onward) had no form submissions, so zeros are the real state so far, not missing data.",
-  "CRM ad-spend sync is stale: get_ad_connection_health reports Meta last fully synced 2 Dec (16 days). Live Meta Ads figures above are read directly from the Ads API, but the CRM's own cost-per-lead calculation may lag until the sync recovers. Connection state is 'degraded', not disconnected.",
-  "Bookings: CRM Appointment Booked list (all pipelines) has no deal created on 18 Dec; the latest is created 17 Dec. Later booked stages were not separately checked at this hour.",
-  "Campaign table: month-to-date figures are from Meta Ads, 1-18 Dec. Only the 19 Nov campaign is ACTIVE and it has no spend yet today; its last_active is the last day with recorded spend in yesterday's run (17 Dec)."
+  "Snapshot taken at 01:07 IST, about an hour into the India day. Meta shows INR 54.58 spent and 2 link clicks so far today. The CRM window (17 Dec 18:30 UTC onward) returned no form submissions yet, so zero leads is the real state so far, not missing data.",
+  "CRM ad-spend sync is stale: get_ad_connection_health reports Meta last fully synced 2 Dec (16 days, state 'degraded', not disconnected). Live Meta figures above are read directly from the Ads API, but the CRM's own cost-per-lead calculation may lag until the sync recovers.",
+  "Bookings: no deal created on 18 Dec in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. The newest Appointment Booked deal was created 17 Dec. Zero is the count so far."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-18"},
  "campaigns": [
@@ -34,9 +33,9 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-17",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 14714.97, "impressions_mtd": 39574, "clicks_mtd": 1003, "ctr_mtd": 2.53
+   "last_active": "2026-12-14",
+   "spend_today": 54.58, "impressions_today": 81, "clicks_today": 2, "ctr_today": 2.47,
+   "spend_mtd": 14770.47, "impressions_mtd": 39659, "clicks_mtd": 1005, "ctr_mtd": 2.53
   },
   {
    "id": "120252948403310412",
