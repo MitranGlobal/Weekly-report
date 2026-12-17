@@ -1,15 +1,15 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T02:08:00+05:30",
+ "generated_at": "2026-12-18T03:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 74.13,
-  "impressions": 124.0,
-  "reach": 116.0,
+  "spend": 76.82,
+  "impressions": 135.0,
+  "reach": 127.0,
   "link_clicks": 6.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 74.13,
-   "impressions_today": 124,
+   "spend_today": 76.82,
+   "impressions_today": 135,
    "clicks_today": 7,
-   "ctr_today": 5.65,
-   "spend_mtd": 14790.02,
-   "impressions_mtd": 39702,
+   "ctr_today": 5.19,
+   "spend_mtd": 14792.71,
+   "impressions_mtd": 39713,
    "clicks_mtd": 1010,
    "ctr_mtd": 2.54
   },
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 74.13,
+ "cost_per_lead": 76.82,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at 02:08 IST, about two hours into the India day. Meta shows INR 74.13 spent, 124 impressions and 6 link clicks so far today. The CRM window (17 Dec 18:30 UTC onward) returned one Meta-ad form submission so far (Meta-ad visitor, no test match), so 1 is the real count so far, not missing data."
+   "text": "Snapshot taken at 03:10 IST, about three hours into the India day. Meta shows INR 76.82 spent, 135 impressions and 6 link clicks so far today. The CRM window (17 Dec 18:30 UTC onward) returned one Meta-ad form submission so far (Meta-ad visitor, no test match), so 1 is the real count so far, not missing data."
   },
   {
    "level": "warn",
@@ -118,6 +118,10 @@
   {
    "level": "warn",
    "text": "Bookings: no deal created on 18 Dec in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. The newest deal in each booked stage was created 17 Dec or earlier. Zero is the count so far."
+  },
+  {
+   "level": "warn",
+   "text": "Meta's own lead field returned no value for today, so it is shown as 0. The purchase lookup returned an internal error this run, so purchases is shown as 0 for this snapshot; it is not a verified zero."
   }
  ]
 }
