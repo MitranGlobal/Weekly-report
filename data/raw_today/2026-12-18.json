@@ -1,16 +1,16 @@
 {
  "date": "2026-12-18",
- "pulled_at": "2026-12-18T04:08:32+05:30",
+ "pulled_at": "2026-12-18T05:15:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 85.32,
-  "impressions": 156,
-  "reach": 149,
-  "link_clicks": 6,
+  "spend": 102.71,
+  "impressions": 172,
+  "reach": 164,
+  "link_clicks": 7,
   "leads": 0,
   "purchases": 0
  },
@@ -23,13 +23,12 @@
  },
  "ad_sync_stale_days": 16,
  "notes": [
-  "Snapshot at about 04:08 IST on 18 Dec 2026 (scheduled run). Supersedes the 03:10 snapshot: Meta spend 76.82 to 85.32, impressions 135 to 156, reach 127 to 149, link clicks 6 to 6.",
-  "CRM window 17 Dec 18:30 UTC to 18 Dec 18:30 UTC returned 1 Meta-ad submission (Shamli, 01:49 IST). No tests dropped. Her first submission this month is today: her earlier one was 26 Sep 2026, outside this month, so she counts as new for December.",
-  "Bookings: 0 created today. The three 17 Dec Appointment Booked deals (Jhulan Banerjee, Ujjwal Karmakar, Mehnaz fatima) are still counted on 17 Dec. No Reschedule, Show up, No show up, Payment done or Won deal was created today; the 2.0 Vsl Pipeline has no Payment done or Won deals.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (16 days old). Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Purchases: omni_purchase returned empty for today, so 0. Meta's lead field also returned empty, so 0.",
-  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 85.32, equal to the account-level spend of 85.32. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend.",
-  "Month-to-date (1-18 Dec) campaign spend sums to 25,096.10 across the four rows. The raw_month rows for 1-17 Dec still do not sum to Meta's month-to-date total (see raw_month note), so this run only updates today's row."
+  "Snapshot at about 05:15 IST on 18 Dec 2026 (scheduled run). Supersedes the 04:08 snapshot: Meta spend 85.32 to 102.71, impressions 156 to 172, reach 149 to 164, link clicks 6 to 7.",
+  "CRM window 17 Dec 18:30 UTC to 18 Dec 18:30 UTC returned 1 Meta-ad submission (Shamli, 01:49 IST), no tests dropped. Her only earlier submission is from 26 Sep 2026, so she is new for December.",
+  "Bookings: 0 created today across Appointment Booked, Reschedule, Show up, No show up, Payment done and Won (the 2.0 Vsl Pipeline has no Payment done stage). The latest booking-stage deals were created 17 Dec.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (16 days old). Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync (cost per lead inside the CRM) is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+  "Purchases and Meta leads returned empty, so 0.",
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 102.71, equal to the account-level spend. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -44,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 85.32,
-   "impressions_today": 156,
-   "clicks_today": 8,
-   "ctr_today": 5.13,
-   "spend_mtd": 14801.54,
-   "impressions_mtd": 39735,
-   "clicks_mtd": 1011,
-   "ctr_mtd": 2.54
+   "spend_today": 102.71,
+   "impressions_today": 172,
+   "clicks_today": 9,
+   "ctr_today": 5.23,
+   "spend_mtd": 14818.93,
+   "impressions_mtd": 39751,
+   "clicks_mtd": 1012,
+   "ctr_mtd": 2.55
   },
   {
    "id": "120252948403310412",
