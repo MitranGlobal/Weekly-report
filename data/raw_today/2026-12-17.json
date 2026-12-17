@@ -1,9 +1,9 @@
 {
  "date": "2026-12-17",
- "pulled_at": "2026-12-17T16:12:00+05:30",
+ "pulled_at": "2026-12-17T17:10:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 760.78, "impressions": 1438, "reach": 1360, "link_clicks": 40, "leads": 4, "purchases": 0},
+ "meta": {"spend": 806.96, "impressions": 1557, "reach": 1450, "link_clicks": 41, "leads": 4, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 6,
@@ -13,11 +13,12 @@
  },
  "ad_sync_stale_days": 15,
  "notes": [
-  "Snapshot taken at about 16:12 IST on 17 Dec 2026. Meta figures pulled live for today only (account 392337929851918, time_range = 17 Dec IST).",
-  "CRM window 16 Dec 18:30 UTC to 17 Dec 18:30 UTC returned 6 Meta-ad submissions from 6 contacts, no tests. One contact (c2305fbe, Anita lohar) had already submitted on 15 Dec and was counted on that day, so it is not counted again today: 5 new people. Sanity: 6 fills = 5 unique + 1 repeat + 0 dropped.",
-  "Bookings: 2 created today in Appointment Booked (Ujjwal Karmakar, Mehnaz fatima). No Reschedule, Show up, No show up, Payment done or Won deals were created today. The 2.0 Vsl Pipeline has no Payment done stage.",
+  "Snapshot taken at about 17:10 IST on 17 Dec 2026. Meta figures pulled live for today only (account 392337929851918, time_range = 17 Dec IST).",
+  "CRM window 16 Dec 18:30 UTC to 17 Dec 18:30 UTC returned 6 Meta-ad submissions from 6 contacts, no tests. Contact c2305fbe (Anita lohar) first submitted on 15 Dec and was already counted that day, so she is not counted again today: 5 new people. Sanity: 6 fills = 5 unique + 1 repeat + 0 dropped.",
+  "Bookings: 2 created today in Appointment Booked (Ujjwal Karmakar, Mehnaz fatima). No Reschedule, Show up, No show up, Payment done or Won deals were created today.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (15 days old). Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale.",
-  "Campaigns: only ACTIVE campaigns or campaigns with spend today are listed, per this run's instructions. Paused campaigns with month-to-date spend were left out. Only 'Schedule | ADV | Video | 19Nov26' is active and spending today. Its month-to-date figures come from a separate Meta pull for 1-17 Dec."
+  "Purchases: no purchase actions recorded today (actions:purchase empty), so 0.",
+  "Campaigns: only ACTIVE campaigns are listed, per this run's instructions. The only active campaign is 'Schedule | ADV | Video | 19Nov26', and its spend today (806.96) equals the account total, so no other campaign spent today. Its month-to-date figures come from a separate Meta pull for 1-17 Dec."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-17"},
  "campaigns": [
@@ -29,8 +30,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-17",
-   "spend_today": 760.78, "impressions_today": 1438, "clicks_today": 56, "ctr_today": 3.89,
-   "spend_mtd": 14293.83, "impressions_mtd": 38471, "clicks_mtd": 971, "ctr_mtd": 2.52
+   "spend_today": 806.96, "impressions_today": 1557, "clicks_today": 61, "ctr_today": 3.92,
+   "spend_mtd": 14340.04, "impressions_mtd": 38591, "clicks_mtd": 976, "ctr_mtd": 2.53
   }
  ]
 }
