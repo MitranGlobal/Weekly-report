@@ -1,16 +1,16 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T21:10:00+05:30",
+ "generated_at": "2026-12-17T22:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 956.45,
-  "impressions": 1988.0,
-  "reach": 1808.0,
-  "link_clicks": 47.0,
+  "spend": 1010.64,
+  "impressions": 2137.0,
+  "reach": 1965.0,
+  "link_clicks": 50.0,
   "leads": 5.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-17",
-   "spend_today": 956.45,
-   "impressions_today": 1988,
-   "clicks_today": 70,
-   "ctr_today": 3.52,
-   "spend_mtd": 14491.25,
-   "impressions_mtd": 39025,
-   "clicks_mtd": 985,
-   "ctr_mtd": 2.52
+   "spend_today": 1010.64,
+   "impressions_today": 2137,
+   "clicks_today": 75,
+   "ctr_today": 3.51,
+   "spend_mtd": 14545.44,
+   "impressions_mtd": 39174,
+   "clicks_mtd": 990,
+   "ctr_mtd": 2.53
   },
   {
    "id": "120252948403310412",
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 7,
-  "form_fills_meta": 7,
-  "leads_meta_unique": 6,
+  "form_fills_all": 8,
+  "form_fills_meta": 8,
+  "leads_meta_unique": 7,
   "bookings_created_today": 3
  },
- "final_lead_count": 6,
- "cost_per_lead": 159.40833333333333,
- "cost_per_booking": 318.81666666666666,
+ "final_lead_count": 7,
+ "cost_per_lead": 144.37714285714284,
+ "cost_per_booking": 336.88,
  "reconciliation": {
   "meta_leads": 5.0,
-  "crm_leads_deduped": 6,
+  "crm_leads_deduped": 7,
   "match": false,
-  "gap": -1.0,
+  "gap": -2.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 21:10 IST on 17 Dec 2026 (hourly run). Supersedes the 20:09 snapshot. Meta spend rose from 911.15 to 956.45, impressions from 1865 to 1988, reach from 1721 to 1808, link clicks from 46 to 47. Meta leads 5 (up from 4)."
+   "text": "Snapshot at about 22:12 IST on 17 Dec 2026 (scheduled run). Supersedes the 21:10 snapshot. Meta spend rose from 956.45 to 1010.64, impressions from 1988 to 2137, reach from 1808 to 1965, link clicks from 47 to 50. Meta leads 5 (unchanged)."
   },
   {
    "level": "warn",
-   "text": "CRM window 16 Dec 18:30 UTC to 17 Dec 18:30 UTC returned 7 Meta-ad submissions. One is new since the 20:09 snapshot: Jhulan Banerjee (submitted 20:21 IST, contact checked: no earlier form submission). Anita lohar (c2305fbe) first submitted on 15 Dec and was already counted that day, so she is a repeat, not counted again. No tests and no internal addresses. Sanity check: 7 fills = 6 unique + 1 repeat + 0 dropped."
+   "text": "CRM window 16 Dec 18:30 UTC to 17 Dec 18:30 UTC returned 8 Meta-ad submissions, none dropped as a test or internal address. One is new since the 21:10 snapshot: Gopika Mani (submitted 22:06 IST). Her only earlier submission is 19 Nov 2026, so she is first seen this month and is counted here. Anita lohar (c2305fbe) is a repeat from 15 Dec and is not counted again. Sanity check: 8 fills = 7 unique + 1 repeat + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 created today in Appointment Booked (Jhulan Banerjee, Ujjwal Karmakar, Mehnaz fatima). Checked Reschedule (none), Show up (none created today), No show up (none created today) and Won (none) in the 2.0 Vsl Pipeline. Jhulan Banerjee is new since the 20:09 snapshot."
+   "text": "Bookings: 3 created today in Appointment Booked (Jhulan Banerjee, Ujjwal Karmakar, Mehnaz fatima). Reschedule, Show up, No show up, Payment done (no such stage in this pipeline) and Won have no deal created today."
   },
   {
    "level": "warn",
@@ -129,11 +129,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 956.45, equal to the account-level spend of 956.45. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 1010.64, equal to the account-level spend of 1010.64. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
   },
   {
    "level": "warn",
-   "text": "Campaign month-to-date rows sum to 24,785.81, equal to the 20:09 snapshot's account month-to-date total (24,740.51) plus today's change of 45.30, i.e. the account month-to-date figure for 1-17 Dec. The stored raw_month rows for 1-16 Dec are still lower than Meta's current daily figures (about 2,015 in total, largest gaps on 11 Dec and 14 Dec); not corrected in this run. Re-pull those days to fix the monthly calendar."
+   "text": "Campaign month-to-date rows sum to 24,840.00 (19Nov26 14,545.44 + 10Dec26 4,284.88 + 04dec26 3,558.49 + 01Dec26 2,451.19). The stored raw_month rows for 1-16 Dec still sum to about 21,814, so the monthly calendar is roughly 2,000 short of Meta's December spend. This run only updates today's row; the 1-16 Dec days need a fresh re-pull to fix."
   }
  ]
 }
