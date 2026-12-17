@@ -1,35 +1,35 @@
 {
  "date": "2026-12-17",
- "pulled_at": "2026-12-17T20:09:10+05:30",
+ "pulled_at": "2026-12-17T21:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 911.15,
-  "impressions": 1865,
-  "reach": 1721,
-  "link_clicks": 46,
-  "leads": 4,
+  "spend": 956.45,
+  "impressions": 1988,
+  "reach": 1808,
+  "link_clicks": 47,
+  "leads": 5,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 5,
-  "bookings_created_today": 2
+  "form_fills_all": 7,
+  "form_fills_meta": 7,
+  "leads_meta_unique": 6,
+  "bookings_created_today": 3
  },
  "ad_sync_stale_days": 15,
  "notes": [
-  "Snapshot at about 20:09 IST on 17 Dec 2026 (scheduled run). Meta figures pulled live for today only (account 392337929851918, time_range = 17 Dec IST); the account total and the campaign slice were re-pulled so they agree (911.15 both).",
-  "CRM window 16 Dec 18:30 UTC to 17 Dec 18:30 UTC returned 6 Meta-ad submissions from 6 contacts, no tests (no test names, no @mitranglobal.com addresses). Contact c2305fbe (Anita lohar) first submitted on 15 Dec and was already counted that day, so she is not counted again today: 5 new people. Sanity: 6 fills = 5 unique + 1 repeat + 0 dropped. No new submissions after 12:29 IST.",
-  "Bookings: 2 created today in Appointment Booked (Ujjwal Karmakar, Mehnaz fatima). Checked Appointment Booked, Reschedule (none), Show up (none created today), No show up (none created today), Won (none) and Payment done (the 2.0 Vsl Pipeline has no such stage) in the 2.0 Vsl Pipeline.",
+  "Snapshot at about 21:10 IST on 17 Dec 2026 (hourly run). Supersedes the 20:09 snapshot. Meta spend rose from 911.15 to 956.45, impressions from 1865 to 1988, reach from 1721 to 1808, link clicks from 46 to 47. Meta leads 5 (up from 4).",
+  "CRM window 16 Dec 18:30 UTC to 17 Dec 18:30 UTC returned 7 Meta-ad submissions. One is new since the 20:09 snapshot: Jhulan Banerjee (submitted 20:21 IST, contact checked: no earlier form submission). Anita lohar (c2305fbe) first submitted on 15 Dec and was already counted that day, so she is a repeat, not counted again. No tests and no internal addresses. Sanity check: 7 fills = 6 unique + 1 repeat + 0 dropped.",
+  "Bookings: 3 created today in Appointment Booked (Jhulan Banerjee, Ujjwal Karmakar, Mehnaz fatima). Checked Reschedule (none), Show up (none created today), No show up (none created today) and Won (none) in the 2.0 Vsl Pipeline. Jhulan Banerjee is new since the 20:09 snapshot.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (15 days old). Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Fix: Lead Generation → Ad Launcher → Settings.",
   "Purchases: no purchase actions recorded today (omni_purchase empty), so 0.",
-  "Campaigns: built per data/raw_today/README.md (month-to-date list of every campaign with spend this month, paused or not, merged with today's active slice). The 'only ACTIVE' wording in this run's prompt was not followed because the README requires paused campaigns that spent this month. Month-to-date campaign spend sums to 24,740.51, equal to the account's month-to-date spend (Meta daily rows 1–17 Dec).",
-  "Caveat (not changed this run): Meta's current daily figures for 1–16 Dec are higher than the stored rows in data/raw_month/2026-12.json by about 2,015 in total (largest gaps 11 Dec ≈ 893 and 14 Dec ≈ 556). The stored rows were captured before Meta finished updating those days. Re-pull those days to correct the monthly calendar."
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 956.45, equal to the account-level spend of 956.45. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend.",
+  "Campaign month-to-date rows sum to 24,785.81, equal to the 20:09 snapshot's account month-to-date total (24,740.51) plus today's change of 45.30, i.e. the account month-to-date figure for 1-17 Dec. The stored raw_month rows for 1-16 Dec are still lower than Meta's current daily figures (about 2,015 in total, largest gaps on 11 Dec and 14 Dec); not corrected in this run. Re-pull those days to fix the monthly calendar."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -44,14 +44,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-17",
-   "spend_today": 911.15,
-   "impressions_today": 1865,
-   "clicks_today": 68,
-   "ctr_today": 3.65,
-   "spend_mtd": 14445.95,
-   "impressions_mtd": 38902,
-   "clicks_mtd": 983,
-   "ctr_mtd": 2.53
+   "spend_today": 956.45,
+   "impressions_today": 1988,
+   "clicks_today": 70,
+   "ctr_today": 3.52,
+   "spend_mtd": 14491.25,
+   "impressions_mtd": 39025,
+   "clicks_mtd": 985,
+   "ctr_mtd": 2.52
   },
   {
    "id": "120252948403310412",
