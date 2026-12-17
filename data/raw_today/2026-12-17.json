@@ -1,31 +1,31 @@
 {
  "date": "2026-12-17",
- "pulled_at": "2026-12-17T06:08:27+05:30",
+ "pulled_at": "2026-12-17T07:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 127.32,
-  "impressions": 300,
-  "reach": 269,
-  "link_clicks": 9,
-  "leads": 2,
+  "spend": 195.45,
+  "impressions": 418,
+  "reach": 380,
+  "link_clicks": 12,
+  "leads": 3,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 4,
-  "bookings_created_today": 0
+  "form_fills_all": 5,
+  "form_fills_meta": 5,
+  "leads_meta_unique": 5,
+  "bookings_created_today": 1
  },
  "ad_sync_stale_days": 15,
  "notes": [
-  "Snapshot at 06:08 IST on 17 Dec 2026, early in the India day, so today's figures are partial and will grow.",
-  "CRM: the India-day window (16 Dec 18:30 UTC to 17 Dec 18:30 UTC) returned 4 Condtioning Lead 2.0 submissions, all from fb-ad with fbclid, no test names or internal addresses, each contact_id distinct. Sanity: 4 fills = 4 unique + 0 repeat + 0 dropped.",
-  "Bookings: 0 created today by CRM date label across Appointment Booked, Reschedule (none), Show up, No show up, Payment done and Won. The newest records in those stages are dated 16 Dec or earlier. Caveat: CRM shows dates only; one 16 Dec booking (Hrishikesh D) came from a form submission at 00:58 IST on 17 Dec, so if those dates are UTC, today could show 1 booking. Worth checking in Lead Management.",
+  "Snapshot at 07:10 IST on 17 Dec 2026, early in the India day, so today's figures are partial and will grow.",
+  "CRM: the India-day window (16 Dec 18:30 UTC to 17 Dec 18:30 UTC) returned 5 Condtioning Lead 2.0 submissions, all from fb-ad with fbclid, no test names or internal addresses, each contact_id distinct. Sanity: 5 fills = 5 unique + 0 repeat + 0 dropped.",
+  "Bookings: 1 deal labelled created 17 Dec in Appointment Booked (Mehnaz fatima, not a test). Caveat: the CRM shows dates only and its labels look like UTC dates. Hrishikesh D's deal is labelled 16 Dec, but its form came in at 00:58 IST on 17 Dec. It is counted on its label, as in earlier days, so an IST-exact count would be 2. Worth checking in Lead Management.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (15 days old). Today's Meta figures are pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Fix in Lead Generation > Ad Launcher > Settings.",
   "Campaigns: only the one ACTIVE campaign (19Nov26) is listed, per this run's instructions. Paused campaigns that spent this month (10Dec26, 04dec26, 01Dec26) are left out of the table.",
   "Meta Ads pulls (account, today's ACTIVE campaigns, MTD campaign rows) and the CRM pull all succeeded on this run."
@@ -43,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-17",
-   "spend_today": 127.32,
-   "impressions_today": 300,
-   "clicks_today": 12,
-   "ctr_today": 4.0,
-   "spend_mtd": 13651.45,
-   "impressions_mtd": 37320,
-   "clicks_mtd": 927,
-   "ctr_mtd": 2.48
+   "spend_today": 195.45,
+   "impressions_today": 418,
+   "clicks_today": 19,
+   "ctr_today": 4.55,
+   "spend_mtd": 13720.23,
+   "impressions_mtd": 37440,
+   "clicks_mtd": 934,
+   "ctr_mtd": 2.49
   }
  ]
 }
