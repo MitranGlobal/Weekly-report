@@ -1,15 +1,15 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T03:10:00+05:30",
+ "generated_at": "2026-12-18T04:08:32+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 76.82,
-  "impressions": 135.0,
-  "reach": 127.0,
+  "spend": 85.32,
+  "impressions": 156.0,
+  "reach": 149.0,
   "link_clicks": 6.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 76.82,
-   "impressions_today": 135,
-   "clicks_today": 7,
-   "ctr_today": 5.19,
-   "spend_mtd": 14792.71,
-   "impressions_mtd": 39713,
-   "clicks_mtd": 1010,
+   "spend_today": 85.32,
+   "impressions_today": 156,
+   "clicks_today": 8,
+   "ctr_today": 5.13,
+   "spend_mtd": 14801.54,
+   "impressions_mtd": 39735,
+   "clicks_mtd": 1011,
    "ctr_mtd": 2.54
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 76.82,
+ "cost_per_lead": 85.32,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -109,19 +109,31 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken at 03:10 IST, about three hours into the India day. Meta shows INR 76.82 spent, 135 impressions and 6 link clicks so far today. The CRM window (17 Dec 18:30 UTC onward) returned one Meta-ad form submission so far (Meta-ad visitor, no test match), so 1 is the real count so far, not missing data."
+   "text": "Snapshot at about 04:08 IST on 18 Dec 2026 (scheduled run). Supersedes the 03:10 snapshot: Meta spend 76.82 to 85.32, impressions 135 to 156, reach 127 to 149, link clicks 6 to 6."
   },
   {
    "level": "warn",
-   "text": "CRM ad-spend sync is stale: get_ad_connection_health reports Meta last fully synced 2 Dec (16 days, state 'degraded', not disconnected). Live Meta figures above are read directly from the Ads API, but the CRM's own cost-per-lead calculation may lag until the sync recovers."
+   "text": "CRM window 17 Dec 18:30 UTC to 18 Dec 18:30 UTC returned 1 Meta-ad submission (Shamli, 01:49 IST). No tests dropped. Her first submission this month is today: her earlier one was 26 Sep 2026, outside this month, so she counts as new for December."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created on 18 Dec in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. The newest deal in each booked stage was created 17 Dec or earlier. Zero is the count so far."
+   "text": "Bookings: 0 created today. The three 17 Dec Appointment Booked deals (Jhulan Banerjee, Ujjwal Karmakar, Mehnaz fatima) are still counted on 17 Dec. No Reschedule, Show up, No show up, Payment done or Won deal was created today; the 2.0 Vsl Pipeline has no Payment done or Won deals."
   },
   {
    "level": "warn",
-   "text": "Meta's own lead field returned no value for today, so it is shown as 0. The purchase lookup returned an internal error this run, so purchases is shown as 0 for this snapshot; it is not a verified zero."
+   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (16 days old). Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync (cost-per-lead inside the CRM) is stale. Fix: Lead Generation → Ad Launcher → Settings."
+  },
+  {
+   "level": "warn",
+   "text": "Purchases: omni_purchase returned empty for today, so 0. Meta's lead field also returned empty, so 0."
+  },
+  {
+   "level": "warn",
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 85.32, equal to the account-level spend of 85.32. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
+  },
+  {
+   "level": "warn",
+   "text": "Month-to-date (1-18 Dec) campaign spend sums to 25,096.10 across the four rows. The raw_month rows for 1-17 Dec still do not sum to Meta's month-to-date total (see raw_month note), so this run only updates today's row."
   }
  ]
 }
