@@ -1,13 +1,13 @@
 {
  "date": "2026-12-18",
- "pulled_at": "2026-12-18T21:08:00+05:30",
+ "pulled_at": "2026-12-18T22:07:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 1136.63,
-  "impressions": 2284,
-  "reach": 2053,
-  "link_clicks": 57,
+  "spend": 1180.80,
+  "impressions": 2441,
+  "reach": 2179,
+  "link_clicks": 60,
   "leads": 3,
   "purchases": 0
  },
@@ -20,11 +20,11 @@
  },
  "ad_sync_stale_days": 16,
  "notes": [
-  "Snapshot at about 21:08 IST on 18 Dec 2026 (hourly run). Supersedes the 20:08 snapshot: Meta spend 1078.40 to 1136.63, impressions 2139 to 2284, reach 1930 to 2053, link clicks 54 to 57. Meta leads 3 (unchanged).",
-  "CRM window 17 Dec 18:30 UTC to 18 Dec 18:30 UTC returned the same 4 Meta-ad submissions as the 20:08 run (all fb-ad with fbclid, four different contacts: Swati Devidas Pawale, Pooja agarwal, Sachin parhad, Shamli; none tests, no @mitranglobal.com addresses). No new CRM lead since the 20:08 run. Final CRM-deduped leads = 4; Meta reports 3. Sanity check: 4 fills = 4 unique + 0 dropped.",
-  "Bookings: 2 created today (18 Dec) in Appointment Booked (Pooja agarwal, Sachin parhad), unchanged since the 20:08 run. Checked Reschedule, Show up, No show up, Payment done and Won: none has a deal created today (Reschedule is empty; the rest have only older deals).",
+  "Snapshot at about 22:07 IST on 18 Dec 2026 (hourly run). Supersedes the 21:08 snapshot: Meta spend 1136.63 to 1180.80, impressions 2284 to 2441, reach 2053 to 2179, link clicks 57 to 60. Meta leads 3 (unchanged).",
+  "CRM window 17 Dec 18:30 UTC to 18 Dec 18:30 UTC returned the same 4 Meta-ad submissions as the 21:08 run (all fb-ad with fbclid, four different contacts: Swati Devidas Pawale, Pooja agarwal, Sachin parhad, Shamli; none tests, no @mitranglobal.com addresses). No new CRM lead since the 21:08 run. Final CRM-deduped leads = 4; Meta reports 3. Sanity check: 4 fills = 4 unique + 0 dropped.",
+  "Bookings: 2 created today (18 Dec) in Appointment Booked (Pooja agarwal, Sachin parhad), unchanged since the 21:08 run. Checked Reschedule, Show up, No show up, Payment done and Won: none has a deal created today (latest created dates there are 15 Dec or older).",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (16 days old). Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync (cost per lead inside the CRM) is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 1136.63, equal to the account-level 1136.63. The three paused December campaigns (10Dec26, 04dec26, 01Dec26) have no spend today; they stay in the array for their month-to-date spend, per data/raw_today/README.md (month-to-date pull is not filtered by effective_status). The 19Nov26 last_active is set to today because it spent today. Paused last_active dates use each campaign's updated_time date from Meta."
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 1179.29, against 1180.80 at account level (1.51 gap, from the two Meta pulls being read at slightly different moments; the account figure is the headline). The three paused December campaigns (10Dec26, 04dec26, 01Dec26) have no spend today; they stay in the array for their month-to-date spend, per data/raw_today/README.md. The 19Nov26 last_active is set to today because it spent today."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-18"},
  "campaigns": [
@@ -36,8 +36,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-18",
-   "spend_today": 1136.63, "impressions_today": 2284, "clicks_today": 67, "ctr_today": 2.93,
-   "spend_mtd": 15857.69, "impressions_mtd": 41876, "clicks_mtd": 1070, "ctr_mtd": 2.56
+   "spend_today": 1179.29, "impressions_today": 2434, "clicks_today": 68, "ctr_today": 2.79,
+   "spend_mtd": 15900.35, "impressions_mtd": 42026, "clicks_mtd": 1071, "ctr_mtd": 2.55
   },
   {
    "id": "120252948403310412",
