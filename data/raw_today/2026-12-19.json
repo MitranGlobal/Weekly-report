@@ -1,15 +1,15 @@
 {
  "date": "2026-12-19",
- "pulled_at": "2026-12-19T03:08:17+05:30",
+ "pulled_at": "2026-12-19T04:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 77.44,
-  "impressions": 212,
-  "reach": 207,
+  "spend": 85.29,
+  "impressions": 234,
+  "reach": 226,
   "link_clicks": 1,
   "leads": 0,
   "purchases": 0
@@ -23,9 +23,9 @@
  },
  "ad_sync_stale_days": 17,
  "notes": [
-  "Snapshot at about 03:08 IST on 19 Dec 2026 (hourly run). Meta's day-level figures are early: spend 77.44, impressions 212, reach 207, link clicks 1, Meta leads 0. These will rise as Meta reports more of the day.",
-  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 0 form submissions so far (checked with and without the Condtioning Lead 2.0 form filter). The same query for the previous India day returns 5 rows, so the query itself is working. 0 fills = 0 unique + 0 dropped.",
-  "Bookings: 0 CRM deals created on 19 Dec (IST) so far, checked across Appointment Booked, Reschedule, Show up, No show up, Payment done and Won. The newest Appointment Booked deals were created 18 Dec.",
+  "Snapshot at about 04:08 IST on 19 Dec 2026 (hourly run). Meta's day-level figures are early: spend 85.29, impressions 234, reach 226, link clicks 1, Meta leads 0. These will rise as Meta reports more of the day.",
+  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 0 form submissions so far (checked with the Condtioning Lead 2.0 form filter and without it). 0 fills = 0 unique + 0 dropped.",
+  "Bookings: 0 CRM deals created on 19 Dec (IST) so far. Checked Appointment Booked (47 open, newest created 18 Dec), Reschedule (none), Show up (newest 12 Dec), No show up (newest 15 Dec), Payment done (stage not in this pipeline), Won (none).",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (17 days old). Today's Meta figures were pulled live; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
   "Campaigns: built with the two pulls from data/raw_today/README.md. Today's slice is the ACTIVE campaign 19Nov26 (the only one spending today). The month-to-date list keeps the three paused December campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), as the README requires. Their today values are 0. last_active for 19Nov26 is set to today because it has spend today.",
   "Meta 'purchase' field is not available at account level; purchases left at 0 as in earlier runs."
@@ -43,12 +43,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-19",
-   "spend_today": 77.44,
-   "impressions_today": 212,
+   "spend_today": 85.29,
+   "impressions_today": 234,
    "clicks_today": 2,
-   "ctr_today": 0.94,
-   "spend_mtd": 16104.26,
-   "impressions_mtd": 42662,
+   "ctr_today": 0.85,
+   "spend_mtd": 16112.11,
+   "impressions_mtd": 42684,
    "clicks_mtd": 1081,
    "ctr_mtd": 2.53
   },
