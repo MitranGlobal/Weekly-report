@@ -1,16 +1,16 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T06:10:00+05:30",
+ "generated_at": "2026-12-18T07:08:27+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 116.04,
-  "impressions": 193.0,
-  "reach": 183.0,
-  "link_clicks": 8.0,
+  "spend": 173.07,
+  "impressions": 260.0,
+  "reach": 244.0,
+  "link_clicks": 11.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,15 +22,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-14",
-   "spend_today": 116.04,
-   "impressions_today": 193,
-   "clicks_today": 9,
-   "ctr_today": 4.66,
-   "spend_mtd": 14832.26,
-   "impressions_mtd": 39772,
-   "clicks_mtd": 1012,
-   "ctr_mtd": 2.54
+   "last_active": "2026-12-18",
+   "spend_today": 173.07,
+   "impressions_today": 260,
+   "clicks_today": 13,
+   "ctr_today": 5.0,
+   "spend_mtd": 14889.29,
+   "impressions_mtd": 39839,
+   "clicks_mtd": 1016,
+   "ctr_mtd": 2.55
   },
   {
    "id": "120252948403310412",
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 116.04,
+ "cost_per_lead": 173.07,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 06:10 IST on 18 Dec 2026 (hourly run). Supersedes the 05:15 snapshot: Meta spend 102.71 to 116.04, impressions 172 to 193, reach 164 to 183, link clicks 7 to 8."
+   "text": "Snapshot at about 07:10 IST on 18 Dec 2026 (hourly run). Supersedes the 06:10 snapshot: Meta spend 116.04 to 173.07, impressions 193 to 260, reach 183 to 244, link clicks 8 to 11."
   },
   {
    "level": "warn",
@@ -117,7 +117,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created today across Appointment Booked, Reschedule, Show up, No show up, Payment done and Won (the 2.0 Vsl Pipeline has no Payment done stage). The latest booking-stage deals were created 17 Dec."
+   "text": "Bookings: 0 created today (18 Dec) across Appointment Booked, Reschedule, Show up, No show up, Payment done and Won. Latest booking-stage deals were created 17 Dec."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 116.04, equal to the account-level spend. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 173.07, equal to the account-level spend. Paused campaigns 10Dec26, 04dec26 and 01Dec26 have no spend today, so their today fields are 0; they stay in the array because they carry December month-to-date spend (per data/raw_today/README.md)."
   }
  ]
 }
