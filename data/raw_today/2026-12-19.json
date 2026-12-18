@@ -1,16 +1,16 @@
 {
  "date": "2026-12-19",
- "pulled_at": "2026-12-19T00:12:00+05:30",
+ "pulled_at": "2026-12-19T01:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0,
-  "impressions": 0,
-  "reach": 0,
-  "link_clicks": 0,
+  "spend": 57.21,
+  "impressions": 146,
+  "reach": 126,
+  "link_clicks": 1,
   "leads": 0,
   "purchases": 0
  },
@@ -23,12 +23,11 @@
  },
  "ad_sync_stale_days": 17,
  "notes": [
-  "Snapshot at about 00:12 IST on 19 Dec 2026, the first minutes of the India day. Meta returned no insight rows for 19 Dec yet (account-level and campaign-level, both date_preset=today and time_range=19 Dec), so spend, impressions, reach and link clicks are 0 until Meta reports the day. Meta's own data for the day is lagged, so the next hourly run will replace these figures.",
-  "Late Meta data for 18 Dec: the day-level pull now shows 18 Dec spend 1301.43, impressions 2842, link clicks 65 (the 23:08 snapshot had 1231.43, 2608, 61). The 19Nov26 month-to-date spend rose by 69.94 between the two pulls, which is the same late 18 Dec spend. The 18 Dec monthly row is corrected to the current Meta figures.",
+  "Snapshot at about 01:08 IST on 19 Dec 2026 (hourly run). Meta's day-level figures are early: spend 57.21, impressions 146, reach 126, link clicks 1, Meta leads 0. These will rise as Meta reports more of the day.",
   "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 0 form submissions so far, so 0 Meta-ad leads (sanity check: 0 fills = 0 unique + 0 dropped).",
-  "Bookings: 0 created on 19 Dec so far. Checked Appointment Booked, Reschedule, Show up, No show up, Payment done and Won; the newest created dates in each are 18 Dec or earlier. The 2 bookings created 18 Dec (Pooja agarwal, Sachin parhad) are unchanged.",
+  "Bookings: 0 created on 19 Dec so far. Checked Appointment Booked (newest created 18 Dec), Reschedule (none), Show up (newest 12 Dec), No show up (newest 15 Dec), Payment done and Won (none created in the current month). The 2 bookings created 18 Dec (Pooja agarwal, Sachin parhad) are unchanged.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (17 days old). Today's Meta figures were pulled live; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign list: the only ACTIVE campaign is 19Nov26; the three December campaigns that spent earlier in the month (10Dec26, 04dec26, 01Dec26) are paused. Month-to-date figures are from the 19 Dec pull; today's campaign-level values are 0 because Meta has no rows for the day yet.",
+  "Campaigns: built with the two pulls from data/raw_today/README.md. Today's slice is the ACTIVE campaign 19Nov26 (the only one spending today). The month-to-date list keeps the three paused December campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), as the README requires. Their today values are 0. last_active for 19Nov26 is set to today because it has spend today.",
   "Meta 'purchase' field is not available at account level; purchases left at 0 as in earlier runs."
  ],
  "campaigns_month_range": {
@@ -43,14 +42,14 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-18",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 16023.26,
-   "impressions_mtd": 42436,
-   "clicks_mtd": 1078,
+   "last_active": "2026-12-19",
+   "spend_today": 57.21,
+   "impressions_today": 146,
+   "clicks_today": 2,
+   "ctr_today": 1.37,
+   "spend_mtd": 16083.99,
+   "impressions_mtd": 42595,
+   "clicks_mtd": 1081,
    "ctr_mtd": 2.54
   },
   {
