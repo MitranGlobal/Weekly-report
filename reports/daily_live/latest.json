@@ -1,15 +1,15 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T06:12:00+05:30",
+ "generated_at": "2026-12-19T07:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 136.16,
-  "impressions": 325.0,
-  "reach": 301.0,
+  "spend": 195.32,
+  "impressions": 429.0,
+  "reach": 398.0,
   "link_clicks": 2.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-19",
-   "spend_today": 136.16,
-   "impressions_today": 325,
-   "clicks_today": 4,
-   "ctr_today": 1.23,
-   "spend_mtd": 16163.91,
-   "impressions_mtd": 42776,
-   "clicks_mtd": 1083,
+   "spend_today": 195.32,
+   "impressions_today": 429,
+   "clicks_today": 5,
+   "ctr_today": 1.17,
+   "spend_mtd": 16223.07,
+   "impressions_mtd": 42880,
+   "clicks_mtd": 1084,
    "ctr_mtd": 2.53
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 136.16,
+ "cost_per_lead": 195.32,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 06:12 IST on 19 Dec 2026 (early in the India day). Supersedes the 05:08 snapshot: Meta spend 99.97 to 136.16, impressions 259 to 325, reach 248 to 301, link clicks 1 to 2. Meta leads still null (0)."
+   "text": "Snapshot at about 07:08 IST on 19 Dec 2026 (early in the India day). Supersedes the 06:12 snapshot: Meta spend 136.16 to 195.32, impressions 325 to 429, reach 301 to 398, link clicks 2 (unchanged). Meta leads still null (0)."
   },
   {
    "level": "warn",
@@ -117,7 +117,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Show up, No show up, Reschedule, or Won (the 2.0 Vsl Pipeline has no Payment done stage). The newest deal in Appointment Booked was created 18 Dec, so today's bookings are 0 so far."
+   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). The newest deal in each of those stages was created 18 Dec or earlier, so today's bookings are 0 so far."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 136.16, equal to the account-level 136.16. Campaigns list covers December month-to-date spend (campaigns with spend since 1 Dec, ACTIVE or paused) per data/raw_today/README.md, so the three paused December campaigns are kept with their MTD figures."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 195.32, equal to the account-level 195.32. Campaigns list covers December month-to-date spend (campaigns with spend since 1 Dec, ACTIVE or paused) per data/raw_today/README.md, so the three paused December campaigns are kept with their MTD figures."
   },
   {
    "level": "warn",
