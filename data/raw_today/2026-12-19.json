@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "pulled_at": "2026-12-19T22:08:18+05:30",
+ "pulled_at": "2026-12-19T23:08:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 982.77, "impressions": 2614, "reach": 2423, "link_clicks": 52, "leads": 3, "purchases": 0},
+ "meta": {"spend": 1037.25, "impressions": 2854, "reach": 2647, "link_clicks": 56, "leads": 3, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 5,
@@ -13,12 +13,12 @@
  },
  "ad_sync_stale_days": 17,
  "notes": [
-  "Snapshot at 22:08 IST on 19 Dec 2026 (hourly run). Supersedes the 21:08 snapshot: Meta spend 917.28 to 982.77, impressions 2324 to 2614, reach 2168 to 2423, link clicks 48 to 52, Meta leads 2 to 3.",
-  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 5 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad, campaign 19Nov26), no tests, five different contact_ids. Same 5 as the 21:08 run. Final CRM-deduped leads = 5; Meta reports 3. Sanity check: 5 fills = 5 unique + 0 dropped.",
-  "Repeat check: contact 1c880850 also submitted on 29 Nov 2026 (November), so it counts once for December, today. Contact 3e5a8a11 has contact_source 'import' but its submission is a genuine Meta-ad form fill (fbclid present), so it is counted, as in the 21:08 run.",
+  "Snapshot at 23:08 IST on 19 Dec 2026 (hourly run). Supersedes the 22:08 snapshot: Meta spend 982.77 to 1037.25, impressions 2614 to 2854, reach 2423 to 2647, link clicks 52 to 56, Meta leads 3 to 3. Still a partial day (ends 24:00 IST).",
+  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 5 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad, campaign 19Nov26), no tests, five different contact_ids. Same 5 as the 22:08 run. Final CRM-deduped leads = 5; Meta reports 3. Sanity check: 5 fills = 5 unique + 0 dropped.",
+  "Contact 1c880850 also has a first touch on 29 Nov 2026; counted once in this day's window. Contact 3e5a8a11 has contact_source 'import' but its submission is a genuine Meta-ad form fill (fbclid present), so it is counted, as in earlier runs.",
   "Bookings: 0 deals created today (19 Dec IST). Appointment Booked newest created 18 Dec; Show up newest 12 Dec; No show up newest 15 Dec; Reschedule empty; Payment done and Won hold only Aug/Sep records. Bookings today = 0.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (17 days old), so ad_sync_stale_days = 17. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 982.77, equal to the account-level 982.77. The month-to-date list (1 to 19 Dec) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 1037.25, equal to the account-level 1037.25. The month-to-date list (1 to 19 Dec) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-19"},
  "campaigns": [
@@ -30,8 +30,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-19",
-   "spend_today": 982.77, "impressions_today": 2614, "clicks_today": 66, "ctr_today": 2.52,
-   "spend_mtd": 17012.98, "impressions_mtd": 45079, "clicks_mtd": 1145, "ctr_mtd": 2.54
+   "spend_today": 1037.25, "impressions_today": 2854, "clicks_today": 75, "ctr_today": 2.63,
+   "spend_mtd": 17067.5, "impressions_mtd": 45320, "clicks_mtd": 1154, "ctr_mtd": 2.55
   },
   {
    "id": "120252948403310412",
