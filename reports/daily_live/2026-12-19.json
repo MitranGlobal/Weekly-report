@@ -1,16 +1,16 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T18:08:00+05:30",
+ "generated_at": "2026-12-19T19:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 787.8,
-  "impressions": 1976.0,
-  "reach": 1845.0,
-  "link_clicks": 35.0,
+  "spend": 831.77,
+  "impressions": 2101.0,
+  "reach": 1971.0,
+  "link_clicks": 44.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-19",
-   "spend_today": 787.8,
-   "impressions_today": 1976,
-   "clicks_today": 45,
-   "ctr_today": 2.28,
-   "spend_mtd": 16817.92,
-   "impressions_mtd": 44440,
-   "clicks_mtd": 1124,
-   "ctr_mtd": 2.53
+   "spend_today": 831.77,
+   "impressions_today": 2101,
+   "clicks_today": 53,
+   "ctr_today": 2.52,
+   "spend_mtd": 16861.89,
+   "impressions_mtd": 44565,
+   "clicks_mtd": 1132,
+   "ctr_mtd": 2.54
   }
  ],
  "crm": {
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 4,
- "cost_per_lead": 196.95,
+ "cost_per_lead": 207.9425,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 2.0,
@@ -58,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 18:08 IST on 19 Dec 2026 (hourly run). Supersedes the 17:07 snapshot: Meta spend 734.91 to 787.80, impressions 1830 to 1976, reach 1714 to 1845, link clicks 32 to 35, Meta leads 2 (unchanged)."
+   "text": "Snapshot at 19:08 IST on 19 Dec 2026 (hourly run). Supersedes the 18:08 snapshot: Meta spend 787.80 to 831.77, impressions 1976 to 2101, reach 1845 to 1971, link clicks 35 to 44, Meta leads 2 (unchanged)."
   },
   {
    "level": "warn",
-   "text": "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned the same 4 form submissions, all Meta-ad visitors (has_fbclid true and utm_source fb-ad, campaign 19Nov26), no tests (no @mitranglobal.com addresses, no test names), four different contact_ids. Final CRM-deduped leads = 4; Meta reports 2. Sanity check: 4 fills = 4 unique + 0 dropped."
+   "text": "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 4 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad, campaign 19Nov26), no tests, four different contact_ids. Final CRM-deduped leads = 4; Meta reports 2. Sanity check: 4 fills = 4 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). Newest record in each stage was created 18 Dec or earlier; the Appointment Booked list (48 deals, 24 returned newest first) confirms it. Bookings today = 0."
+   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). Newest record in each stage was created 18 Dec or earlier. Bookings today = 0."
   },
   {
    "level": "warn",
@@ -74,11 +74,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, at 787.80 today, equal to the account-level 787.80. Paused December campaigns with month-to-date spend are left out of the campaigns array under this run's rule (ACTIVE or spending today only); the month-to-date figures for the active campaign are from a Dec 1-19 pull filtered to its id."
+   "text": "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, at 831.77 today, equal to the account-level 831.77. Paused December campaigns with month-to-date spend (10Dec26, 04dec26, 01Dec26) are left out of the campaigns array under this run's rule (ACTIVE or spending today only). The month-to-date figures for the active campaign come from a Dec 1-19 pull filtered to its id."
   },
   {
    "level": "warn",
-   "text": "Meta 'purchase' field is not available at account level (Meta returns it as unsupported there); purchases left at 0 as in earlier runs."
+   "text": "Meta 'purchase' field is not available at account level (omni_purchase returns null there); purchases left at 0 as in earlier runs."
   }
  ]
 }
