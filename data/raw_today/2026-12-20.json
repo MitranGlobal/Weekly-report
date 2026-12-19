@@ -1,33 +1,33 @@
 {
  "date": "2026-12-20",
- "pulled_at": "2026-12-20T04:08:00+05:30",
+ "pulled_at": "2026-12-20T05:08:16+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 84.07,
-  "impressions": 276,
-  "reach": 264,
-  "link_clicks": 1,
+  "spend": 98.55,
+  "impressions": 306,
+  "reach": 295,
+  "link_clicks": 2,
   "leads": 0,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 0,
-  "form_fills_meta": 0,
-  "leads_meta_unique": 0,
-  "bookings_created_today": 0
+  "form_fills_all": 1,
+  "form_fills_meta": 1,
+  "leads_meta_unique": 1,
+  "bookings_created_today": 1
  },
  "ad_sync_stale_days": 18,
  "notes": [
-  "Scheduled run at 04:08 IST on 20 Dec 2026, replacing the 03:07 snapshot. Meta (account 392337929851918, today only) shows ₹84.07 spent, 276 impressions, 264 reach and 1 link click so far today. Meta returned null for lead and omni_purchase, recorded as 0.",
-  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 0 form submissions. The run is about four hours into the India day, so a zero is expected this early.",
-  "Bookings: 0 deals created 20 Dec (IST). The newest Appointment Booked deal is dated 18 Dec; the newest Show up is 12 Dec; the newest No show up is 15 Dec; Reschedule is empty; the newest Payment done and Won deals are from Aug and Sep.",
+  "Scheduled run at 05:08 IST on 20 Dec 2026, replacing the 04:08 snapshot. Meta (account 392337929851918, today only) shows ₹98.55 spent, 306 impressions, 295 reach and 2 link clicks so far today. Meta returned null for lead and omni_purchase, recorded as 0.",
+  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 1 form submission (Meta ad, fb-ad, has_fbclid true, not a test; first appearance for this contact). Counted as 1 lead.",
+  "Bookings: 1 deal created in the 20 Dec India day: Anupam Pal (Appointment Booked, Workflow, not a test). The deal's created_at shows 2026-12-19 because the field is a UTC date; its contact submitted the form at 2026-12-19 23:27 UTC, which is 04:57 IST on 20 Dec, so it falls inside today's window. No other Appointment Booked, Reschedule, Show up, No show up, Payment done or Won deal is dated 20 Dec. Newest Show up is 12 Dec; newest No show up is 15 Dec; newest Payment done and Won deals are from Aug and Sep.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', with ad data last fully synced to 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live and are current. Only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, and it spent ₹84.07 today, which matches the account total of ₹84.07. The month-to-date list (1 to 20 Dec, amount spent above 0) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month, per data/raw_today/README.md."
+  "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, and it spent ₹98.55 today, which matches the account total of ₹98.55. The month-to-date list (1 to 20 Dec, amount spent above 0) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 84.07,
-   "impressions_today": 276,
-   "clicks_today": 1,
-   "ctr_today": 0.36,
-   "spend_mtd": 17211.06,
-   "impressions_mtd": 45906,
-   "clicks_mtd": 1161,
+   "spend_today": 98.55,
+   "impressions_today": 306,
+   "clicks_today": 3,
+   "ctr_today": 0.98,
+   "spend_mtd": 17225.54,
+   "impressions_mtd": 45936,
+   "clicks_mtd": 1163,
    "ctr_mtd": 2.53
   },
   {
