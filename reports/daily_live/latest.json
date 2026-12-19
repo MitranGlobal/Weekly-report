@@ -1,16 +1,16 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T13:10:00+05:30",
+ "generated_at": "2026-12-19T14:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 572.58,
-  "impressions": 1299.0,
-  "reach": 1234.0,
-  "link_clicks": 16.0,
+  "spend": 606.7,
+  "impressions": 1426.0,
+  "reach": 1351.0,
+  "link_clicks": 18.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-19",
-   "spend_today": 572.58,
-   "impressions_today": 1299,
-   "clicks_today": 22,
-   "ctr_today": 1.69,
-   "spend_mtd": 16602.53,
-   "impressions_mtd": 43761,
-   "clicks_mtd": 1101,
+   "spend_today": 606.7,
+   "impressions_today": 1426,
+   "clicks_today": 25,
+   "ctr_today": 1.75,
+   "spend_mtd": 16636.65,
+   "impressions_mtd": 43888,
+   "clicks_mtd": 1104,
    "ctr_mtd": 2.52
   }
  ],
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 190.86,
+ "cost_per_lead": 202.23333333333335,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -58,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 13:10 IST on 19 Dec 2026 (hourly run). Supersedes the 12:10 snapshot: Meta spend 525.37 to 572.58, impressions 1147 to 1299, reach 1076 to 1234, link clicks 13 to 16. Meta leads 1 (unchanged)."
+   "text": "Snapshot at about 14:10 IST on 19 Dec 2026 (hourly run). Supersedes the 13:10 snapshot: Meta spend 572.58 to 606.70, impressions 1299 to 1426, reach 1234 to 1351, link clicks 16 to 18. Meta leads 1 (unchanged)."
   },
   {
    "level": "warn",
-   "text": "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 3 form submissions, the same 3 as earlier today: all Meta-ad visitors (fbclid and fb-ad), none a test (names checked). Final CRM-deduped leads = 3; Meta reports 1. Sanity check: 3 fills = 3 unique + 0 dropped."
+   "text": "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 3 form submissions, the same 3 as earlier today: all Meta-ad visitors (fbclid and fb-ad), none a test (names and emails checked). Final CRM-deduped leads = 3; Meta reports 1. Sanity check: 3 fills = 3 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (19 Dec IST). Appointment Booked has 48 deals in total, of which the newest 24 were read (newest created 18 Dec); Show up (newest 12 Dec), No show up (newest 15 Dec), Reschedule and Won (none), and this pipeline has no Payment done stage. Bookings today = 0."
+   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up, Won or Payment done. Newest Appointment Booked deal was created 18 Dec; Reschedule has none; Show up newest 12 Dec; No show up newest 15 Dec. Bookings today = 0."
   },
   {
    "level": "warn",
@@ -74,7 +74,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 572.58, equal to the account-level 572.58. Paused December campaigns with month-to-date spend are left out of this file under this run's rule (ACTIVE or spending today only)."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 606.70, equal to the account-level 606.70. Paused December campaigns with month-to-date spend are left out of this file under this run's rule (ACTIVE or spending today only)."
   }
  ]
 }
