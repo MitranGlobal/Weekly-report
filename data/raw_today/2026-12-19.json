@@ -1,16 +1,16 @@
 {
  "date": "2026-12-19",
- "pulled_at": "2026-12-19T09:08:00+05:30",
+ "pulled_at": "2026-12-19T10:08:41+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 315.52,
-  "impressions": 676,
-  "reach": 646,
-  "link_clicks": 5,
+  "spend": 400.48,
+  "impressions": 829,
+  "reach": 753,
+  "link_clicks": 7,
   "leads": 0,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 17,
  "notes": [
-  "Snapshot at about 09:10 IST on 19 Dec 2026. Supersedes the 08:08 snapshot: Meta spend 252.87 to 315.52, impressions 540 to 676, reach 525 to 646, link clicks 3 to 5. Meta leads still null (0).",
-  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 2 form submissions (up from 1): Sunil Reddy (Pune), submitted 19 Dec 03:03 UTC, fb-ad with fbclid; and Aruna Raman (Madurai), submitted 19 Dec 00:02 UTC, fb-ad with fbclid. Neither is a test. Final CRM-deduped leads = 2; Meta reports 0. Sanity check: 2 fills = 2 unique + 0 dropped.",
-  "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up or Won. The 2.0 Vsl Pipeline has no Payment done stage. Newest Appointment Booked record was created 18 Dec.",
+  "Snapshot at about 10:10 IST on 19 Dec 2026. Supersedes the 09:08 snapshot: Meta spend 315.52 to 400.48, impressions 676 to 829, reach 646 to 753, link clicks 5 to 7. Meta leads still 0 (null).",
+  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned the same 2 form submissions as the 09:08 run: Sunil Reddy (Pune), 19 Dec 03:03 UTC, fb-ad with fbclid; and Aruna Raman (Madurai), 19 Dec 00:02 UTC, fb-ad with fbclid. Neither is a test. Her contact source is an import record, but the submission itself is a live Meta-ad fill, so it is counted. Final CRM-deduped leads = 2; Meta reports 0. Sanity check: 2 fills = 2 unique + 0 dropped.",
+  "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. Newest record in each of those stages was created before today.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded' (last full ad-data sync on 2 Dec 2026, 17 days old), so ad_sync_stale_days = 17. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 315.09, against 315.52 at account level (difference 0.43, within INR 1).",
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 400.48, equal to the account-level 400.48.",
   "Meta 'purchase' field is not available at account level; purchases left at 0 as in earlier runs."
  ],
  "campaigns_month_range": {
@@ -43,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 315.09,
-   "impressions_today": 672,
-   "clicks_today": 10,
-   "ctr_today": 1.49,
-   "spend_mtd": 16343.67,
-   "impressions_mtd": 43128,
-   "clicks_mtd": 1089,
-   "ctr_mtd": 2.53
+   "spend_today": 400.48,
+   "impressions_today": 829,
+   "clicks_today": 13,
+   "ctr_today": 1.57,
+   "spend_mtd": 16429.08,
+   "impressions_mtd": 43286,
+   "clicks_mtd": 1092,
+   "ctr_mtd": 2.52
   },
   {
    "id": "120252948403310412",

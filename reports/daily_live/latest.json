@@ -1,16 +1,16 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T09:08:00+05:30",
+ "generated_at": "2026-12-19T10:08:41+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 315.52,
-  "impressions": 676.0,
-  "reach": 646.0,
-  "link_clicks": 5.0,
+  "spend": 400.48,
+  "impressions": 829.0,
+  "reach": 753.0,
+  "link_clicks": 7.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 315.09,
-   "impressions_today": 672,
-   "clicks_today": 10,
-   "ctr_today": 1.49,
-   "spend_mtd": 16343.67,
-   "impressions_mtd": 43128,
-   "clicks_mtd": 1089,
-   "ctr_mtd": 2.53
+   "spend_today": 400.48,
+   "impressions_today": 829,
+   "clicks_today": 13,
+   "ctr_today": 1.57,
+   "spend_mtd": 16429.08,
+   "impressions_mtd": 43286,
+   "clicks_mtd": 1092,
+   "ctr_mtd": 2.52
   },
   {
    "id": "120252948403310412",
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 157.76,
+ "cost_per_lead": 200.24,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 0.0,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 09:10 IST on 19 Dec 2026. Supersedes the 08:08 snapshot: Meta spend 252.87 to 315.52, impressions 540 to 676, reach 525 to 646, link clicks 3 to 5. Meta leads still null (0)."
+   "text": "Snapshot at about 10:10 IST on 19 Dec 2026. Supersedes the 09:08 snapshot: Meta spend 315.52 to 400.48, impressions 676 to 829, reach 646 to 753, link clicks 5 to 7. Meta leads still 0 (null)."
   },
   {
    "level": "warn",
-   "text": "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 2 form submissions (up from 1): Sunil Reddy (Pune), submitted 19 Dec 03:03 UTC, fb-ad with fbclid; and Aruna Raman (Madurai), submitted 19 Dec 00:02 UTC, fb-ad with fbclid. Neither is a test. Final CRM-deduped leads = 2; Meta reports 0. Sanity check: 2 fills = 2 unique + 0 dropped."
+   "text": "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned the same 2 form submissions as the 09:08 run: Sunil Reddy (Pune), 19 Dec 03:03 UTC, fb-ad with fbclid; and Aruna Raman (Madurai), 19 Dec 00:02 UTC, fb-ad with fbclid. Neither is a test. Her contact source is an import record, but the submission itself is a live Meta-ad fill, so it is counted. Final CRM-deduped leads = 2; Meta reports 0. Sanity check: 2 fills = 2 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up or Won. The 2.0 Vsl Pipeline has no Payment done stage. Newest Appointment Booked record was created 18 Dec."
+   "text": "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. Newest record in each of those stages was created before today."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 315.09, against 315.52 at account level (difference 0.43, within INR 1)."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 400.48, equal to the account-level 400.48."
   },
   {
    "level": "warn",
