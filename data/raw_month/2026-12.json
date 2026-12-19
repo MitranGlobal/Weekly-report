@@ -1,233 +1,233 @@
 {
-  "month": "2026-12",
-  "account": {
-    "id": "392337929851918",
-    "name": "mitranglobal ad account"
+ "month": "2026-12",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "lead_methodology": "crm_deduped",
+ "bookings_available": true,
+ "bookings_methodology": "created_any_booked_stage",
+ "days": [
+  {
+   "date": "2026-12-01",
+   "meta": {
+    "spend": 2303.1,
+    "impressions": 7386,
+    "link_clicks": 112,
+    "leads": 0
+   },
+   "crm_leads_deduped": 10,
+   "bookings": 2
   },
-  "currency": "INR",
-  "lead_methodology": "crm_deduped",
-  "bookings_available": true,
-  "bookings_methodology": "created_any_booked_stage",
-  "days": [
-    {
-      "date": "2026-12-01",
-      "meta": {
-        "spend": 2303.1,
-        "impressions": 7386,
-        "link_clicks": 112,
-        "leads": 0
-      },
-      "crm_leads_deduped": 10,
-      "bookings": 2
-    },
-    {
-      "date": "2026-12-02",
-      "meta": {
-        "spend": 2051.28,
-        "impressions": 7069,
-        "link_clicks": 126,
-        "leads": 0
-      },
-      "crm_leads_deduped": 4,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-03",
-      "meta": {
-        "spend": 1144.29,
-        "impressions": 3920,
-        "link_clicks": 81,
-        "leads": 0
-      },
-      "crm_leads_deduped": 9,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-04",
-      "meta": {
-        "spend": 748.31,
-        "impressions": 1918,
-        "link_clicks": 25,
-        "leads": 0
-      },
-      "crm_leads_deduped": 3,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-05",
-      "meta": {
-        "spend": 1782.02,
-        "impressions": 5153,
-        "link_clicks": 85,
-        "leads": 0
-      },
-      "crm_leads_deduped": 13,
-      "bookings": 2
-    },
-    {
-      "date": "2026-12-06",
-      "meta": {
-        "spend": 1905.41,
-        "impressions": 5393,
-        "link_clicks": 85,
-        "leads": 0
-      },
-      "crm_leads_deduped": 9,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-07",
-      "meta": {
-        "spend": 1650.47,
-        "impressions": 4836,
-        "link_clicks": 68,
-        "leads": 0
-      },
-      "crm_leads_deduped": 3,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-08",
-      "meta": {
-        "spend": 1435.47,
-        "impressions": 4202,
-        "link_clicks": 63,
-        "leads": 0
-      },
-      "crm_leads_deduped": 7,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-09",
-      "meta": {
-        "spend": 944.46,
-        "impressions": 2863,
-        "link_clicks": 71,
-        "leads": 5
-      },
-      "crm_leads_deduped": 5,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-10",
-      "meta": {
-        "spend": 854.84,
-        "impressions": 2784,
-        "link_clicks": 54,
-        "leads": 4
-      },
-      "crm_leads_deduped": 5,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-11",
-      "meta": {
-        "spend": 290.28,
-        "impressions": 665,
-        "link_clicks": 13,
-        "leads": 2
-      },
-      "crm_leads_deduped": 3,
-      "bookings": 5
-    },
-    {
-      "date": "2026-12-12",
-      "meta": {
-        "spend": 1745.35,
-        "impressions": 4907,
-        "link_clicks": 71,
-        "leads": 4
-      },
-      "crm_leads_deduped": 5,
-      "bookings": 1
-    },
-    {
-      "date": "2026-12-13",
-      "meta": {
-        "spend": 859.33,
-        "impressions": 1795,
-        "link_clicks": 28,
-        "leads": 3
-      },
-      "crm_leads_deduped": 4,
-      "bookings": 1
-    },
-    {
-      "date": "2026-12-14",
-      "meta": {
-        "spend": 928.69,
-        "impressions": 1590,
-        "link_clicks": 27,
-        "leads": 2
-      },
-      "crm_leads_deduped": 6,
-      "bookings": 1
-    },
-    {
-      "date": "2026-12-15",
-      "meta": {
-        "spend": 1852.35,
-        "impressions": 3762,
-        "link_clicks": 68,
-        "leads": 7
-      },
-      "crm_leads_deduped": 7,
-      "bookings": 3
-    },
-    {
-      "date": "2026-12-16",
-      "meta": {
-        "spend": 1318.62,
-        "impressions": 3040,
-        "link_clicks": 58,
-        "leads": 5
-      },
-      "crm_leads_deduped": 5,
-      "bookings": 1
-    },
-    {
-      "date": "2026-12-17",
-      "meta": {
-        "spend": 1085.2,
-        "impressions": 2330,
-        "link_clicks": 55,
-        "leads": 5
-      },
-      "crm_leads_deduped": 7,
-      "bookings": 3
-    },
-    {
-      "date": "2026-12-18",
-      "meta": {
-        "spend": 1301.43,
-        "impressions": 2842,
-        "link_clicks": 65,
-        "leads": 3
-      },
-      "crm_leads_deduped": 4,
-      "bookings": 2
-    },
-    {
-      "date": "2026-12-19",
-      "meta": {
-        "spend": 1095.66,
-        "impressions": 3148,
-        "link_clicks": 63,
-        "leads": 3
-      },
-      "crm_leads_deduped": 5,
-      "bookings": 0
-    },
-    {
-      "date": "2026-12-20",
-      "meta": {
-        "spend": 68.37,
-        "impressions": 214,
-        "link_clicks": 1,
-        "leads": 0
-      },
-      "crm_leads_deduped": 0,
-      "bookings": 0
-    }
-  ]
+  {
+   "date": "2026-12-02",
+   "meta": {
+    "spend": 2051.28,
+    "impressions": 7069,
+    "link_clicks": 126,
+    "leads": 0
+   },
+   "crm_leads_deduped": 4,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-03",
+   "meta": {
+    "spend": 1144.29,
+    "impressions": 3920,
+    "link_clicks": 81,
+    "leads": 0
+   },
+   "crm_leads_deduped": 9,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-04",
+   "meta": {
+    "spend": 748.31,
+    "impressions": 1918,
+    "link_clicks": 25,
+    "leads": 0
+   },
+   "crm_leads_deduped": 3,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-05",
+   "meta": {
+    "spend": 1782.02,
+    "impressions": 5153,
+    "link_clicks": 85,
+    "leads": 0
+   },
+   "crm_leads_deduped": 13,
+   "bookings": 2
+  },
+  {
+   "date": "2026-12-06",
+   "meta": {
+    "spend": 1905.41,
+    "impressions": 5393,
+    "link_clicks": 85,
+    "leads": 0
+   },
+   "crm_leads_deduped": 9,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-07",
+   "meta": {
+    "spend": 1650.47,
+    "impressions": 4836,
+    "link_clicks": 68,
+    "leads": 0
+   },
+   "crm_leads_deduped": 3,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-08",
+   "meta": {
+    "spend": 1435.47,
+    "impressions": 4202,
+    "link_clicks": 63,
+    "leads": 0
+   },
+   "crm_leads_deduped": 7,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-09",
+   "meta": {
+    "spend": 944.46,
+    "impressions": 2863,
+    "link_clicks": 71,
+    "leads": 5
+   },
+   "crm_leads_deduped": 5,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-10",
+   "meta": {
+    "spend": 854.84,
+    "impressions": 2784,
+    "link_clicks": 54,
+    "leads": 4
+   },
+   "crm_leads_deduped": 5,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-11",
+   "meta": {
+    "spend": 290.28,
+    "impressions": 665,
+    "link_clicks": 13,
+    "leads": 2
+   },
+   "crm_leads_deduped": 3,
+   "bookings": 5
+  },
+  {
+   "date": "2026-12-12",
+   "meta": {
+    "spend": 1745.35,
+    "impressions": 4907,
+    "link_clicks": 71,
+    "leads": 4
+   },
+   "crm_leads_deduped": 5,
+   "bookings": 1
+  },
+  {
+   "date": "2026-12-13",
+   "meta": {
+    "spend": 859.33,
+    "impressions": 1795,
+    "link_clicks": 28,
+    "leads": 3
+   },
+   "crm_leads_deduped": 4,
+   "bookings": 1
+  },
+  {
+   "date": "2026-12-14",
+   "meta": {
+    "spend": 928.69,
+    "impressions": 1590,
+    "link_clicks": 27,
+    "leads": 2
+   },
+   "crm_leads_deduped": 6,
+   "bookings": 1
+  },
+  {
+   "date": "2026-12-15",
+   "meta": {
+    "spend": 1852.35,
+    "impressions": 3762,
+    "link_clicks": 68,
+    "leads": 7
+   },
+   "crm_leads_deduped": 7,
+   "bookings": 3
+  },
+  {
+   "date": "2026-12-16",
+   "meta": {
+    "spend": 1318.62,
+    "impressions": 3040,
+    "link_clicks": 58,
+    "leads": 5
+   },
+   "crm_leads_deduped": 5,
+   "bookings": 1
+  },
+  {
+   "date": "2026-12-17",
+   "meta": {
+    "spend": 1085.2,
+    "impressions": 2330,
+    "link_clicks": 55,
+    "leads": 5
+   },
+   "crm_leads_deduped": 7,
+   "bookings": 3
+  },
+  {
+   "date": "2026-12-18",
+   "meta": {
+    "spend": 1301.43,
+    "impressions": 2842,
+    "link_clicks": 65,
+    "leads": 3
+   },
+   "crm_leads_deduped": 4,
+   "bookings": 2
+  },
+  {
+   "date": "2026-12-19",
+   "meta": {
+    "spend": 1095.66,
+    "impressions": 3148,
+    "link_clicks": 63,
+    "leads": 3
+   },
+   "crm_leads_deduped": 5,
+   "bookings": 0
+  },
+  {
+   "date": "2026-12-20",
+   "meta": {
+    "spend": 78.46,
+    "impressions": 248,
+    "link_clicks": 1,
+    "leads": 0
+   },
+   "crm_leads_deduped": 0,
+   "bookings": 0
+  }
+ ]
 }

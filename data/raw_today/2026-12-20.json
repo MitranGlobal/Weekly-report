@@ -1,15 +1,15 @@
 {
  "date": "2026-12-20",
- "pulled_at": "2026-12-20T02:08:25+05:30",
+ "pulled_at": "2026-12-20T03:08:23+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 68.37,
-  "impressions": 214,
-  "reach": 206,
+  "spend": 78.46,
+  "impressions": 248,
+  "reach": 239,
   "link_clicks": 1,
   "leads": 0,
   "purchases": 0
@@ -23,10 +23,11 @@
  },
  "ad_sync_stale_days": 18,
  "notes": [
-  "Re-run at 02:10 IST on 20 Dec 2026, replacing the 01:08 snapshot. Meta shows ₹68.37 spent, 214 impressions, 206 reach and 1 link click so far today (Meta returned null for lead, recorded as 0). The CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 0 form submissions.",
-  "Bookings: 0 deals created 20 Dec (IST). Appointment Booked newest created 18 Dec; Reschedule and Won are empty; Show up newest 12 Dec; No show up newest 15 Dec; the 2.0 Vsl Pipeline has no Payment done stage.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, and it spent ₹68.35 today (account total ₹68.37, within ₹1). The month-to-date list (1 to 20 Dec, amount spent above 0) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
+  "Scheduled run at 03:07 IST on 20 Dec 2026, replacing the 02:08 snapshot. Meta (account 392337929851918, today only) shows ₹78.46 spent, 248 impressions, 239 reach and 1 link click so far today. Meta returned null for lead and omni_purchase, recorded as 0.",
+  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 0 form submissions. The run is only about three hours into the India day, so a zero is expected this early.",
+  "Bookings: 0 deals created 20 Dec (IST). The newest Appointment Booked deal is dated 18 Dec; Show up newest 12 Dec; No show up newest 15 Dec; Reschedule and Won are empty; the 2.0 Vsl Pipeline has no Payment done stage.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', with ad data last fully synced to 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live and are current. Only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+  "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, and it spent ₹78.46 today, which matches the account total of ₹78.46. The month-to-date list (1 to 20 Dec, amount spent above 0) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month, per data/raw_today/README.md."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -41,12 +42,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 68.35,
-   "impressions_today": 213,
+   "spend_today": 78.46,
+   "impressions_today": 248,
    "clicks_today": 1,
-   "ctr_today": 0.47,
-   "spend_mtd": 17195.34,
-   "impressions_mtd": 45843,
+   "ctr_today": 0.4,
+   "spend_mtd": 17205.45,
+   "impressions_mtd": 45878,
    "clicks_mtd": 1161,
    "ctr_mtd": 2.53
   },
