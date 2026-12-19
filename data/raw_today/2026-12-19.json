@@ -1,33 +1,33 @@
 {
  "date": "2026-12-19",
- "pulled_at": "2026-12-19T14:10:00+05:30",
+ "pulled_at": "2026-12-19T15:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 606.7,
-  "impressions": 1426,
-  "reach": 1351,
-  "link_clicks": 18,
+  "spend": 665.19,
+  "impressions": 1593,
+  "reach": 1495,
+  "link_clicks": 21,
   "leads": 1,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 3,
-  "form_fills_meta": 3,
-  "leads_meta_unique": 3,
+  "form_fills_all": 4,
+  "form_fills_meta": 4,
+  "leads_meta_unique": 4,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 17,
  "notes": [
-  "Snapshot at about 14:10 IST on 19 Dec 2026 (hourly run). Supersedes the 13:10 snapshot: Meta spend 572.58 to 606.70, impressions 1299 to 1426, reach 1234 to 1351, link clicks 16 to 18. Meta leads 1 (unchanged).",
-  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 3 form submissions, the same 3 as earlier today: all Meta-ad visitors (fbclid and fb-ad), none a test (names and emails checked). Final CRM-deduped leads = 3; Meta reports 1. Sanity check: 3 fills = 3 unique + 0 dropped.",
-  "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up, Won or Payment done. Newest Appointment Booked deal was created 18 Dec; Reschedule has none; Show up newest 12 Dec; No show up newest 15 Dec. Bookings today = 0.",
+  "Snapshot at about 15:10 IST on 19 Dec 2026 (hourly run). Supersedes the 14:10 snapshot: Meta spend 606.70 to 665.19, impressions 1426 to 1593, reach 1351 to 1495, link clicks 18 to 21. Meta leads 1 (unchanged).",
+  "CRM window 18 Dec 18:30 UTC to 19 Dec 18:30 UTC returned 4 form submissions: the same 3 as the 14:10 snapshot plus one from 00:02 UTC (05:32 IST, Aruna Raman) that was not in that pull. All 4 are Meta-ad visitors (fbclid and fb-ad), none a test, and each has a different contact_id; that contact has no other form submission. Final CRM-deduped leads = 4; Meta reports 1. Sanity check: 4 fills = 4 unique + 0 dropped.",
+  "Bookings: 0 deals created today (19 Dec IST) in Appointment Booked, Reschedule, Show up, No show up or Won. The 2.0 Vsl Pipeline has no Payment done stage; CC1 Qualified, CC2 Booked and Platinum Pitched are empty. Newest Appointment Booked deal was created 18 Dec (that list is capped at 24 of 48, newest first, so no 19 Dec record is missed). Bookings today = 0.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded' (last full ad-data sync on 2 Dec 2026, 17 days old), so ad_sync_stale_days = 17. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 606.70, equal to the account-level 606.70. Paused December campaigns with month-to-date spend are left out of this file under this run's rule (ACTIVE or spending today only)."
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 665.19, equal to the account-level 665.19. Paused December campaigns with month-to-date spend are left out of this file under this run's rule (ACTIVE or spending today only)."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-19",
-   "spend_today": 606.7,
-   "impressions_today": 1426,
-   "clicks_today": 25,
-   "ctr_today": 1.75,
-   "spend_mtd": 16636.65,
-   "impressions_mtd": 43888,
-   "clicks_mtd": 1104,
+   "spend_today": 665.19,
+   "impressions_today": 1593,
+   "clicks_today": 31,
+   "ctr_today": 1.95,
+   "spend_mtd": 16695.21,
+   "impressions_mtd": 44056,
+   "clicks_mtd": 1110,
    "ctr_mtd": 2.52
   }
  ]
