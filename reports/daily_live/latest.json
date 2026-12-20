@@ -1,17 +1,17 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T07:08:00+05:30",
+ "generated_at": "2026-12-20T08:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 204.57,
-  "impressions": 459.0,
-  "reach": 435.0,
-  "link_clicks": 5.0,
-  "leads": 1.0,
+  "spend": 271.77,
+  "impressions": 571.0,
+  "reach": 529.0,
+  "link_clicks": 7.0,
+  "leads": 2.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,65 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 204.57,
-   "impressions_today": 459,
-   "clicks_today": 8,
-   "ctr_today": 1.74,
-   "spend_mtd": 17331.61,
-   "impressions_mtd": 46090,
-   "clicks_mtd": 1168,
+   "spend_today": 271.77,
+   "impressions_today": 571,
+   "clicks_today": 9,
+   "ctr_today": 1.58,
+   "spend_mtd": 17398.84,
+   "impressions_mtd": 46205,
+   "clicks_mtd": 1169,
    "ctr_mtd": 2.53
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
-   "last_active": "2026-12-15",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 4284.88,
-   "impressions_mtd": 10589,
-   "clicks_mtd": 241,
-   "ctr_mtd": 2.28
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 3558.49,
-   "impressions_mtd": 11678,
-   "clicks_mtd": 261,
-   "ctr_mtd": 2.23
-  },
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
   }
  ],
  "crm": {
@@ -92,13 +41,13 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 2,
- "cost_per_lead": 102.285,
- "cost_per_booking": 204.57,
+ "cost_per_lead": 135.885,
+ "cost_per_booking": 271.77,
  "reconciliation": {
-  "meta_leads": 1.0,
+  "meta_leads": 2.0,
   "crm_leads_deduped": 2,
-  "match": false,
-  "gap": -1.0,
+  "match": true,
+  "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 07:07 IST on 20 Dec 2026, replacing the 06:10 snapshot. Meta (account 392337929851918, today only) shows ₹204.57 spent, 459 impressions, 435 reach and 5 link clicks so far today. Meta's lead count is 1 and omni_purchase returned null, recorded as 0."
+   "text": "Scheduled run at 08:09 IST on 20 Dec 2026, replacing the 07:07 snapshot. Meta (account 392337929851918, today only) shows ₹271.77 spent, 571 impressions, 529 reach and 7 link clicks so far today. Meta's lead count is 2; omni_purchase returned null, recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 2 form submissions, both Meta ad (fb-ad, has_fbclid true, not tests): Anupam Pal (23:27 UTC on 19 Dec, which is 04:57 IST on 20 Dec, already counted at 06:10) and Priyanka Jain (01:33 UTC on 20 Dec, which is 07:03 IST, new this run). Two distinct contacts, so the deduped count is 2."
+   "text": "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 2 form submissions, both Meta ad (fb-ad, has_fbclid true, not tests): Anupam Pal (23:27 UTC on 19 Dec, which is 04:57 IST on 20 Dec) and Priyanka Jain (01:33 UTC on 20 Dec, which is 07:03 IST). Two distinct contacts, so the deduped count is 2."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created in the 20 Dec India day: Anupam Pal (Appointment Booked, Workflow, not a test). Its created_at shows 2026-12-19 because the field is a UTC date. No other booked-stage deal (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won) is dated 2026-12-19 or 2026-12-20 UTC."
+   "text": "Bookings: 1 deal created in the 20 Dec India day: Anupam Pal (Appointment Booked, Workflow, not a test). Its created_at shows 2026-12-19 because the field is a UTC date. No deal in Appointment Booked, Reschedule, Show up or No show up has a created date of 2026-12-20, and Won and Payment done have none in this pipeline."
   },
   {
    "level": "warn",
@@ -125,7 +74,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign is 19Nov26, and it spent ₹204.57 today, which matches the account total of ₹204.57. The month-to-date list (1 to 20 Dec, amount spent above 0) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
+   "text": "Campaigns: the only ACTIVE campaign is 19Nov26, and it spent ₹271.77 today, which matches the account total of ₹271.77. Per this run's instructions the campaigns array holds only ACTIVE or same-day-spending campaigns, so the three paused December campaigns (10Dec26, 04dec26, 01Dec26), which spent nothing today, are left out of this file."
   }
  ]
 }
