@@ -1,17 +1,17 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T13:08:27+05:30",
+ "generated_at": "2026-12-20T14:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 606.75,
-  "impressions": 1127.0,
-  "reach": 1064.0,
-  "link_clicks": 22.0,
-  "leads": 4.0,
+  "spend": 650.56,
+  "impressions": 1201.0,
+  "reach": 1127.0,
+  "link_clicks": 23.0,
+  "leads": 5.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,80 +23,29 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 606.75,
-   "impressions_today": 1127,
-   "clicks_today": 28,
-   "ctr_today": 2.48,
-   "spend_mtd": 17733.93,
-   "impressions_mtd": 46768,
-   "clicks_mtd": 1188,
-   "ctr_mtd": 2.54
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
-   "last_active": "2026-12-15",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 4284.88,
-   "impressions_mtd": 10589,
-   "clicks_mtd": 241,
-   "ctr_mtd": 2.28
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 3558.49,
-   "impressions_mtd": 11678,
-   "clicks_mtd": 261,
-   "ctr_mtd": 2.23
-  },
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
+   "spend_today": 650.56,
+   "impressions_today": 1201,
+   "clicks_today": 34,
+   "ctr_today": 2.83,
+   "spend_mtd": 17777.74,
+   "impressions_mtd": 46843,
+   "clicks_mtd": 1194,
+   "ctr_mtd": 2.55
   }
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 4,
-  "form_fills_meta": 4,
-  "leads_meta_unique": 4,
-  "bookings_created_today": 2
+  "form_fills_all": 5,
+  "form_fills_meta": 5,
+  "leads_meta_unique": 5,
+  "bookings_created_today": 3
  },
- "final_lead_count": 4,
- "cost_per_lead": 151.6875,
- "cost_per_booking": 303.375,
+ "final_lead_count": 5,
+ "cost_per_lead": 130.112,
+ "cost_per_booking": 216.85333333333332,
  "reconciliation": {
-  "meta_leads": 4.0,
-  "crm_leads_deduped": 4,
+  "meta_leads": 5.0,
+  "crm_leads_deduped": 5,
   "match": true,
   "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -109,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 13:08 IST on 20 Dec 2026 (scheduled run, partial day, runs to 24:00 IST). Supersedes the 12:08 IST snapshot: Meta spend 543.84 to 606.75, impressions 1042 to 1127, reach 987 to 1064, link clicks 20 to 22, Meta leads 4 to 4."
+   "text": "Snapshot at 14:08 IST on 20 Dec 2026 (scheduled run, partial day, runs to 24:00 IST). Supersedes the 13:08 IST snapshot: Meta spend 606.75 to 650.56, impressions 1127 to 1201, reach 1064 to 1127, link clicks 22 to 23, Meta leads 4 to 5."
   },
   {
    "level": "warn",
-   "text": "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 4 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, four different contact_ids, each a first touch in this window. Final CRM-deduped leads = 4; Meta reports 4. Sanity check: 4 fills = 4 unique + 0 dropped."
+   "text": "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 5 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, five different contact_ids, each a first touch in this window (first_touch_at inside the window). Final CRM-deduped leads = 5; Meta reports 5. Sanity check: 5 fills = 5 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 2 deals created today (IST) in Appointment Booked: Madhumita Dutta Roy and Anupam Pal (Anupam's deal was created at 04:57 IST on 20 Dec; its UTC date shows 19 Dec). No Reschedule, Show up, No show up or Won deals were created today; Reschedule and Won hold no deals in the 2.0 Vsl Pipeline."
+   "text": "Bookings: 3 deals created today (IST) in Appointment Booked: Monicaa Vikkash (20 Dec), Madhumita Dutta Roy (20 Dec) and Anupam Pal (created 04:57 IST on 20 Dec; the CRM shows its UTC date, 19 Dec). No Reschedule, Show up, No show up, Payment done or Won deals were created today."
   },
   {
    "level": "warn",
@@ -125,7 +74,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 606.75, equal to the account-level 606.75. The month-to-date list (1 to 20 Dec) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
+   "text": "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 650.56, equal to the account-level 650.56. This run lists ACTIVE campaigns only, per the run rule, so the three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month are not in the campaigns array this time."
   }
  ]
 }
