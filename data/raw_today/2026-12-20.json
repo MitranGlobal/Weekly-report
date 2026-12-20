@@ -1,15 +1,15 @@
 {
  "date": "2026-12-20",
- "pulled_at": "2026-12-20T18:07:00+05:30",
+ "pulled_at": "2026-12-20T19:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 841.79,
-  "impressions": 1691,
-  "reach": 1552,
+  "spend": 864.26,
+  "impressions": 1755,
+  "reach": 1619,
   "link_clicks": 32,
   "leads": 5,
   "purchases": 0
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 18,
  "notes": [
-  "Snapshot at 18:07 IST on 20 Dec 2026 (scheduled run, partial day, runs to 24:00 IST). Supersedes the 17:07 IST snapshot: Meta spend 797.60 to 841.79, impressions 1572 to 1691, reach 1472 to 1552, link clicks 30 to 32, Meta leads 5 (unchanged).",
+  "Snapshot at 19:08 IST on 20 Dec 2026 (scheduled run, partial day, runs to 24:00 IST). Supersedes the 18:07 IST snapshot: Meta spend 841.79 to 864.26, impressions 1691 to 1755, reach 1552 to 1619, link clicks 32 to 32, Meta leads 5 (unchanged).",
   "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 5 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, five different contact_ids (Monicaa Vikkash, Madhumita Dutta Roy, sadiya banu, Priyanka Jain, Anupam Pal). Final CRM-deduped leads = 5; Meta reports 5. Sanity check: 5 fills = 5 unique + 0 dropped.",
-  "Bookings: 3 deals created today (IST) in Appointment Booked: Monicaa Vikkash and Madhumita Dutta Roy (CRM date 20 Dec), and Anupam Pal (CRM date 19 Dec, which is its UTC date; the lead came in at 04:57 IST on 20 Dec). No Reschedule, Show up, No show up, Payment done or Won deals were created today.",
+  "Bookings: 3 deals created today (IST) in Appointment Booked: Monicaa Vikkash and Madhumita Dutta Roy (CRM date 20 Dec), and Anupam Pal (CRM date 19 Dec, which is its UTC date; the lead came in at 04:57 IST on 20 Dec). No Reschedule, Show up, No show up, Payment done or Won deals were created today (Reschedule and Won are empty in the 2.0 Vsl Pipeline; Show up and No show up have nothing newer than 12 Dec).",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: month-to-date list (1–20 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, per data/raw_today/README.md. The run's own wording asked for ACTIVE only; the README rule was followed, so three paused December campaigns that spent earlier this month are included. Their total (28,263.55 MTD) differs from the account's own month-to-date spend (28,266.89) by ₹3.34."
+  "Campaigns: month-to-date list (1–20 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, per data/raw_today/README.md. Only one campaign (19Nov26) spent today. Campaigns MTD total 28,286.33 equals the account's own month-to-date spend 28,286.33 exactly."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 841.79,
-   "impressions_today": 1691,
-   "clicks_today": 42,
-   "ctr_today": 2.48,
-   "spend_mtd": 17968.99,
-   "impressions_mtd": 47336,
-   "clicks_mtd": 1202,
+   "spend_today": 864.26,
+   "impressions_today": 1755,
+   "clicks_today": 44,
+   "ctr_today": 2.51,
+   "spend_mtd": 17991.77,
+   "impressions_mtd": 47402,
+   "clicks_mtd": 1204,
    "ctr_mtd": 2.54
   },
   {
