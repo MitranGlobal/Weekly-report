@@ -7,7 +7,7 @@
  "currency": "INR",
  "lead_methodology": "crm_deduped",
  "bookings_available": true,
- "generated_at": "2026-12-20T18:38:46.779890+00:00",
+ "generated_at": "2026-12-20T19:39:30.305319+00:00",
  "notes": [
   "leads = CRM-deduped final count (Meta-ad visitors, tests removed, one contact counted once). meta_leads is Meta's own figure, kept only for reference \u2014 it undercounts, same as every other report in this repo.",
   "reach is intentionally not included: daily reach cannot be summed into a valid running total (it would double-count people reached on more than one day).",
@@ -39,220 +39,220 @@
   {
    "date": "2026-12-02",
    "day": {
-    "spend": 2051.28,
-    "impressions": 7069,
+    "spend": 2051.69,
+    "impressions": 7071,
     "link_clicks": 126,
     "meta_leads": 0,
     "leads": 4,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 4354.38,
-    "impressions": 14455,
+    "spend": 4354.79,
+    "impressions": 14457,
     "link_clicks": 238,
     "meta_leads": 0,
     "leads": 14,
     "bookings": 2,
-    "cost_per_lead": 311.03,
-    "cost_per_booking": 2177.19
+    "cost_per_lead": 311.06,
+    "cost_per_booking": 2177.39
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-03",
    "day": {
-    "spend": 1144.29,
-    "impressions": 3920,
+    "spend": 1147.31,
+    "impressions": 3929,
     "link_clicks": 81,
     "meta_leads": 0,
     "leads": 9,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 5498.67,
-    "impressions": 18375,
+    "spend": 5502.1,
+    "impressions": 18386,
     "link_clicks": 319,
     "meta_leads": 0,
     "leads": 23,
     "bookings": 2,
-    "cost_per_lead": 239.07,
-    "cost_per_booking": 2749.34
+    "cost_per_lead": 239.22,
+    "cost_per_booking": 2751.05
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-04",
    "day": {
-    "spend": 748.31,
-    "impressions": 1918,
+    "spend": 757.83,
+    "impressions": 1945,
     "link_clicks": 25,
     "meta_leads": 0,
     "leads": 3,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 6246.98,
-    "impressions": 20293,
+    "spend": 6259.93,
+    "impressions": 20331,
     "link_clicks": 344,
     "meta_leads": 0,
     "leads": 26,
     "bookings": 2,
-    "cost_per_lead": 240.27,
-    "cost_per_booking": 3123.49
+    "cost_per_lead": 240.77,
+    "cost_per_booking": 3129.97
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-05",
    "day": {
-    "spend": 1782.02,
-    "impressions": 5153,
-    "link_clicks": 85,
+    "spend": 1894.71,
+    "impressions": 5703,
+    "link_clicks": 91,
     "meta_leads": 0,
     "leads": 13,
     "bookings": 2
    },
    "cumulative": {
-    "spend": 8029.0,
-    "impressions": 25446,
-    "link_clicks": 429,
+    "spend": 8154.64,
+    "impressions": 26034,
+    "link_clicks": 435,
     "meta_leads": 0,
     "leads": 39,
     "bookings": 4,
-    "cost_per_lead": 205.87,
-    "cost_per_booking": 2007.25
+    "cost_per_lead": 209.09,
+    "cost_per_booking": 2038.66
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-06",
    "day": {
-    "spend": 1905.41,
-    "impressions": 5393,
-    "link_clicks": 85,
+    "spend": 2058.9,
+    "impressions": 5979,
+    "link_clicks": 94,
     "meta_leads": 0,
     "leads": 9,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 9934.41,
-    "impressions": 30839,
-    "link_clicks": 514,
+    "spend": 10213.54,
+    "impressions": 32013,
+    "link_clicks": 529,
     "meta_leads": 0,
     "leads": 48,
     "bookings": 4,
-    "cost_per_lead": 206.97,
-    "cost_per_booking": 2483.6
+    "cost_per_lead": 212.78,
+    "cost_per_booking": 2553.39
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-07",
    "day": {
-    "spend": 1650.47,
-    "impressions": 4836,
-    "link_clicks": 68,
+    "spend": 1657.5,
+    "impressions": 4879,
+    "link_clicks": 69,
     "meta_leads": 0,
     "leads": 3,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 11584.88,
-    "impressions": 35675,
-    "link_clicks": 582,
+    "spend": 11871.04,
+    "impressions": 36892,
+    "link_clicks": 598,
     "meta_leads": 0,
     "leads": 51,
     "bookings": 4,
-    "cost_per_lead": 227.15,
-    "cost_per_booking": 2896.22
+    "cost_per_lead": 232.77,
+    "cost_per_booking": 2967.76
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-08",
    "day": {
-    "spend": 1435.47,
-    "impressions": 4202,
-    "link_clicks": 63,
+    "spend": 1494.03,
+    "impressions": 4396,
+    "link_clicks": 68,
     "meta_leads": 0,
     "leads": 7,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 13020.35,
-    "impressions": 39877,
-    "link_clicks": 645,
+    "spend": 13365.07,
+    "impressions": 41288,
+    "link_clicks": 666,
     "meta_leads": 0,
     "leads": 58,
     "bookings": 4,
-    "cost_per_lead": 224.49,
-    "cost_per_booking": 3255.09
+    "cost_per_lead": 230.43,
+    "cost_per_booking": 3341.27
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-09",
    "day": {
-    "spend": 944.46,
-    "impressions": 2863,
-    "link_clicks": 71,
+    "spend": 1002.08,
+    "impressions": 3164,
+    "link_clicks": 80,
     "meta_leads": 5,
     "leads": 5,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 13964.81,
-    "impressions": 42740,
-    "link_clicks": 716,
+    "spend": 14367.15,
+    "impressions": 44452,
+    "link_clicks": 746,
     "meta_leads": 5,
     "leads": 63,
     "bookings": 4,
-    "cost_per_lead": 221.66,
-    "cost_per_booking": 3491.2
+    "cost_per_lead": 228.05,
+    "cost_per_booking": 3591.79
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-10",
    "day": {
-    "spend": 854.84,
-    "impressions": 2784,
+    "spend": 865.19,
+    "impressions": 2824,
     "link_clicks": 54,
     "meta_leads": 4,
     "leads": 5,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 14819.65,
-    "impressions": 45524,
-    "link_clicks": 770,
+    "spend": 15232.34,
+    "impressions": 47276,
+    "link_clicks": 800,
     "meta_leads": 9,
     "leads": 68,
     "bookings": 4,
-    "cost_per_lead": 217.94,
-    "cost_per_booking": 3704.91
+    "cost_per_lead": 224.01,
+    "cost_per_booking": 3808.09
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-11",
    "day": {
-    "spend": 290.28,
-    "impressions": 665,
-    "link_clicks": 13,
-    "meta_leads": 2,
+    "spend": 1183.12,
+    "impressions": 3043,
+    "link_clicks": 57,
+    "meta_leads": 8,
     "leads": 3,
     "bookings": 5
    },
    "cumulative": {
-    "spend": 15109.93,
-    "impressions": 46189,
-    "link_clicks": 783,
-    "meta_leads": 11,
+    "spend": 16415.46,
+    "impressions": 50319,
+    "link_clicks": 857,
+    "meta_leads": 17,
     "leads": 71,
     "bookings": 9,
-    "cost_per_lead": 212.82,
-    "cost_per_booking": 1678.88
+    "cost_per_lead": 231.2,
+    "cost_per_booking": 1823.94
    },
    "bookings_is_floor": false
   },
@@ -260,219 +260,219 @@
    "date": "2026-12-12",
    "day": {
     "spend": 1745.35,
-    "impressions": 4907,
+    "impressions": 4909,
     "link_clicks": 71,
     "meta_leads": 4,
     "leads": 5,
     "bookings": 1
    },
    "cumulative": {
-    "spend": 16855.28,
-    "impressions": 51096,
-    "link_clicks": 854,
-    "meta_leads": 15,
+    "spend": 18160.81,
+    "impressions": 55228,
+    "link_clicks": 928,
+    "meta_leads": 21,
     "leads": 76,
     "bookings": 10,
-    "cost_per_lead": 221.78,
-    "cost_per_booking": 1685.53
+    "cost_per_lead": 238.96,
+    "cost_per_booking": 1816.08
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-13",
    "day": {
-    "spend": 859.33,
-    "impressions": 1795,
+    "spend": 866.36,
+    "impressions": 1805,
     "link_clicks": 28,
     "meta_leads": 3,
     "leads": 4,
     "bookings": 1
    },
    "cumulative": {
-    "spend": 17714.61,
-    "impressions": 52891,
-    "link_clicks": 882,
-    "meta_leads": 18,
+    "spend": 19027.17,
+    "impressions": 57033,
+    "link_clicks": 956,
+    "meta_leads": 24,
     "leads": 80,
     "bookings": 11,
-    "cost_per_lead": 221.43,
-    "cost_per_booking": 1610.42
+    "cost_per_lead": 237.84,
+    "cost_per_booking": 1729.74
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-14",
    "day": {
-    "spend": 928.69,
-    "impressions": 1590,
-    "link_clicks": 27,
-    "meta_leads": 2,
+    "spend": 1485.06,
+    "impressions": 3014,
+    "link_clicks": 53,
+    "meta_leads": 3,
     "leads": 6,
     "bookings": 1
    },
    "cumulative": {
-    "spend": 18643.3,
-    "impressions": 54481,
-    "link_clicks": 909,
-    "meta_leads": 20,
+    "spend": 20512.23,
+    "impressions": 60047,
+    "link_clicks": 1009,
+    "meta_leads": 27,
     "leads": 86,
     "bookings": 12,
-    "cost_per_lead": 216.78,
-    "cost_per_booking": 1553.61
+    "cost_per_lead": 238.51,
+    "cost_per_booking": 1709.35
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-15",
    "day": {
-    "spend": 1852.35,
-    "impressions": 3762,
-    "link_clicks": 68,
-    "meta_leads": 7,
+    "spend": 1940.85,
+    "impressions": 4008,
+    "link_clicks": 71,
+    "meta_leads": 8,
     "leads": 7,
     "bookings": 3
    },
    "cumulative": {
-    "spend": 20495.65,
-    "impressions": 58243,
-    "link_clicks": 977,
-    "meta_leads": 27,
+    "spend": 22453.08,
+    "impressions": 64055,
+    "link_clicks": 1080,
+    "meta_leads": 35,
     "leads": 93,
     "bookings": 15,
-    "cost_per_lead": 220.38,
-    "cost_per_booking": 1366.38
+    "cost_per_lead": 241.43,
+    "cost_per_booking": 1496.87
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-16",
    "day": {
-    "spend": 1318.62,
-    "impressions": 3040,
-    "link_clicks": 58,
+    "spend": 1376.43,
+    "impressions": 3171,
+    "link_clicks": 59,
     "meta_leads": 5,
     "leads": 5,
     "bookings": 1
    },
    "cumulative": {
-    "spend": 21814.27,
-    "impressions": 61283,
-    "link_clicks": 1035,
-    "meta_leads": 32,
+    "spend": 23829.51,
+    "impressions": 67226,
+    "link_clicks": 1139,
+    "meta_leads": 40,
     "leads": 98,
     "bookings": 16,
-    "cost_per_lead": 222.59,
-    "cost_per_booking": 1363.39
+    "cost_per_lead": 243.16,
+    "cost_per_booking": 1489.34
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-17",
    "day": {
-    "spend": 1085.2,
-    "impressions": 2330,
-    "link_clicks": 55,
+    "spend": 1186.94,
+    "impressions": 2557,
+    "link_clicks": 57,
     "meta_leads": 5,
     "leads": 7,
     "bookings": 3
    },
    "cumulative": {
-    "spend": 22899.47,
-    "impressions": 63613,
-    "link_clicks": 1090,
-    "meta_leads": 37,
+    "spend": 25016.45,
+    "impressions": 69783,
+    "link_clicks": 1196,
+    "meta_leads": 45,
     "leads": 105,
     "bookings": 19,
-    "cost_per_lead": 218.09,
-    "cost_per_booking": 1205.24
+    "cost_per_lead": 238.25,
+    "cost_per_booking": 1316.66
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-18",
    "day": {
-    "spend": 1301.43,
-    "impressions": 2842,
-    "link_clicks": 65,
-    "meta_leads": 3,
+    "spend": 1308.36,
+    "impressions": 2873,
+    "link_clicks": 66,
+    "meta_leads": 4,
     "leads": 4,
     "bookings": 2
    },
    "cumulative": {
-    "spend": 24200.9,
-    "impressions": 66455,
-    "link_clicks": 1155,
-    "meta_leads": 40,
+    "spend": 26324.81,
+    "impressions": 72656,
+    "link_clicks": 1262,
+    "meta_leads": 49,
     "leads": 109,
     "bookings": 21,
-    "cost_per_lead": 222.03,
-    "cost_per_booking": 1152.42
+    "cost_per_lead": 241.51,
+    "cost_per_booking": 1253.56
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-19",
    "day": {
-    "spend": 1095.66,
-    "impressions": 3148,
+    "spend": 1098.96,
+    "impressions": 3183,
     "link_clicks": 63,
     "meta_leads": 3,
     "leads": 5,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 25296.56,
-    "impressions": 69603,
-    "link_clicks": 1218,
-    "meta_leads": 43,
+    "spend": 27423.77,
+    "impressions": 75839,
+    "link_clicks": 1325,
+    "meta_leads": 52,
     "leads": 114,
     "bookings": 21,
-    "cost_per_lead": 221.9,
-    "cost_per_booking": 1204.6
+    "cost_per_lead": 240.56,
+    "cost_per_booking": 1305.89
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-20",
    "day": {
-    "spend": 1111.35,
-    "impressions": 2396,
-    "link_clicks": 40,
+    "spend": 1160.5,
+    "impressions": 2591,
+    "link_clicks": 41,
     "meta_leads": 6,
     "leads": 6,
     "bookings": 3
    },
    "cumulative": {
-    "spend": 26407.91,
-    "impressions": 71999,
-    "link_clicks": 1258,
-    "meta_leads": 49,
+    "spend": 28584.27,
+    "impressions": 78430,
+    "link_clicks": 1366,
+    "meta_leads": 58,
     "leads": 120,
     "bookings": 24,
-    "cost_per_lead": 220.07,
-    "cost_per_booking": 1100.33
+    "cost_per_lead": 238.2,
+    "cost_per_booking": 1191.01
    },
    "bookings_is_floor": false
   },
   {
    "date": "2026-12-21",
    "day": {
-    "spend": 0.0,
-    "impressions": 0,
-    "link_clicks": 0,
+    "spend": 34.76,
+    "impressions": 121,
+    "link_clicks": 1,
     "meta_leads": 0,
     "leads": 0,
     "bookings": 0
    },
    "cumulative": {
-    "spend": 26407.91,
-    "impressions": 71999,
-    "link_clicks": 1258,
-    "meta_leads": 49,
+    "spend": 28619.03,
+    "impressions": 78551,
+    "link_clicks": 1367,
+    "meta_leads": 58,
     "leads": 120,
     "bookings": 24,
-    "cost_per_lead": 220.07,
-    "cost_per_booking": 1100.33
+    "cost_per_lead": 238.49,
+    "cost_per_booking": 1192.46
    },
    "bookings_is_floor": false
   }

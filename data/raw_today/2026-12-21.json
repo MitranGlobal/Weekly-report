@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "pulled_at": "2026-12-21T00:08:42+05:30",
+ "pulled_at": "2026-12-21T01:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0,
-  "impressions": 0,
-  "reach": 0,
-  "link_clicks": 0,
+  "spend": 34.76,
+  "impressions": 121,
+  "reach": 104,
+  "link_clicks": 1,
   "leads": 0,
   "purchases": 0
  },
@@ -23,11 +23,12 @@
  },
  "ad_sync_stale_days": 19,
  "notes": [
-  "Snapshot at the first hourly run of 21 Dec 2026 IST (fired 00:07 IST, so the day has just started). Meta returned no delivery for 21 Dec yet, so spend, impressions, reach, link clicks and leads are zero. The CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned no form submissions yet.",
-  "Bookings: none of the stages checked (Appointment Booked, Reschedule, Show up, No show up, Won) has a deal dated 21 Dec; the latest deals are dated 20 Dec. The 2.0 Vsl Pipeline has no 'Payment done' stage, so that stage was not counted. Bookings today = 0.",
-  "Meta 20 Dec re-pulled this run: full-day spend 1,160.23, impressions 2,587, reach 2,292, link clicks 41, Meta leads 6. This is higher than the 23:08 IST snapshot (spend 1,111.35, impressions 2,396, link clicks 40). The 20 Dec monthly row was not changed in this run.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync 2 Dec 2026 (19 days old), so ad_sync_stale_days = 19. Today's Meta figures were pulled live; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: README's two pulls merged. Today's ACTIVE slice has only 19Nov26, with no delivery yet today. The month-to-date list (1–21 Dec, every campaign with spend, paused included) is sorted by spend_mtd. The run prompt asked for ACTIVE or same-day-spending rows only; the README format was followed, as on 20 Dec."
+  "Snapshot at 01:08 IST on 21 Dec 2026 (scheduled hourly run; the day has just started, so figures are partial). Meta spend 34.76, impressions 121, reach 104, link clicks 1, Meta leads 0. All of today's spend is on the 19Nov26 campaign, and the campaign-level pull matches the account total.",
+  "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned no form submissions so far. A wider check from 19 Dec 18:30 UTC returned 6 submissions in total, the same six as the 20 Dec window, with none after 20 Dec 18:30 UTC. Final CRM-deduped leads = 0; Meta reports 0. Sanity check: 0 fills = 0 unique + 0 dropped.",
+  "Bookings: 0 deals created today (IST). The Appointment Booked list (51 deals) has a newest created date of 20 Dec; Reschedule and Won have no deals; Show up (newest 12 Dec) and No show up (newest 15 Dec) have nothing from today. The 2.0 Vsl Pipeline has no 'Payment done' stage, so that stage was not counted. Bookings today = 0.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync 2 Dec 2026 (19 days old), so ad_sync_stale_days = 19. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+  "Campaigns: README's two pulls merged. Today's ACTIVE slice has only 19Nov26 (spend 34.76). The month-to-date list (1–21 Dec 2026, every campaign with spend, paused included) is sorted by spend_mtd. The run prompt asked for ACTIVE or same-day-spending rows only; the README format was followed, as on 20 Dec. MTD campaign total from the campaign pull: 28,619.03.",
+  "Monthly file: a fresh read-only Meta pull for 1–21 Dec (daily rows) showed the stored Meta columns for 2–20 Dec were stale (earlier partial pulls; e.g. 11 Dec stored at 290 vs 1,183 now). The Meta columns (spend, impressions, link clicks, Meta leads) for those days were replaced with the fresh figures; the month total now equals Meta's own account total for 1–21 Dec (spend 28,619.03, impressions 78,551, link clicks 1,367, Meta leads 58). CRM leads and bookings were not re-pulled for past days and are unchanged."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -41,14 +42,14 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-20",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 18289.44,
-   "impressions_mtd": 48238,
-   "clicks_mtd": 1222,
+   "last_active": "2026-12-21",
+   "spend_today": 34.76,
+   "impressions_today": 121,
+   "clicks_today": 1,
+   "ctr_today": 0.83,
+   "spend_mtd": 18324.47,
+   "impressions_mtd": 48363,
+   "clicks_mtd": 1223,
    "ctr_mtd": 2.53
   },
   {
