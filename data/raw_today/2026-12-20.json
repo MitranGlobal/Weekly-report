@@ -1,16 +1,16 @@
 {
  "date": "2026-12-20",
- "pulled_at": "2026-12-20T09:10:00+05:30",
+ "pulled_at": "2026-12-20T10:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 369.56,
-  "impressions": 674,
-  "reach": 620,
-  "link_clicks": 9,
+  "spend": 444.17,
+  "impressions": 821,
+  "reach": 763,
+  "link_clicks": 15,
   "leads": 2,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 18,
  "notes": [
-  "Snapshot at 09:10 IST on 20 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for 20 Dec only.",
-  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 2 form submissions, both Meta-ad visitors (has_fbclid true, utm_source fb-ad, campaign 19Nov26), no tests, two different contact_ids (5b51cea0, d70302e4). Final CRM-deduped leads = 2; Meta reports 2. Sanity check: 2 fills = 2 unique + 0 dropped.",
-  "Bookings: 1. Anupam Pal (contact d70302e4, also one of today's form fills) is in Appointment Booked with created_at 2026-12-19. It was not in the 23:08 IST run, so it was created after 17:38 UTC on 19 Dec, most likely at 04:57 IST on 20 Dec when the form was submitted; counted in today's bucket. No other stage has a deal created 19 or 20 Dec (Show up newest 12 Dec, No show up newest 15 Dec, Payment done and Won hold only Aug/Sep records, Reschedule empty).",
+  "Snapshot at 10:10 IST on 20 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for 20 Dec only (time_range 20 Dec, account 392337929851918). Supersedes the 09:10 IST snapshot: Meta spend 369.56 to 444.17, impressions 674 to 821, reach 620 to 763, link clicks 9 to 15, Meta leads 2 to 2.",
+  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 2 form submissions, both Meta-ad visitors (has_fbclid true, utm_source fb-ad, campaign 19Nov26), no tests, two different contact_ids (5b51cea0, d70302e4). Same 2 as the 09:10 run. Final CRM-deduped leads = 2; Meta reports 2. Sanity check: 2 fills = 2 unique + 0 dropped.",
+  "Bookings: 1. Anupam Pal (contact d70302e4, also one of today's form fills) is in Appointment Booked with created_at 2026-12-19 (UTC date). Their form fill was 23:27 UTC on 19 Dec = 04:57 IST on 20 Dec, and the deal was created after the 23:08 IST snapshot, so it sits in today's IST bucket, as in the 09:10 run. No other deal in any booked stage was created 19 or 20 Dec (Show up newest 12 Dec, No show up newest 15 Dec, Payment done and Won hold only Aug/Sep records, Reschedule empty).",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 369.56, equal to the account-level 369.56. The month-to-date list (1 to 20 Dec) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 444.17, equal to the account-level 444.17. The month-to-date list (1 to 20 Dec) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,14 +42,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 369.56,
-   "impressions_today": 674,
-   "clicks_today": 13,
-   "ctr_today": 1.93,
-   "spend_mtd": 17496.63,
-   "impressions_mtd": 46310,
-   "clicks_mtd": 1173,
-   "ctr_mtd": 2.53
+   "spend_today": 444.17,
+   "impressions_today": 821,
+   "clicks_today": 20,
+   "ctr_today": 2.44,
+   "spend_mtd": 17571.35,
+   "impressions_mtd": 46460,
+   "clicks_mtd": 1180,
+   "ctr_mtd": 2.54
   },
   {
    "id": "120252948403310412",
