@@ -1,16 +1,16 @@
 {
  "date": "2026-12-20",
- "pulled_at": "2026-12-20T08:09:00+05:30",
+ "pulled_at": "2026-12-20T09:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 271.77,
-  "impressions": 571,
-  "reach": 529,
-  "link_clicks": 7,
+  "spend": 369.56,
+  "impressions": 674,
+  "reach": 620,
+  "link_clicks": 9,
   "leads": 2,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 18,
  "notes": [
-  "Scheduled run at 08:09 IST on 20 Dec 2026, replacing the 07:07 snapshot. Meta (account 392337929851918, today only) shows ₹271.77 spent, 571 impressions, 529 reach and 7 link clicks so far today. Meta's lead count is 2; omni_purchase returned null, recorded as 0.",
-  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 2 form submissions, both Meta ad (fb-ad, has_fbclid true, not tests): Anupam Pal (23:27 UTC on 19 Dec, which is 04:57 IST on 20 Dec) and Priyanka Jain (01:33 UTC on 20 Dec, which is 07:03 IST). Two distinct contacts, so the deduped count is 2.",
-  "Bookings: 1 deal created in the 20 Dec India day: Anupam Pal (Appointment Booked, Workflow, not a test). Its created_at shows 2026-12-19 because the field is a UTC date. No deal in Appointment Booked, Reschedule, Show up or No show up has a created date of 2026-12-20, and Won and Payment done have none in this pipeline.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded', with ad data last fully synced to 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live and are current. Only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: the only ACTIVE campaign is 19Nov26, and it spent ₹271.77 today, which matches the account total of ₹271.77. Per this run's instructions the campaigns array holds only ACTIVE or same-day-spending campaigns, so the three paused December campaigns (10Dec26, 04dec26, 01Dec26), which spent nothing today, are left out of this file."
+  "Snapshot at 09:10 IST on 20 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for 20 Dec only.",
+  "CRM window 19 Dec 18:30 UTC to 20 Dec 18:30 UTC returned 2 form submissions, both Meta-ad visitors (has_fbclid true, utm_source fb-ad, campaign 19Nov26), no tests, two different contact_ids (5b51cea0, d70302e4). Final CRM-deduped leads = 2; Meta reports 2. Sanity check: 2 fills = 2 unique + 0 dropped.",
+  "Bookings: 1. Anupam Pal (contact d70302e4, also one of today's form fills) is in Appointment Booked with created_at 2026-12-19. It was not in the 23:08 IST run, so it was created after 17:38 UTC on 19 Dec, most likely at 04:57 IST on 20 Dec when the form was submitted; counted in today's bucket. No other stage has a deal created 19 or 20 Dec (Show up newest 12 Dec, No show up newest 15 Dec, Payment done and Won hold only Aug/Sep records, Reschedule empty).",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (18 days old), so ad_sync_stale_days = 18. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+  "Campaign reconciliation: the only ACTIVE campaign with spend today is 19Nov26 at 369.56, equal to the account-level 369.56. The month-to-date list (1 to 20 Dec) adds three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent earlier this month."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,14 +42,65 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-20",
-   "spend_today": 271.77,
-   "impressions_today": 571,
-   "clicks_today": 9,
-   "ctr_today": 1.58,
-   "spend_mtd": 17398.84,
-   "impressions_mtd": 46205,
-   "clicks_mtd": 1169,
+   "spend_today": 369.56,
+   "impressions_today": 674,
+   "clicks_today": 13,
+   "ctr_today": 1.93,
+   "spend_mtd": 17496.63,
+   "impressions_mtd": 46310,
+   "clicks_mtd": 1173,
    "ctr_mtd": 2.53
+  },
+  {
+   "id": "120252948403310412",
+   "name": "Schedule | ADV | Video | 10Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-10",
+   "last_active": "2026-12-15",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 4284.88,
+   "impressions_mtd": 10589,
+   "clicks_mtd": 241,
+   "ctr_mtd": 2.28
+  },
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-04",
+   "last_active": "2026-12-08",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 3558.49,
+   "impressions_mtd": 11678,
+   "clicks_mtd": 261,
+   "ctr_mtd": 2.23
+  },
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-12-03",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2451.19,
+   "impressions_mtd": 7921,
+   "clicks_mtd": 252,
+   "ctr_mtd": 3.18
   }
  ]
 }
