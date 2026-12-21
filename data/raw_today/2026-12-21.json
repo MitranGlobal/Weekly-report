@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "pulled_at": "2026-12-21T16:15:00+05:30",
+ "pulled_at": "2026-12-21T17:08:57+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 652.89,
-  "impressions": 1328,
-  "reach": 1242,
-  "link_clicks": 29,
+  "spend": 676.51,
+  "impressions": 1440,
+  "reach": 1324,
+  "link_clicks": 31,
   "leads": 3,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 19,
  "notes": [
-  "Snapshot at about 16:15 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 15:10 IST snapshot: Meta spend 623.80 to 652.89, impressions 1245 to 1328, reach 1164 to 1242, link clicks 27 to 29, Meta leads 2 to 3; CRM-deduped leads 2 to 3.",
-  "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, three different contact_ids (e7e8c59d new since 15:10 IST, 30748a8d and 5693b164 already counted). Sanity check: 3 fills = 3 kept + 0 dropped. Final CRM-deduped leads = 3; Meta reports 3.",
+  "Snapshot at about 17:08 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 16:15 IST snapshot: Meta spend 652.89 to 676.51, impressions 1328 to 1440, reach 1242 to 1324, link clicks 29 to 31; Meta leads stay at 3.",
+  "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, three different contact_ids. Sanity check: 3 fills = 3 kept + 0 dropped. Final CRM-deduped leads = 3; Meta reports 3.",
   "Bookings: 0 deals created on 21 Dec. Newest created_at per booking stage: Appointment Booked 20 Dec, Reschedule none, Show up 16 Dec, No show up 18 Dec, Payment done 6 Sep, Won 3 Sep. Bookings today = 0.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026, so ad_sync_stale_days = 19. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier 21 Dec runs). Only 19Nov26 spent today (652.89, matching the account total). Campaign MTD total from the campaign pull: 29,239.59."
+  "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier 21 Dec runs). Only 19Nov26 spent today (676.51, matching the account total). Campaign MTD total from the campaign pull: 29,263.21."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-21",
-   "spend_today": 652.89,
-   "impressions_today": 1328,
-   "clicks_today": 30,
-   "ctr_today": 2.26,
-   "spend_mtd": 18945.03,
-   "impressions_mtd": 49584,
-   "clicks_mtd": 1252,
+   "spend_today": 676.51,
+   "impressions_today": 1440,
+   "clicks_today": 33,
+   "ctr_today": 2.29,
+   "spend_mtd": 18968.65,
+   "impressions_mtd": 49696,
+   "clicks_mtd": 1255,
    "ctr_mtd": 2.53
   },
   {

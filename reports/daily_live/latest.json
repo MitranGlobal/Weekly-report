@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T16:15:00+05:30",
+ "generated_at": "2026-12-21T17:08:57+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 652.89,
-  "impressions": 1328.0,
-  "reach": 1242.0,
-  "link_clicks": 29.0,
+  "spend": 676.51,
+  "impressions": 1440.0,
+  "reach": 1324.0,
+  "link_clicks": 31.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-21",
-   "spend_today": 652.89,
-   "impressions_today": 1328,
-   "clicks_today": 30,
-   "ctr_today": 2.26,
-   "spend_mtd": 18945.03,
-   "impressions_mtd": 49584,
-   "clicks_mtd": 1252,
+   "spend_today": 676.51,
+   "impressions_today": 1440,
+   "clicks_today": 33,
+   "ctr_today": 2.29,
+   "spend_mtd": 18968.65,
+   "impressions_mtd": 49696,
+   "clicks_mtd": 1255,
    "ctr_mtd": 2.53
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 217.63,
+ "cost_per_lead": 225.50333333333333,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 16:15 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 15:10 IST snapshot: Meta spend 623.80 to 652.89, impressions 1245 to 1328, reach 1164 to 1242, link clicks 27 to 29, Meta leads 2 to 3; CRM-deduped leads 2 to 3."
+   "text": "Snapshot at about 17:08 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 16:15 IST snapshot: Meta spend 652.89 to 676.51, impressions 1328 to 1440, reach 1242 to 1324, link clicks 29 to 31; Meta leads stay at 3."
   },
   {
    "level": "warn",
-   "text": "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, three different contact_ids (e7e8c59d new since 15:10 IST, 30748a8d and 5693b164 already counted). Sanity check: 3 fills = 3 kept + 0 dropped. Final CRM-deduped leads = 3; Meta reports 3."
+   "text": "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, three different contact_ids. Sanity check: 3 fills = 3 kept + 0 dropped. Final CRM-deduped leads = 3; Meta reports 3."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier 21 Dec runs). Only 19Nov26 spent today (652.89, matching the account total). Campaign MTD total from the campaign pull: 29,239.59."
+   "text": "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier 21 Dec runs). Only 19Nov26 spent today (676.51, matching the account total). Campaign MTD total from the campaign pull: 29,263.21."
   }
  ]
 }
