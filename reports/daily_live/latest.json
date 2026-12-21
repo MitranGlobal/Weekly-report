@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T05:10:00+05:30",
+ "generated_at": "2026-12-21T06:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 75.07,
-  "impressions": 234.0,
-  "reach": 224.0,
-  "link_clicks": 2.0,
+  "spend": 103.83,
+  "impressions": 276.0,
+  "reach": 257.0,
+  "link_clicks": 3.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-21",
-   "spend_today": 75.07,
-   "impressions_today": 234,
-   "clicks_today": 2,
-   "ctr_today": 0.85,
-   "spend_mtd": 18364.78,
-   "impressions_mtd": 48477,
-   "clicks_mtd": 1224,
+   "spend_today": 103.83,
+   "impressions_today": 276,
+   "clicks_today": 3,
+   "ctr_today": 1.09,
+   "spend_mtd": 18393.54,
+   "impressions_mtd": 48519,
+   "clicks_mtd": 1225,
    "ctr_mtd": 2.52
   },
   {
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 05:10 IST on 21 Dec 2026 (hourly scheduled run, early in the India day; runs to 24:00 IST). Supersedes the 04:08 IST snapshot: Meta spend 64.12 to 75.07, impressions 208 to 234, reach 202 to 224, link clicks 1 to 2. Meta leads still 0."
+   "text": "Snapshot at 06:10 IST on 21 Dec 2026 (hourly scheduled run, early in the India day; runs to 24:00 IST). Supersedes the 05:10 IST snapshot: Meta spend 75.07 to 103.83, impressions 234 to 276, reach 224 to 257, link clicks 2 to 3. Meta leads still 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 0 form submissions (re-checked at 05:10 IST, with the form filter and without it). Final CRM-deduped leads = 0; Meta reports 0. Sanity check: 0 fills = 0 unique + 0 dropped."
+   "text": "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 0 form submissions (checked with the form filter and without it). Final CRM-deduped leads = 0; Meta reports 0. Sanity check: 0 fills = 0 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created today (IST). Checked Appointment Booked (51 deals, newest created 20 Dec) and every other lead and customer stage by created date: the only 20 Dec deals are Monicaa Vikkash and Madhumita Dutta Roy (already counted in the 20 Dec IST day) plus new-lead records (Pavithra, sadiya banu, Priyanka Jain) that are not bookings. Bookings today = 0."
+   "text": "Bookings: 0 deals created today (IST), counted under the README rule (Appointment Booked or any later booked stage). Appointment Booked (51 deals, newest created 20 Dec), Reschedule (none), Show up (newest 12 Dec), No show up (newest 15 Dec), Payment done (newest 6 Sep), Won (newest 3 Sep). Nothing created 21 Dec. Bookings today = 0."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: this run's scheduled prompt asked for ACTIVE-only rows, but data/raw_today/README.md and the Live campaigns card on meta.html want the month-to-date list (ACTIVE and paused). The README format was followed, as in earlier runs. Only one campaign (19Nov26) spent today; its 75.07 equals the account-level figure. Campaign MTD total (1–21 Dec 2026): 28,659.34."
+   "text": "Campaigns: this run's scheduled prompt asked for ACTIVE-only rows, but data/raw_today/README.md and the Live campaigns card on meta.html want the month-to-date list (ACTIVE and paused). The README format was followed, as in earlier runs. Only the 19Nov26 campaign spent today; its 103.83 equals the account-level figure."
   }
  ]
 }
