@@ -1,16 +1,16 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T03:08:55+05:30",
+ "generated_at": "2026-12-22T04:08:27+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 82.09,
-  "impressions": 206.0,
-  "reach": 202.0,
-  "link_clicks": 9.0,
+  "spend": 90.1,
+  "impressions": 226.0,
+  "reach": 221.0,
+  "link_clicks": 10.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 82.09,
-   "impressions_today": 206,
-   "clicks_today": 10,
-   "ctr_today": 4.85,
-   "spend_mtd": 19416.22,
-   "impressions_mtd": 50940,
-   "clicks_mtd": 1294,
+   "spend_today": 90.1,
+   "impressions_today": 226,
+   "clicks_today": 11,
+   "ctr_today": 4.87,
+   "spend_mtd": 19424.23,
+   "impressions_mtd": 50960,
+   "clicks_mtd": 1295,
    "ctr_mtd": 2.54
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 2,
- "cost_per_lead": 41.045,
- "cost_per_booking": 41.045,
+ "cost_per_lead": 45.05,
+ "cost_per_booking": 45.05,
  "reconciliation": {
   "meta_leads": 2.0,
   "crm_leads_deduped": 2,
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 2026-12-22T03:08:55+05:30 on 22 Dec 2026 (hourly run). Meta spend 82.09 today on one active campaign (Schedule | ADV | Video | 19Nov26), 206 impressions, 9 link clicks, 2 Meta leads."
+   "text": "Snapshot at 2026-12-22T04:08:27+05:30 on 22 Dec 2026 (scheduled run). Meta spend 90.10 today on one active campaign (Schedule | ADV | Video | 19Nov26), 226 impressions, 10 link clicks, 2 Meta leads."
   },
   {
    "level": "warn",
@@ -117,7 +117,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 2 deals created on 22 Dec (IST) in the 2.0 Vsl Pipeline, both source Workflow, both in Appointment Booked, both from today's Meta-ad form submissions (savita Gorde, P SINGH). The CRM gives created_at as a date only and labels it by UTC day, so a deal created at 01:08 IST 22 Dec shows as 21 Dec. Both contacts' first-ever submissions fall in today's window, so these are counted as today's. Checked Appointment Booked (44 deals), Show up (38), No show up (28); Reschedule and Won have no deals in this pipeline."
+   "text": "Bookings: 2 deals created on 22 Dec (IST) in the 2.0 Vsl Pipeline (savita Gorde, P SINGH), both Workflow source, both in Appointment Booked. The CRM labels created_at by UTC day, so these show as 21 Dec UTC; both first submissions fall after midnight IST. Checked Appointment Booked (44 deals), Show up (38), No show up (28); Reschedule, Payment done and Won have no deals in this pipeline."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md. Today's ACTIVE pull returned one campaign, matching the account-level spend (82.09)."
+   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md. Today's ACTIVE pull returned one campaign, matching the account-level spend (90.10). Campaign last_active is the updated_time date per the README."
   }
  ]
 }
