@@ -1,0 +1,241 @@
+{
+ "report_date": "2026-12-21",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "result_label": "bookings",
+ "pulled_at": "2026-12-21",
+ "backfilled": false,
+ "totals": {
+  "cur": {
+   "spend": 9558.36,
+   "impressions": 21404,
+   "reach": 15958,
+   "link_clicks": 410,
+   "results": 22,
+   "leads": 34,
+   "purchases": 0
+  },
+  "prev": {
+   "spend": 8813.63,
+   "impressions": 25020,
+   "reach": 19068,
+   "link_clicks": 427,
+   "results": 9,
+   "leads": 24,
+   "purchases": 0
+  }
+ },
+ "campaigns": [
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "objective": "OUTCOME_LEADS",
+   "status": "ACTIVE",
+   "daily_budget": 999,
+   "result_type": "Website appointments scheduled",
+   "cur": {
+    "spend": 8152.72,
+    "impressions": 18646,
+    "reach": 13979,
+    "link_clicks": 362,
+    "results": 22,
+    "leads": 31,
+    "purchases": 0
+   },
+   "prev": {
+    "spend": 4466.78,
+    "impressions": 12436,
+    "reach": 10031,
+    "link_clicks": 238,
+    "results": 6,
+    "leads": 16,
+    "purchases": 0
+   }
+  },
+  {
+   "id": "120252948403310412",
+   "name": "Schedule | ADV | Video | 10Dec26",
+   "objective": "OUTCOME_LEADS",
+   "status": "PAUSED",
+   "daily_budget": 999,
+   "result_type": "Website appointments scheduled",
+   "cur": {
+    "spend": 1405.64,
+    "impressions": 2758,
+    "reach": 2466,
+    "link_clicks": 48,
+    "results": 0,
+    "leads": 3,
+    "purchases": 0
+   },
+   "prev": {
+    "spend": 2879.24,
+    "impressions": 7831,
+    "reach": 7091,
+    "link_clicks": 123,
+    "results": 3,
+    "leads": 8,
+    "purchases": 0
+   }
+  },
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "objective": "OUTCOME_LEADS",
+   "status": "PAUSED",
+   "daily_budget": 999,
+   "result_type": "Website appointments scheduled",
+   "cur": {
+    "spend": 0,
+    "impressions": 0,
+    "reach": 0,
+    "link_clicks": 0,
+    "results": 0,
+    "leads": 0,
+    "purchases": 0
+   },
+   "prev": {
+    "spend": 1467.61,
+    "impressions": 4753,
+    "reach": 4198,
+    "link_clicks": 66,
+    "results": 0,
+    "leads": 0,
+    "purchases": 0
+   }
+  }
+ ],
+ "daily": [
+  {
+   "date": "2026-12-14",
+   "spend": 1485.06,
+   "impressions": 3014,
+   "link_clicks": 53,
+   "leads": 3
+  },
+  {
+   "date": "2026-12-15",
+   "spend": 1940.85,
+   "impressions": 4008,
+   "link_clicks": 71,
+   "leads": 8
+  },
+  {
+   "date": "2026-12-16",
+   "spend": 1376.43,
+   "impressions": 3171,
+   "link_clicks": 59,
+   "leads": 5
+  },
+  {
+   "date": "2026-12-17",
+   "spend": 1186.94,
+   "impressions": 2557,
+   "link_clicks": 57,
+   "leads": 5
+  },
+  {
+   "date": "2026-12-18",
+   "spend": 1308.36,
+   "impressions": 2873,
+   "link_clicks": 66,
+   "leads": 4
+  },
+  {
+   "date": "2026-12-19",
+   "spend": 1099.27,
+   "impressions": 3185,
+   "link_clicks": 63,
+   "leads": 3
+  },
+  {
+   "date": "2026-12-20",
+   "spend": 1161.45,
+   "impressions": 2596,
+   "link_clicks": 41,
+   "leads": 6
+  }
+ ],
+ "crm": {
+  "source": "Condtioning Lead 2.0 form, Meta-ad visitors only, tests excluded (India days)",
+  "form_fills_all": 44,
+  "form_fills_meta": 44,
+  "leads_meta_unique": 43,
+  "bookings": 15,
+  "daily": [
+   {
+    "date": "2026-12-14",
+    "crm": 6,
+    "meta": 3
+   },
+   {
+    "date": "2026-12-15",
+    "crm": 9,
+    "meta": 8
+   },
+   {
+    "date": "2026-12-16",
+    "crm": 5,
+    "meta": 5
+   },
+   {
+    "date": "2026-12-17",
+    "crm": 7,
+    "meta": 5
+   },
+   {
+    "date": "2026-12-18",
+    "crm": 5,
+    "meta": 4
+   },
+   {
+    "date": "2026-12-19",
+    "crm": 5,
+    "meta": 3
+   },
+   {
+    "date": "2026-12-20",
+    "crm": 6,
+    "meta": 6
+   }
+  ]
+ },
+ "headline": "₹9,558 brought 22 bookings at ₹434 each in 14–20 Dec, down from ₹979 the week before; the CRM received 43 leads from the Meta ads (Meta itself counted 34), about ₹222 per lead.",
+ "tips": [
+  {
+   "type": "good",
+   "title": "Bookings more than doubled",
+   "text": "Bookings rose from 9 to 22 on 8% more spend, so each cost ₹434 against ₹979 (56% less). That is still above the ₹325 of the best recent setup, 08Sep26."
+  },
+  {
+   "type": "good",
+   "title": "19Nov26 carried the week",
+   "text": "The 19Nov26 campaign, active now, brought all 22 bookings at ₹371 each, down from ₹744 the week before, with frequency at a healthy 1.33."
+  },
+  {
+   "type": "warn",
+   "title": "10Dec26 spent ₹1,406 without a booking",
+   "text": "The 10Dec26 campaign, now paused, got no bookings this week after 3 bookings at ₹960 the week before."
+  },
+  {
+   "type": "good",
+   "title": "More leads in the CRM",
+   "text": "The CRM received 43 people from the Meta ads against 38 last week, and each lead cost about ₹222 instead of ₹232. Meta counted 34."
+  },
+  {
+   "type": "warn",
+   "title": "Bookings differ between Meta and the CRM",
+   "text": "Meta shows 22 bookings but the CRM holds 15 deals created this week at booked or later stages (about ₹637 each; 7 last week). This report uses Meta's 22."
+  }
+ ],
+ "actions": [
+  "Keep 19Nov26 running unchanged while it books at about ₹371, and check it again next Monday.",
+  "Keep 10Dec26 paused, since it spent ₹1,406 this week without a booking.",
+  "Follow up with this week's CRM leads who have not booked (43 leads, 15 CRM bookings), and check why Meta shows 22 bookings against 15 in the CRM."
+ ]
+}
