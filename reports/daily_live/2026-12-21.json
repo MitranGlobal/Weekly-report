@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T17:08:57+05:30",
+ "generated_at": "2026-12-21T18:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 676.51,
-  "impressions": 1440.0,
-  "reach": 1324.0,
-  "link_clicks": 31.0,
+  "spend": 702.56,
+  "impressions": 1542.0,
+  "reach": 1414.0,
+  "link_clicks": 35.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-21",
-   "spend_today": 676.51,
-   "impressions_today": 1440,
-   "clicks_today": 33,
-   "ctr_today": 2.29,
-   "spend_mtd": 18968.65,
-   "impressions_mtd": 49696,
-   "clicks_mtd": 1255,
+   "spend_today": 702.56,
+   "impressions_today": 1542,
+   "clicks_today": 36,
+   "ctr_today": 2.33,
+   "spend_mtd": 18994.7,
+   "impressions_mtd": 49798,
+   "clicks_mtd": 1258,
    "ctr_mtd": 2.53
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 225.50333333333333,
+ "cost_per_lead": 234.18666666666664,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 17:08 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 16:15 IST snapshot: Meta spend 652.89 to 676.51, impressions 1328 to 1440, reach 1242 to 1324, link clicks 29 to 31; Meta leads stay at 3."
+   "text": "Snapshot at about 18:09 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 17:08 IST snapshot: Meta spend 676.51 to 702.56, impressions 1440 to 1542, reach 1324 to 1414, link clicks 31 to 35; Meta leads stay at 3."
   },
   {
    "level": "warn",
@@ -117,7 +117,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created on 21 Dec. Newest created_at per booking stage: Appointment Booked 20 Dec, Reschedule none, Show up 16 Dec, No show up 18 Dec, Payment done 6 Sep, Won 3 Sep. Bookings today = 0."
+   "text": "Bookings: 0 deals created on 21 Dec. Newest created_at per booking stage: Appointment Booked 20 Dec, Reschedule none, Show up 16 Dec, No show up 18 Dec, Payment done 6 Sep (6 deals, none new), Won 3 Sep (2 deals). Bookings today = 0."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier 21 Dec runs). Only 19Nov26 spent today (676.51, matching the account total). Campaign MTD total from the campaign pull: 29,263.21."
+   "text": "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier 21 Dec runs). Only 19Nov26 spent today (702.56, matching the account total). Campaign MTD total from the campaign pull: 29,289.26."
   }
  ]
 }
