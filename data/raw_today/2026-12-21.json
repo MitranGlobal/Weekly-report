@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "pulled_at": "2026-12-21T12:08:40+05:30",
+ "pulled_at": "2026-12-21T13:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 431.95,
-  "impressions": 821,
-  "reach": 776,
-  "link_clicks": 18,
+  "spend": 496.63,
+  "impressions": 965,
+  "reach": 901,
+  "link_clicks": 21,
   "leads": 1,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 19,
  "notes": [
-  "Snapshot at 12:08 IST on 21 Dec 2026 (scheduled run, partial day). Meta ad-account totals pulled live for 21 Dec only (timezone Asia/Kolkata, so the day matches the India day).",
-  "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 1 form submission: Meta-ad visitor (has_fbclid true, utm_source fb-ad), not a test, one contact. Sanity check: 1 fill = 1 kept + 0 dropped.",
-  "Bookings: 0 deals created 21 Dec (IST) in Appointment Booked, Show up, No show up, Payment done or Won; Reschedule has no deals. Newest Appointment Booked deal is created 20 Dec.",
-  "Ad sync: get_ad_connection_health reports Meta as 'degraded'. Last full sync 2 Dec 2026, so ad_sync_stale_days = 19. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md and the Live campaigns table on meta.html. The scheduled prompt asked for ACTIVE-only rows, which conflicts with the README and the table, so the README format was followed (same choice as the earlier 21 Dec and 20 Dec runs). Only 19Nov26 spent today (431.95, matching the account total). Its month-to-date figures are the sum of its daily rows 1–21 Dec, which is fresher than the single month-range pull."
+  "Snapshot at 13:08 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 12:08 IST snapshot: Meta spend 431.95 to 496.63, impressions 821 to 965, reach 776 to 901, link clicks 18 to 21, Meta leads 1 (unchanged).",
+  "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 1 form submission: Meta-ad visitor (has_fbclid true, utm_source fb-ad), not a test, one contact. The same contact has only this one submission between 1 Dec and 21 Dec 2026 IST, so it is counted once for the month. Sanity check: 1 fill = 1 kept + 0 dropped.",
+  "Bookings: 0 deals with created_at 21 Dec in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). Newest Appointment Booked deals are dated 20 Dec. Bookings today = 0.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026, so ad_sync_stale_days = 19. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+  "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md and the Live campaigns table on meta.html. The scheduled prompt asked for ACTIVE-only or same-day rows, which conflicts with the README and the table, so the README format was followed (same choice as the earlier 21 Dec, 20 Dec and 19 Dec runs). Only 19Nov26 spent today (496.63, matching the account total). Campaign MTD total from the campaign pull: 29,082.39."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-21",
-   "spend_today": 431.95,
-   "impressions_today": 821,
-   "clicks_today": 20,
-   "ctr_today": 2.44,
-   "spend_mtd": 18723.13,
-   "impressions_mtd": 49072,
-   "clicks_mtd": 1242,
+   "spend_today": 496.63,
+   "impressions_today": 965,
+   "clicks_today": 22,
+   "ctr_today": 2.28,
+   "spend_mtd": 18787.83,
+   "impressions_mtd": 49218,
+   "clicks_mtd": 1244,
    "ctr_mtd": 2.53
   },
   {
