@@ -1,15 +1,15 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T19:08:00+05:30",
+ "generated_at": "2026-12-21T20:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 757.28,
-  "impressions": 1665.0,
-  "reach": 1522.0,
+  "spend": 794.88,
+  "impressions": 1759.0,
+  "reach": 1586.0,
   "link_clicks": 37.0,
   "leads": 3.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-21",
-   "spend_today": 757.28,
-   "impressions_today": 1665,
+   "spend_today": 787.19,
+   "impressions_today": 1751,
    "clicks_today": 38,
-   "ctr_today": 2.28,
-   "spend_mtd": 19049.6,
-   "impressions_mtd": 49922,
+   "ctr_today": 2.17,
+   "spend_mtd": 19079.71,
+   "impressions_mtd": 50009,
    "clicks_mtd": 1260,
    "ctr_mtd": 2.52
   },
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 252.42666666666665,
+ "cost_per_lead": 264.96,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -109,23 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 19:08 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 18:09 IST snapshot: Meta spend 702.56 to 757.28, impressions 1542 to 1665, reach 1414 to 1522, link clicks 35 to 37; Meta leads stay at 3."
+   "text": "Snapshot at 20:08 IST on 21 Dec 2026 (scheduled hourly run, partial day, runs to 24:00 IST). Supersedes the 19:08 IST snapshot: Meta spend 757.28 to 794.88, impressions 1665 to 1759, reach 1522 to 1586; link clicks unchanged at 37; Meta leads stay at 3."
   },
   {
    "level": "warn",
-   "text": "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, three different contact_ids. Sanity check: 3 fills = 3 kept + 0 dropped. Each of the three contacts was checked against its full submission history: none has an earlier submission on the form, so none is a repeat for the month. Final CRM-deduped leads = 3; Meta reports 3."
+   "text": "CRM window 20 Dec 18:30 UTC to 21 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, three different contact_ids. Sanity check: 3 fills = 3 kept + 0 dropped. Each of the three contacts was checked against its full submission history: each has only this one submission, so none is a repeat for the month. Final CRM-deduped leads = 3; Meta reports 3."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 deals created on 21 Dec (IST). Newest created_at per booking stage: Appointment Booked 20 Dec (Monicaa Vikkash and Madhumita Dutta Roy, both already counted in the 20 Dec run), Reschedule none, Show up 16 Dec, No show up 18 Dec, Won none. The 2.0 Vsl Pipeline has no Payment done stage. Bookings today = 0."
+   "text": "Bookings: 0 deals created on 21 Dec (IST). Newest created_at per booking stage: Appointment Booked 20 Dec, Reschedule none, Show up 16 Dec, No show up 18 Dec, Won 12 Sep (last created 3 Sep), Payment done last created 6 Sep. Bookings today = 0."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026, so ad_sync_stale_days = 19. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings."
+   "text": "Ad sync: get_ad_connection_health still reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026, so ad_sync_stale_days = 19. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings."
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier runs). Only 19Nov26 spent today (757.28, matching the account total). Campaign MTD total from the campaign pull: 29,344.16."
+   "text": "Campaigns: month-to-date list (1–21 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md (the scheduled prompt's ACTIVE-only wording conflicts with the README, so the README format was followed, same as earlier runs). Only 19Nov26 spent today: 787.19 in the campaign pull against 794.88 at account level. The 7.69 gap is not explained by the campaign pull, so the account-level figure is the headline. Campaign MTD total from the campaign pull: 29,374.27."
   }
  ]
 }
