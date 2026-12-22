@@ -1,16 +1,16 @@
 {
  "date": "2026-12-22",
- "pulled_at": "2026-12-22T06:08:47+05:30",
+ "pulled_at": "2026-12-22T07:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 152.89,
-  "impressions": 280,
-  "reach": 265,
-  "link_clicks": 10,
+  "spend": 208.0,
+  "impressions": 353,
+  "reach": 326,
+  "link_clicks": 11,
   "leads": 2,
   "purchases": 0
  },
@@ -23,11 +23,11 @@
  },
  "ad_sync_stale_days": 20,
  "notes": [
-  "Snapshot at 2026-12-22T06:08:47+05:30 (scheduled run). Meta spend 152.89 on one active campaign (Schedule | ADV | Video | 19Nov26), 280 impressions, 10 link clicks, 2 Meta leads, reach 265. Purchases 0.",
-  "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 3 submissions on the Condtioning Lead 2.0 form, all Meta-ad visitors (fb-ad, fbclid present), no tests. Two different contacts; one contact submitted twice (01:50 and 02:35 IST), so it counts once. Sanity check: 3 fills = 3 kept + 0 dropped; 2 unique leads.",
-  "Bookings: 2 deals in Appointment Booked (savita Gorde, P SINGH; both Workflow source) dated 22 Dec IST. The CRM stores created_at as a date only, labelled by UTC day, so they show as 21 Dec; both contacts are in today's submissions. Checked Appointment Booked, Reschedule (none), Show up, No show up, Payment done, Won: no other non-test deals dated 21 or 22 Dec.",
+  "Snapshot at 2026-12-22T07:10:00+05:30 (hourly scheduled run). Meta spend 208.00 today on one active campaign (Schedule | ADV | Video | 19Nov26), 353 impressions, 11 link clicks, 2 Meta leads, reach 326. Purchases 0.",
+  "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 3 submissions on the Condtioning Lead 2.0 form, all Meta-ad visitors (fb-ad, fbclid present), no tests. Two different contacts; one contact submitted twice (01:50 and 02:35 IST), so it counts once. Sanity check: 3 fills = 3 kept + 0 dropped; 2 unique leads. No new submissions since the 06:08 run.",
+  "Bookings: 2 deals in Appointment Booked (savita Gorde, P SINGH; both Workflow source) dated 22 Dec IST. The CRM stores created_at as a date only, labelled by UTC day, so they show as 21 Dec; both contacts are in today's submissions. Checked Appointment Booked, Reschedule (none), Show up, No show up, Payment done (stage not in this pipeline), Won (none): no other non-test deals dated 21 or 22 Dec.",
   "Ad sync: get_ad_connection_health reports Meta as degraded, last full ad-data sync on 2 Dec 2026, so ad_sync_stale_days = 20. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, following data/raw_today/README.md. The scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README (and meta.html uses spend_mtd for every card), so the README format was used, as in earlier runs. Only 19Nov26 spent today (152.89, matching the account-level figure)."
+  "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, following data/raw_today/README.md. The scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README (and meta.html uses spend_mtd for every card), so the README format was used, as in earlier runs. Only 19Nov26 spent today (208.00, matching the account-level figure)."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 152.89,
-   "impressions_today": 280,
-   "clicks_today": 12,
-   "ctr_today": 4.29,
-   "spend_mtd": 19487.2,
-   "impressions_mtd": 51015,
-   "clicks_mtd": 1296,
+   "spend_today": 208.0,
+   "impressions_today": 353,
+   "clicks_today": 13,
+   "ctr_today": 3.68,
+   "spend_mtd": 19542.58,
+   "impressions_mtd": 51089,
+   "clicks_mtd": 1297,
    "ctr_mtd": 2.54
   },
   {
