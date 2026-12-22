@@ -1,9 +1,19 @@
 {
  "date": "2026-12-23",
- "pulled_at": "2026-12-23T02:08:00+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-23T03:08:10+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
- "meta": {"spend": 22.23, "impressions": 101, "reach": 91, "link_clicks": 1, "leads": 0, "purchases": 0},
+ "meta": {
+  "spend": 27.2,
+  "impressions": 126,
+  "reach": 120,
+  "link_clicks": 3,
+  "leads": 0,
+  "purchases": 0
+ },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 0,
@@ -13,14 +23,17 @@
  },
  "ad_sync_stale_days": 21,
  "notes": [
-  "Snapshot at 02:08 IST on 23 Dec 2026, about two hours into the India day. Partial day to 24:00 IST.",
-  "Meta today-only pulls (account level and campaign level, time_range 23 Dec) returned spend 22.23, impressions 101, reach 91, link clicks 1, Meta leads 0, purchases 0.",
-  "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 0 form submissions (has_more false), with and without the form filter. Sanity check: 0 fills = 0 kept + 0 dropped; 0 unique leads.",
-  "Bookings: 0 created on 23 Dec. Checked all six booking stages. Appointment Booked has 45 deals in total, the newest created 22 Dec. Reschedule has none. Show up and No show up are latest created 22 Dec. Payment done and Won have nothing since early Sep.",
-  "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 21. Today's Meta figures are pulled live; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: one ACTIVE campaign (19Nov26) with spend today. Its MTD spend of 20,381.51 is 11.52 above the 01:12 snapshot, which matches today's added spend. Paused campaigns with MTD spend (10Dec26, 04dec26, 01Dec26) are omitted, per this run's instruction to omit paused campaigns with no spend today; RUNBOOK's MTD pull would list them."
+  "Snapshot at 03:08 IST on 23 Dec 2026 (early in the India day, so figures are partial). Meta spend 27.20 and 126 impressions so far today; no CRM form submissions yet in the 23 Dec IST window.",
+  "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 0 form submissions (has_more false). Sanity check: 0 fills = 0 kept + 0 dropped; 0 unique leads, matching Meta's 0 leads.",
+  "Bookings: 0 non-test deals created 23 Dec IST. Checked Appointment Booked (newest created 22 Dec), Reschedule (none), Show up (newest created 20 Dec), No show up (newest created 18 Dec), Won (none created today). Bookings today = 0.",
+  "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 21. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+  "Meta returned no lead or purchase actions for today (lead and omni_purchase null), so leads = 0 and purchases = 0.",
+  "Campaigns: one ACTIVE campaign (19Nov26) spent today (27.20), matching the account-level pull. Three paused campaigns (10Dec26, 04dec26, 01Dec26) have month-to-date spend but none today, so they are omitted per this run's instruction. Month-to-date figures for the active campaign are through 23 Dec."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-23"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-23"
+ },
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -30,8 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-23",
-   "spend_today": 22.23, "impressions_today": 101, "clicks_today": 1, "ctr_today": 0.99,
-   "spend_mtd": 20381.51, "impressions_mtd": 53095, "clicks_mtd": 1348, "ctr_mtd": 2.54
+   "spend_today": 27.2,
+   "impressions_today": 126,
+   "clicks_today": 3,
+   "ctr_today": 2.38,
+   "spend_mtd": 20386.48,
+   "impressions_mtd": 53120,
+   "clicks_mtd": 1350,
+   "ctr_mtd": 2.54
   }
  ]
 }
