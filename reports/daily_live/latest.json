@@ -1,17 +1,17 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T10:09:00+05:30",
+ "generated_at": "2026-12-22T11:08:26+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 438.89,
-  "impressions": 724.0,
-  "reach": 681.0,
-  "link_clicks": 18.0,
-  "leads": 5.0,
+  "spend": 482.32,
+  "impressions": 813.0,
+  "reach": 759.0,
+  "link_clicks": 20.0,
+  "leads": 6.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -22,14 +22,14 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-14",
-   "spend_today": 439.56,
-   "impressions_today": 728,
-   "clicks_today": 22,
-   "ctr_today": 3.02,
-   "spend_mtd": 19774.27,
-   "impressions_mtd": 51466,
-   "clicks_mtd": 1306,
+   "last_active": "2026-12-22",
+   "spend_today": 482.32,
+   "impressions_today": 813,
+   "clicks_today": 23,
+   "ctr_today": 2.83,
+   "spend_mtd": 19817.03,
+   "impressions_mtd": 51551,
+   "clicks_mtd": 1307,
    "ctr_mtd": 2.54
   },
   {
@@ -86,17 +86,17 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 5,
-  "bookings_created_today": 3
+  "form_fills_all": 7,
+  "form_fills_meta": 7,
+  "leads_meta_unique": 6,
+  "bookings_created_today": 4
  },
- "final_lead_count": 5,
- "cost_per_lead": 87.77799999999999,
- "cost_per_booking": 146.29666666666665,
+ "final_lead_count": 6,
+ "cost_per_lead": 80.38666666666667,
+ "cost_per_booking": 120.58,
  "reconciliation": {
-  "meta_leads": 5.0,
-  "crm_leads_deduped": 5,
+  "meta_leads": 6.0,
+  "crm_leads_deduped": 6,
   "match": true,
   "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 10:09 IST on 22 Dec 2026 (scheduled hourly run, partial day to 24:00 IST). Supersedes the 09:08 IST snapshot: Meta spend 393.75 to 438.89, impressions 633 to 724, reach 600 to 681, link clicks 15 to 18; Meta leads 5 (unchanged)."
+   "text": "Snapshot at 11:08 IST on 22 Dec 2026 (scheduled hourly run, partial day to 24:00 IST). Supersedes the 10:09 IST snapshot: Meta spend 438.89 to 482.32, impressions 724 to 813, reach 681 to 759, link clicks 18 to 20; Meta leads 5 to 6."
   },
   {
    "level": "warn",
-   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 6 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests. Five different contacts: J Shamdasani, nimish mahajan, Surbhi Bhatt, P SINGH, and savita Gorde (two submissions, 21 Dec 20:20 and 21:05 UTC, counted once). Same six submissions as the 09:08 run, so no new leads since then. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads."
+   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 7 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests. Six different contacts. The 10:09 run's six submissions are unchanged except savita Gorde, who has two submissions (21 Dec 20:20 and 21:05 UTC) counted once. One new submission since 10:09 IST: PALLOB KUMAR GOSWAMI (22 Dec 04:48 UTC). Sanity check: 7 fills = 7 kept + 0 dropped; 6 unique leads."
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 non-test deals in Appointment Booked dated 22 Dec IST: nimish mahajan (created 22 Dec), savita Gorde and P SINGH (created_at shows 21 Dec UTC; both submitted the form after 01:00 IST on 22 Dec, so they count for today). Checked Reschedule (none), Show up (newest 16 Dec), No show up (newest 18 Dec), Won (none): no other deals created 21 or 22 Dec. Bookings today = 3."
+   "text": "Bookings: 4 non-test deals created in Appointment Booked within the window: PALLOB KUMAR GOSWAMI (created 22 Dec), nimish mahajan (created 22 Dec), savita Gorde and P SINGH (created 21 Dec UTC, after 18:30 UTC, so they count for today). Checked Reschedule (none), Show up (newest 18 Dec), No show up (newest 18 Dec), Won (newest Sep 2026): no other deals created in the window. Bookings today = 4."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, following data/raw_today/README.md (the scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README and meta.html uses spend_mtd for every card), as in earlier runs. Today's slice (ACTIVE) returned only 19Nov26: campaign spend 439.56 vs account-level 438.89 (₹0.67 Meta reporting difference). Campaign MTD total from the campaign pull: 30068.83. Pulled successfully."
+   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, following data/raw_today/README.md, as in earlier runs. Today's slice (ACTIVE) returned only 19Nov26: campaign spend 482.32, equal to the account-level figure. Campaign MTD total from the campaign pull: 30111.59. Pulled successfully."
   }
  ]
 }
