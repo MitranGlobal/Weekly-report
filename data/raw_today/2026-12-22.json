@@ -1,33 +1,33 @@
 {
  "date": "2026-12-22",
- "pulled_at": "2026-12-22T11:08:26+05:30",
+ "pulled_at": "2026-12-22T12:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 482.32,
-  "impressions": 813,
-  "reach": 759,
-  "link_clicks": 20,
-  "leads": 6,
+  "spend": 528.81,
+  "impressions": 897,
+  "reach": 838,
+  "link_clicks": 23,
+  "leads": 7,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 7,
-  "form_fills_meta": 7,
-  "leads_meta_unique": 6,
-  "bookings_created_today": 4
+  "form_fills_all": 8,
+  "form_fills_meta": 8,
+  "leads_meta_unique": 7,
+  "bookings_created_today": 5
  },
  "ad_sync_stale_days": 20,
  "notes": [
-  "Snapshot at 11:08 IST on 22 Dec 2026 (scheduled hourly run, partial day to 24:00 IST). Supersedes the 10:09 IST snapshot: Meta spend 438.89 to 482.32, impressions 724 to 813, reach 681 to 759, link clicks 18 to 20; Meta leads 5 to 6.",
-  "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 7 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests. Six different contacts. The 10:09 run's six submissions are unchanged except savita Gorde, who has two submissions (21 Dec 20:20 and 21:05 UTC) counted once. One new submission since 10:09 IST: PALLOB KUMAR GOSWAMI (22 Dec 04:48 UTC). Sanity check: 7 fills = 7 kept + 0 dropped; 6 unique leads.",
-  "Bookings: 4 non-test deals created in Appointment Booked within the window: PALLOB KUMAR GOSWAMI (created 22 Dec), nimish mahajan (created 22 Dec), savita Gorde and P SINGH (created 21 Dec UTC, after 18:30 UTC, so they count for today). Checked Reschedule (none), Show up (newest 18 Dec), No show up (newest 18 Dec), Won (newest Sep 2026): no other deals created in the window. Bookings today = 4.",
+  "Snapshot at 12:10 IST on 22 Dec 2026 (scheduled hourly run, partial day to 24:00 IST). Supersedes the 11:08 IST snapshot: Meta spend 482.32 to 528.81, impressions 813 to 897, reach 759 to 838, link clicks 20 to 23; Meta leads 6 to 7.",
+  "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 8 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests by name or email. Seven different contacts: savita Gorde submitted twice (21 Dec 20:20 and 21:05 UTC) and is counted once. One new submission since 11:08 IST: Sameena (22 Dec 06:13 UTC). Sanity check: 8 fills = 8 kept + 0 dropped; 7 unique leads.",
+  "Bookings: 5 non-test deals created in the window and in Appointment Booked: Sameena (created 22 Dec), PALLOB KUMAR GOSWAMI (22 Dec), nimish mahajan (22 Dec), savita Gorde (21 Dec), P SINGH (21 Dec). Checked Reschedule (none), Show up and No show up (newest created 18 Dec), Payment done and Won (none created in the window). Bookings today = 5.",
   "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync on 2 Dec 2026, so ad_sync_stale_days = 20. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, following data/raw_today/README.md, as in earlier runs. Today's slice (ACTIVE) returned only 19Nov26: campaign spend 482.32, equal to the account-level figure. Campaign MTD total from the campaign pull: 30111.59. Pulled successfully."
+  "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, following data/raw_today/README.md. Today's ACTIVE slice returned one campaign with spend 528.81, equal to the account-level figure. Campaign MTD total from the campaign pull: 30159.20. Pulled successfully."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-22",
-   "spend_today": 482.32,
-   "impressions_today": 813,
-   "clicks_today": 23,
-   "ctr_today": 2.83,
-   "spend_mtd": 19817.03,
-   "impressions_mtd": 51551,
-   "clicks_mtd": 1307,
+   "spend_today": 528.81,
+   "impressions_today": 897,
+   "clicks_today": 28,
+   "ctr_today": 3.12,
+   "spend_mtd": 19864.64,
+   "impressions_mtd": 51636,
+   "clicks_mtd": 1312,
    "ctr_mtd": 2.54
   },
   {
