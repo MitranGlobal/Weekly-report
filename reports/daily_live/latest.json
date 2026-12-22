@@ -1,16 +1,16 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T14:08:00+05:30",
+ "generated_at": "2026-12-22T15:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 622.28,
-  "impressions": 1074.0,
-  "reach": 1010.0,
-  "link_clicks": 28.0,
+  "spend": 655.41,
+  "impressions": 1168.0,
+  "reach": 1098.0,
+  "link_clicks": 31.0,
   "leads": 9.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-22",
-   "spend_today": 622.28,
-   "impressions_today": 1074,
-   "clicks_today": 31,
-   "ctr_today": 2.89,
-   "spend_mtd": 19958.14,
-   "impressions_mtd": 51814,
-   "clicks_mtd": 1315,
+   "spend_today": 655.41,
+   "impressions_today": 1168,
+   "clicks_today": 35,
+   "ctr_today": 3.0,
+   "spend_mtd": 19991.31,
+   "impressions_mtd": 51909,
+   "clicks_mtd": 1319,
    "ctr_mtd": 2.54
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 5
  },
  "final_lead_count": 9,
- "cost_per_lead": 69.14222222222222,
- "cost_per_booking": 124.45599999999999,
+ "cost_per_lead": 72.82333333333332,
+ "cost_per_booking": 131.082,
  "reconciliation": {
   "meta_leads": 9.0,
   "crm_leads_deduped": 9,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 14:08 IST on 22 Dec 2026 (scheduled hourly run, partial day to 24:00 IST). Supersedes the 13:08 IST snapshot: Meta spend 575.61 to 622.28, impressions 993 to 1074, reach 928 to 1010, link clicks 25 to 28; Meta leads 7 to 9."
+   "text": "Snapshot at 15:08 IST on 22 Dec 2026 (scheduled run, partial day to 24:00 IST). Supersedes the 14:08 IST snapshot: Meta spend 622.28 to 655.41, impressions 1074 to 1168, reach 1010 to 1098, link clicks 28 to 31; Meta leads 9 (unchanged)."
   },
   {
    "level": "warn",
-   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 10 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests by name or email. Nine different contacts: savita Gorde submitted twice (21 Dec 20:20 and 21:05 UTC) and is counted once. New since 13:08 IST: Khusbu Agarwal (22 Dec 08:19 UTC). Sanity check: 10 fills = 10 kept + 0 dropped; 9 unique leads, matching Meta's 9."
+   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 10 form submissions (count 10, total 10, no next page), all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests by name or email. Nine different contacts: savita Gorde submitted twice (21 Dec 20:21 and 21:05 UTC) and is counted once. No new form fill since the 14:08 IST run. Sanity check: 10 fills = 10 kept + 0 dropped; 9 unique leads, matching Meta's 9."
   },
   {
    "level": "warn",
-   "text": "Bookings: 5 non-test deals created in the window in Appointment Booked: Sameena, PALLOB KUMAR GOSWAMI and nimish mahajan (22 Dec), savita Gorde and P SINGH (21 Dec UTC, i.e. 22 Dec IST). Later stages checked: Reschedule none; Show up and No show up newest created 18 Dec; Won newest Sep 2026. No new booking since 13:08 IST. Bookings today = 5."
+   "text": "Bookings: 5 non-test deals created in the window in Appointment Booked: Sameena, PALLOB KUMAR GOSWAMI and nimish mahajan (22 Dec), savita Gorde and P SINGH (21 Dec UTC, i.e. 22 Dec IST). Later stages checked: Reschedule none; Show up and No show up newest created 18 Dec; Won none. No new booking since the 14:08 IST run. Bookings today = 5."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, per data/raw_today/README.md. Today's ACTIVE slice is one campaign at spend 622.28, matching the account-level pull. Campaign MTD total from the campaign pull: 30252.70."
+   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, per data/raw_today/README.md. Today's ACTIVE slice is one campaign at spend 655.41, matching the account-level pull. Campaign MTD total from the campaign pull: 30285.87."
   }
  ]
 }
