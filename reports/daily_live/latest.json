@@ -1,15 +1,15 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T05:10:00+05:30",
+ "generated_at": "2026-12-22T06:08:47+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 98.91,
-  "impressions": 247.0,
-  "reach": 242.0,
+  "spend": 152.89,
+  "impressions": 280.0,
+  "reach": 265.0,
   "link_clicks": 10.0,
   "leads": 2.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 98.91,
-   "impressions_today": 247,
-   "clicks_today": 11,
-   "ctr_today": 4.45,
-   "spend_mtd": 19433.22,
-   "impressions_mtd": 50982,
-   "clicks_mtd": 1295,
+   "spend_today": 152.89,
+   "impressions_today": 280,
+   "clicks_today": 12,
+   "ctr_today": 4.29,
+   "spend_mtd": 19487.2,
+   "impressions_mtd": 51015,
+   "clicks_mtd": 1296,
    "ctr_mtd": 2.54
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 2,
- "cost_per_lead": 49.455,
- "cost_per_booking": 49.455,
+ "cost_per_lead": 76.445,
+ "cost_per_booking": 76.445,
  "reconciliation": {
   "meta_leads": 2.0,
   "crm_leads_deduped": 2,
@@ -109,7 +109,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 2026-12-22T05:10 IST (scheduled run, trigger 05:07 IST). Early in the day: Meta spend 98.91 on one active campaign (Schedule | ADV | Video | 19Nov26), 247 impressions, 10 link clicks, 2 Meta leads."
+   "text": "Snapshot at 2026-12-22T06:08:47+05:30 (scheduled run). Meta spend 152.89 on one active campaign (Schedule | ADV | Video | 19Nov26), 280 impressions, 10 link clicks, 2 Meta leads, reach 265. Purchases 0."
   },
   {
    "level": "warn",
@@ -117,7 +117,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 2 deals created on 22 Dec (IST) in Appointment Booked (savita Gorde, P SINGH; both Workflow source). The CRM labels created_at by UTC day, so these show as 21 Dec UTC; both contacts first submitted after midnight IST today. Checked Appointment Booked (44 deals), Reschedule (none), Show up (47), No show up (28), Payment done (6), Won (2); no other deals are dated 21 or 22 Dec."
+   "text": "Bookings: 2 deals in Appointment Booked (savita Gorde, P SINGH; both Workflow source) dated 22 Dec IST. The CRM stores created_at as a date only, labelled by UTC day, so they show as 21 Dec; both contacts are in today's submissions. Checked Appointment Booked, Reschedule (none), Show up, No show up, Payment done, Won: no other non-test deals dated 21 or 22 Dec."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, per data/raw_today/README.md. The scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README, so the README format was followed (same as earlier runs). Only 19Nov26 spent today: 98.91 in the campaign pull, equal to the account-level figure. Campaign MTD total from the campaign pull: 29,727.78."
+   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, following data/raw_today/README.md. The scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README (and meta.html uses spend_mtd for every card), so the README format was used, as in earlier runs. Only 19Nov26 spent today (152.89, matching the account-level figure)."
   }
  ]
 }
