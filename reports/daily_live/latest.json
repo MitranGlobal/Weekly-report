@@ -1,16 +1,16 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T09:08:51+05:30",
+ "generated_at": "2026-12-22T10:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 393.75,
-  "impressions": 633.0,
-  "reach": 600.0,
-  "link_clicks": 15.0,
+  "spend": 438.89,
+  "impressions": 724.0,
+  "reach": 681.0,
+  "link_clicks": 18.0,
   "leads": 5.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-14",
-   "spend_today": 393.75,
-   "impressions_today": 633,
+   "spend_today": 439.56,
+   "impressions_today": 728,
    "clicks_today": 22,
-   "ctr_today": 3.48,
-   "spend_mtd": 19728.33,
-   "impressions_mtd": 51369,
+   "ctr_today": 3.02,
+   "spend_mtd": 19774.27,
+   "impressions_mtd": 51466,
    "clicks_mtd": 1306,
    "ctr_mtd": 2.54
   },
@@ -92,8 +92,8 @@
   "bookings_created_today": 3
  },
  "final_lead_count": 5,
- "cost_per_lead": 78.75,
- "cost_per_booking": 131.25,
+ "cost_per_lead": 87.77799999999999,
+ "cost_per_booking": 146.29666666666665,
  "reconciliation": {
   "meta_leads": 5.0,
   "crm_leads_deduped": 5,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 2026-12-22T09:08:51+05:30 (scheduled hourly run, partial day to 24:00 IST). Meta spend 393.75 today on one active campaign (Schedule | ADV | Video | 19Nov26), 633 impressions, 15 link clicks, 5 Meta leads, reach 600. Purchases 0. Supersedes the 08:08 IST snapshot (spend 285.03, 3 Meta leads)."
+   "text": "Snapshot at 10:09 IST on 22 Dec 2026 (scheduled hourly run, partial day to 24:00 IST). Supersedes the 09:08 IST snapshot: Meta spend 393.75 to 438.89, impressions 633 to 724, reach 600 to 681, link clicks 15 to 18; Meta leads 5 (unchanged)."
   },
   {
    "level": "warn",
-   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 6 submissions on the Condtioning Lead 2.0 form, all Meta-ad visitors (fb-ad, fbclid present), no tests. Five different contacts: J Shamdasani (03:12 UTC) and nimish mahajan (03:00 UTC) are new since the 08:08 run; Surbhi Bhatt, P SINGH and savita Gorde (two submissions, 21 Dec 20:20 and 21:05 UTC, counted once) carry over. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads."
+   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 6 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests. Five different contacts: J Shamdasani, nimish mahajan, Surbhi Bhatt, P SINGH, and savita Gorde (two submissions, 21 Dec 20:20 and 21:05 UTC, counted once). Same six submissions as the 09:08 run, so no new leads since then. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads."
   },
   {
    "level": "warn",
-   "text": "Bookings: 3 non-test deals in Appointment Booked dated 22 Dec IST: nimish mahajan (created 22 Dec), savita Gorde and P SINGH (created_at shows 21 Dec UTC; both submitted the form after 01:00 IST on 22 Dec, so they count for today, same convention as the 08:08 run). Checked Appointment Booked, Reschedule (none), Show up, No show up, Won (none): no other non-test deals dated 21 or 22 Dec. Payment done is not a stage in this pipeline."
+   "text": "Bookings: 3 non-test deals in Appointment Booked dated 22 Dec IST: nimish mahajan (created 22 Dec), savita Gorde and P SINGH (created_at shows 21 Dec UTC; both submitted the form after 01:00 IST on 22 Dec, so they count for today). Checked Reschedule (none), Show up (newest 16 Dec), No show up (newest 18 Dec), Won (none): no other deals created 21 or 22 Dec. Bookings today = 3."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with spend this month, ACTIVE and paused, following data/raw_today/README.md (the scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README and meta.html uses spend_mtd for every card), as in earlier runs. Today's slice (ACTIVE) returned only 19Nov26: spend 393.75, matching the account-level figure. Campaign MTD total from the campaign pull: 30022.89. Pulled successfully."
+   "text": "Campaigns: month-to-date list (1–22 Dec 2026) of every campaign with any spend this month, ACTIVE and paused, following data/raw_today/README.md (the scheduled prompt's ACTIVE-only / omit-paused wording conflicts with the README and meta.html uses spend_mtd for every card), as in earlier runs. Today's slice (ACTIVE) returned only 19Nov26: campaign spend 439.56 vs account-level 438.89 (₹0.67 Meta reporting difference). Campaign MTD total from the campaign pull: 30068.83. Pulled successfully."
   }
  ]
 }
