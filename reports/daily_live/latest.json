@@ -1,15 +1,15 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T01:12:00+05:30",
+ "generated_at": "2026-12-23T02:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 10.71,
-  "impressions": 63.0,
-  "reach": 57.0,
+  "spend": 22.23,
+  "impressions": 101.0,
+  "reach": 91.0,
   "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-23",
-   "spend_today": 10.71,
-   "impressions_today": 63,
+   "spend_today": 22.23,
+   "impressions_today": 101,
    "clicks_today": 1,
-   "ctr_today": 1.59,
-   "spend_mtd": 20369.99,
-   "impressions_mtd": 53057,
+   "ctr_today": 0.99,
+   "spend_mtd": 20381.51,
+   "impressions_mtd": 53095,
    "clicks_mtd": 1348,
    "ctr_mtd": 2.54
   }
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 01:12 IST on 23 Dec 2026, about one hour into the India day. Partial day to 24:00 IST."
+   "text": "Snapshot at 02:08 IST on 23 Dec 2026, about two hours into the India day. Partial day to 24:00 IST."
   },
   {
    "level": "warn",
-   "text": "Meta today-only pulls (account level and campaign level, time_range 23 Dec) returned spend 10.71, impressions 63, reach 57, link clicks 1, Meta leads 0, purchases 0."
+   "text": "Meta today-only pulls (account level and campaign level, time_range 23 Dec) returned spend 22.23, impressions 101, reach 91, link clicks 1, Meta leads 0, purchases 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 0 form submissions (has_more false). Sanity check: 0 fills = 0 kept + 0 dropped; 0 unique leads."
+   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 0 form submissions (has_more false), with and without the form filter. Sanity check: 0 fills = 0 kept + 0 dropped; 0 unique leads."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created on 23 Dec. Checked Appointment Booked (latest created_at 22 Dec), Reschedule (none), Show up (latest created 20 Dec), No show up (latest created 18 Dec), Payment done (latest created 6 Sep) and Won (latest created 30 Aug to 3 Sep)."
+   "text": "Bookings: 0 created on 23 Dec. Checked all six booking stages. Appointment Booked has 45 deals in total, the newest created 22 Dec. Reschedule has none. Show up and No show up are latest created 22 Dec. Payment done and Won have nothing since early Sep."
   },
   {
    "level": "warn",
@@ -78,11 +78,7 @@
   },
   {
    "level": "warn",
-   "text": "Month-to-date check: the ACTIVE campaign's MTD spend through 23 Dec is 20,369.99, against 20,355.86 in the 00:08 snapshot (a difference of 14.13, while today's campaign-level spend is 10.71). The 3.42 gap may be late attribution for 22 Dec; recheck on the next run."
-  },
-  {
-   "level": "warn",
-   "text": "Campaigns: one ACTIVE campaign (19Nov26) with spend today. Paused campaigns with MTD spend are omitted, per this run's instruction to omit paused campaigns with no spend today."
+   "text": "Campaigns: one ACTIVE campaign (19Nov26) with spend today. Its MTD spend of 20,381.51 is 11.52 above the 01:12 snapshot, which matches today's added spend. Paused campaigns with MTD spend (10Dec26, 04dec26, 01Dec26) are omitted, per this run's instruction to omit paused campaigns with no spend today; RUNBOOK's MTD pull would list them."
   }
  ]
 }
