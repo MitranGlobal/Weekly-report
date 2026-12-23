@@ -1,16 +1,16 @@
 {
   "date": "2026-12-24",
-  "pulled_at": "2026-12-24T02:08:00+05:30",
+  "pulled_at": "2026-12-24T03:08:00+05:30",
   "account": {
     "id": "392337929851918",
     "name": "mitranglobal ad account"
   },
   "currency": "INR",
   "meta": {
-    "spend": 52.10,
-    "impressions": 172,
-    "reach": 161,
-    "link_clicks": 4,
+    "spend": 58.08,
+    "impressions": 186,
+    "reach": 180,
+    "link_clicks": 5,
     "leads": 0,
     "purchases": 0
   },
@@ -23,13 +23,13 @@
   },
   "ad_sync_stale_days": 22,
   "notes": [
-    "Snapshot at about 02:08 IST on 24 Dec 2026, the third hourly run of the day (partial day, 00:00 to about 02:08 IST).",
-    "Meta, pulled live for today: spend 52.10, impressions 172, reach 161, link clicks 4, leads 0. The single ACTIVE campaign (19Nov26) shows the same spend, so the account-level and campaign-level pulls agree.",
-    "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 0 form submissions (has_more false). A check with no form filter from 23 Dec 18:30 UTC onward also returned 0, so no form of any kind has come in yet today.",
-    "Bookings: 0. Checked all stages in the 2.0 Vsl Pipeline (Appointment Booked, Reschedule, Show up, No show up, Won; Payment done is not a stage in this pipeline). The latest created_at values are 23 Dec (Appointment Booked and No show up), so none were created on 24 Dec.",
+    "Snapshot at about 03:08 IST on 24 Dec 2026, the fourth hourly run of the day (partial day, 00:00 to about 03:08 IST).",
+    "Meta, pulled live for today at the account level: spend 58.08, impressions 186, reach 180, link clicks 5, leads 0, purchases 0. The single ACTIVE campaign (19Nov26) shows the same spend, 58.08, so the account and campaign pulls agree.",
+    "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 0 form submissions (has_more false), so no lead from the Condtioning Lead 2.0 form has come in yet today.",
+    "Bookings: 0. Checked every stage in the 2.0 Vsl Pipeline: Appointment Booked (44 deals, newest created 23 Dec), Reschedule (none), Show up (40, newest created 20 Dec), No show up (31, newest created 21 Dec), Won (none). None was created on 24 Dec. Payment done is not a stage in this pipeline.",
     "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 22. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
     "Meta returned no purchase actions for today (omni_purchase null), so purchases = 0.",
-    "Campaigns: only one campaign (19Nov26) is ACTIVE and it is the only campaign with spend today. Month-to-date figures (1 Dec to 24 Dec) are from the same pull. Paused campaigns with December spend (10Dec26, 04dec26, 01Dec26) are omitted because they have no spend today, per this run's instruction. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
+    "Campaigns: this run lists only the ACTIVE campaign (19Nov26), as its instructions ask. The three paused December campaigns with spend (10Dec26, 04dec26, 01Dec26; about ₹10,295 spent in December, none today) are omitted. data/raw_today/README.md asks for paused campaigns with month-to-date spend as well, so that rule still needs settling."
   ],
   "campaigns_month_range": {
     "since": "2026-12-01",
@@ -44,14 +44,14 @@
       "daily_budget": 999,
       "created_time": "2026-11-19",
       "last_active": "2026-12-24",
-      "spend_today": 52.10,
-      "impressions_today": 172,
-      "clicks_today": 5,
-      "ctr_today": 2.91,
-      "spend_mtd": 21463.69,
-      "impressions_mtd": 55832,
-      "clicks_mtd": 1432,
-      "ctr_mtd": 2.56
+      "spend_today": 58.08,
+      "impressions_today": 186,
+      "clicks_today": 6,
+      "ctr_today": 3.23,
+      "spend_mtd": 21469.67,
+      "impressions_mtd": 55846,
+      "clicks_mtd": 1433,
+      "ctr_mtd": 2.57
     }
   ]
 }
