@@ -1,16 +1,16 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T17:10:00+05:30",
+ "generated_at": "2026-12-23T19:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 690.29,
-  "impressions": 1519.0,
-  "reach": 1426.0,
-  "link_clicks": 38.0,
+  "spend": 758.15,
+  "impressions": 1704.0,
+  "reach": 1604.0,
+  "link_clicks": 43.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-23",
-   "spend_today": 690.56,
-   "impressions_today": 1522,
-   "clicks_today": 56,
-   "ctr_today": 3.68,
-   "spend_mtd": 21051.85,
-   "impressions_mtd": 54524,
-   "clicks_mtd": 1403,
-   "ctr_mtd": 2.57
+   "spend_today": 758.15,
+   "impressions_today": 1704,
+   "clicks_today": 62,
+   "ctr_today": 3.64,
+   "spend_mtd": 21119.44,
+   "impressions_mtd": 54706,
+   "clicks_mtd": 1409,
+   "ctr_mtd": 2.58
   }
  ],
  "crm": {
@@ -41,8 +41,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 5,
- "cost_per_lead": 138.058,
- "cost_per_booking": 345.145,
+ "cost_per_lead": 151.63,
+ "cost_per_booking": 379.075,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 5,
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 17:10 IST on 23 Dec 2026, twelfth run of the day (partial day to 24:00 IST). Replaces the 16:08 snapshot."
+   "text": "Snapshot at about 19:08 IST on 23 Dec 2026, scheduled hourly run (partial day to 24:00 IST). Replaces the 17:10 snapshot."
   },
   {
    "level": "warn",
-   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), no test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4. The same 6 submissions as the 16:08 snapshot, so no new form fills have come in since then."
+   "text": "Meta, pulled live for today: spend 758.15 (up from 690.29 at 17:10), impressions 1704, reach 1604, link clicks 43, leads 4. The single ACTIVE campaign (19Nov26) shows spend 758.15, impressions 1704, clicks 62, which agrees with the account-level pull to the paisa."
   },
   {
    "level": "warn",
-   "text": "Bookings: 2 non-test deals created inside the India-day window in the 2.0 Vsl Pipeline, found across Appointment Booked (44 deals), Show up (40), No show up (31); Reschedule, Won and Payment done return none (Payment done is not a stage in this pipeline). Deal created_at is date-only. One counts because it is dated 23 Dec. One counts because it is dated 22 Dec UTC after its contact's form fill at 22 Dec 23:26 UTC, which is 23 Dec IST. Three other 22 Dec deals have no form fill inside the window, so they are not counted. Bookings today = 2, unchanged from 16:08."
+   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), no test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4. This is the same set of 6 submissions as the 17:10 snapshot, so no new form fills have come in since then."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level totals (spend 690.29, impressions 1519, reach 1426, link clicks 38, leads 4) and the single ACTIVE campaign (spend 690.56, impressions 1522, clicks 56) agree to within ₹0.27 on spend, pulled at slightly different moments. Campaign clicks (56) are all clicks; account link clicks (38) are link clicks only, as before."
+   "text": "Bookings: 2 non-test deals in the 2.0 Vsl Pipeline dated 23 Dec or 22 Dec UTC after their contact's form fill inside the window, found across Appointment Booked (44 deals), Show up (40), No show up (31); Reschedule, Won return none. One deal dated 23 Dec and one dated 22 Dec UTC (after that contact's 22 Dec 23:26 UTC form fill, so 23 Dec IST) are counted, as in earlier snapshots today. Bookings today = 2, unchanged from 17:10. Deal created_at is date-only, so this attribution rule is worth a second look."
   },
   {
    "level": "warn",
@@ -82,7 +82,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21051.85. Three paused campaigns with month-to-date spend (10Dec26, 04dec26, 01Dec26) were left out, per the scheduled task's rule to omit paused campaigns with no spend today. RUNBOOK's monthly campaign rule asks for paused campaigns too, so that rule still needs settling."
+   "text": "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21119.44. Three paused campaigns with month-to-date spend (10Dec26, 04dec26, 01Dec26) are omitted, per this run's instruction to omit paused campaigns with no spend today. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
   }
  ]
 }
