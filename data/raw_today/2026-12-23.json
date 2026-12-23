@@ -1,35 +1,35 @@
 {
   "date": "2026-12-23",
-  "pulled_at": "2026-12-23T21:08:03+05:30",
+  "pulled_at": "2026-12-23T22:10:00+05:30",
   "account": {
     "id": "392337929851918",
     "name": "mitranglobal ad account"
   },
   "currency": "INR",
   "meta": {
-    "spend": 826.75,
-    "impressions": 1946,
-    "reach": 1815,
-    "link_clicks": 46,
-    "leads": 4,
+    "spend": 889.71,
+    "impressions": 2098,
+    "reach": 1913,
+    "link_clicks": 49,
+    "leads": 5,
     "purchases": 0
   },
   "crm": {
     "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-    "form_fills_all": 6,
-    "form_fills_meta": 6,
-    "leads_meta_unique": 5,
-    "bookings_created_today": 2
+    "form_fills_all": 7,
+    "form_fills_meta": 7,
+    "leads_meta_unique": 6,
+    "bookings_created_today": 1
   },
   "ad_sync_stale_days": 21,
   "notes": [
-    "Snapshot at about 21:10 IST on 23 Dec 2026, scheduled hourly run (partial day to 24:00 IST). Replaces the 20:09 snapshot.",
-    "Meta, pulled live for today: spend 826.75 (up from 786.35 at 20:09), impressions 1946, reach 1815, link clicks 46, leads 4. The single ACTIVE campaign (19Nov26) shows the same spend, so the account-level and campaign-level pulls agree.",
-    "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad). No test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4. No new form fills since the 20:09 snapshot.",
-    "Bookings: 2 non-test deals in the 2.0 Vsl Pipeline with created_at 23 Dec or 22 Dec (UTC date-only) after their contact's form fill inside the window, across Appointment Booked, Show up, No show up; Reschedule and Won have none, and this pipeline has no Payment done stage. Bookings today = 2, unchanged from 20:09. Deal created_at is date-only, so this attribution rule is worth a second look.",
+    "Snapshot at about 22:10 IST on 23 Dec 2026, scheduled hourly run (partial day to 24:00 IST). Replaces the 21:10 snapshot.",
+    "Meta, pulled live for today: spend 889.71 (up from 826.75 at 21:10), impressions 2098, reach 1913, link clicks 49, leads 5. The single ACTIVE campaign (19Nov26) shows the same spend, so the account-level and campaign-level pulls agree.",
+    "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 7 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad). No test entries by name, email or source. Six different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 7 fills = 7 kept + 0 dropped; 6 unique leads, versus Meta's 5. One new form fill since the 21:10 snapshot (23 Dec 16:01 UTC).",
+    "Bookings: 1 non-test deal with created_at 2026-12-23 (Deepa Yadav - Workflow, Appointment Booked). The 21:10 snapshot counted 2, including Archana Kale's deal dated 2026-12-22; under the created-today rule that deal is excluded, so today's bookings drop to 1. Stages checked: Appointment Booked, Show up, No show up, Reschedule, Won, Payment done. Only the Appointment Booked deal is dated today. Deal created_at is date-only, so the attribution rule is worth a second look.",
     "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 21. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
     "Meta returned no purchase actions for today (omni_purchase null), so purchases = 0.",
-    "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21188.04. Paused campaigns with month-to-date spend are omitted, per this run's instruction to omit paused campaigns with no spend today. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
+    "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21251. Three paused campaigns with month-to-date spend (10Dec26, 04dec26, 01Dec26) are omitted because they have no spend today, per this run's instruction. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
   ],
   "campaigns_month_range": {
     "since": "2026-12-01",
@@ -44,13 +44,13 @@
       "daily_budget": 999,
       "created_time": "2026-11-19",
       "last_active": "2026-12-23",
-      "spend_today": 826.75,
-      "impressions_today": 1946,
-      "clicks_today": 68,
-      "ctr_today": 3.49,
-      "spend_mtd": 21188.04,
-      "impressions_mtd": 54948,
-      "clicks_mtd": 1415,
+      "spend_today": 889.71,
+      "impressions_today": 2098,
+      "clicks_today": 72,
+      "ctr_today": 3.43,
+      "spend_mtd": 21251,
+      "impressions_mtd": 55100,
+      "clicks_mtd": 1419,
       "ctr_mtd": 2.58
     }
   ]
