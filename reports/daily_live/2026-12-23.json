@@ -1,16 +1,16 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T10:08:36+05:30",
+ "generated_at": "2026-12-23T11:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 300.13,
-  "impressions": 742.0,
-  "reach": 713.0,
-  "link_clicks": 23.0,
+  "spend": 352.81,
+  "impressions": 884.0,
+  "reach": 857.0,
+  "link_clicks": 24.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-23",
-   "spend_today": 300.13,
-   "impressions_today": 742,
-   "clicks_today": 28,
-   "ctr_today": 3.77,
-   "spend_mtd": 20659.82,
-   "impressions_mtd": 53740,
-   "clicks_mtd": 1375,
-   "ctr_mtd": 2.56
+   "spend_today": 352.81,
+   "impressions_today": 884,
+   "clicks_today": 29,
+   "ctr_today": 3.28,
+   "spend_mtd": 20712.5,
+   "impressions_mtd": 53882,
+   "clicks_mtd": 1376,
+   "ctr_mtd": 2.55
   }
  ],
  "crm": {
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 150.065,
+ "cost_per_lead": 176.405,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 2.0,
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 10:08 IST on 23 Dec 2026, fifth run of the day (partial day to 24:00 IST). Replaces the 09:10 snapshot."
+   "text": "Snapshot at about 11:08 IST on 23 Dec 2026, sixth run of the day (partial day to 24:00 IST). Replaces the 10:08 snapshot."
   },
   {
    "level": "warn",
-   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (fbclid present, utm_source fb-ad), none test-looking. Two of the three came from one person who submitted twice, so it is counted once. Sanity check: 3 fills = 3 kept + 0 dropped; 2 unique leads. No new submissions since the 09:10 run."
+   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 3 form submissions, all Meta-ad visitors (fbclid present, utm_source fb-ad), none test-looking. Two of the three came from one person who submitted twice, so it is counted once. Sanity check: 3 fills = 3 kept + 0 dropped; 2 unique leads. No new submissions since the 10:08 run."
   },
   {
    "level": "warn",
-   "text": "Bookings: CRM deals created on 23 Dec in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won: none. Newest in Appointment Booked is dated 22 Dec, Show up 20 Dec, No show up 21 Dec, Payment done and Won are older. Reschedule is empty. Bookings today = 0 so far."
+   "text": "Bookings: CRM deals created on 23 Dec in Appointment Booked or any later stage: none. The 50 most recently created deals (newest first) are all dated 22 Dec or earlier. Bookings today = 0 so far. Caveat: deal creation dates are date-only, so a deal dated 22 Dec (one example is a booking whose form submission falls just after midnight IST) could be counted differently depending on timezone; it is counted as 22 Dec here."
   },
   {
    "level": "warn",
-   "text": "Meta: account-level totals and the single ACTIVE campaign now agree (spend 300.13, impressions 742). Today's spend is 67.45 higher than the 09:10 snapshot."
+   "text": "Meta: account-level totals (spend 352.81, impressions 884, link clicks 24, leads 2) and the single ACTIVE campaign (spend 352.81, impressions 884, clicks 29) agree with each other."
   },
   {
    "level": "warn",
@@ -82,7 +82,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: one campaign (19Nov26) spent today, 300.13, matching the account-level pull. Month-to-date figures pulled fresh for that campaign. Paused campaigns with December spend (10Dec26, 04dec26, 01Dec26) had no spend today and are omitted, per this run's instruction (RUNBOOK and raw_today README describe a month-to-date list that includes paused campaigns; this run followed the scheduled task's narrower rule)."
+   "text": "Campaigns: one campaign (19Nov26) is ACTIVE and spent today; it is the only ACTIVE campaign in the pull. Month-to-date figures pulled fresh for it. Paused campaigns were not pulled in this run, per the scheduled task's ACTIVE-only rule. RUNBOOK and raw_today README describe a month-to-date list that includes paused campaigns, so this run is narrower than that spec, as the 10:08 run was."
   }
  ]
 }
