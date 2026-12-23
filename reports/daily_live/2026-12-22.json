@@ -62,11 +62,11 @@
   },
   {
    "level": "warn",
-   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 13 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad). Names and emails checked, no tests. Twelve different contacts: savita Gorde (0b4e34a9) submitted twice (21 Dec 20:20 and 21:05 UTC) and is counted once. Sanity check: 13 fills = 13 kept + 0 dropped; 12 unique leads, matching Meta's 12."
+   "text": "CRM window 21 Dec 18:30 UTC to 22 Dec 18:30 UTC returned 13 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad). Names and emails checked, no tests. Twelve different contacts: one contact (0b4e34a9) submitted twice (21 Dec 20:20 and 21:05 UTC) and is counted once. Sanity check: 13 fills = 13 kept + 0 dropped; 12 unique leads, matching Meta's 12."
   },
   {
    "level": "warn",
-   "text": "Bookings: 5 non-test deals in Appointment Booked inside the India-day window: Sameena, PALLOB KUMAR GOSWAMI and nimish mahajan (created 22 Dec), savita Gorde and P SINGH (created 21 Dec UTC, after their form fills inside the window, so counted for 22 Dec IST). Later stages checked: Reschedule none, Show up latest created 20 Dec, No show up latest created 18 Dec, Won none, Payment done stage not in this pipeline. Bookings today = 5."
+   "text": "Bookings: 5 non-test deals in Appointment Booked inside the India-day window: three contacts (created 22 Dec), two contacts (created 21 Dec UTC, after their form fills inside the window, so counted for 22 Dec IST). Later stages checked: Reschedule none, Show up latest created 20 Dec, No show up latest created 18 Dec, Won none, Payment done stage not in this pipeline. Bookings today = 5."
   },
   {
    "level": "warn",
