@@ -1,16 +1,16 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T20:09:00+05:30",
+ "generated_at": "2026-12-23T21:08:03+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 786.35,
-  "impressions": 1799.0,
-  "reach": 1677.0,
-  "link_clicks": 44.0,
+  "spend": 826.75,
+  "impressions": 1946.0,
+  "reach": 1815.0,
+  "link_clicks": 46.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-23",
-   "spend_today": 786.35,
-   "impressions_today": 1799,
-   "clicks_today": 64,
-   "ctr_today": 3.56,
-   "spend_mtd": 21147.64,
-   "impressions_mtd": 54801,
-   "clicks_mtd": 1411,
-   "ctr_mtd": 2.57
+   "spend_today": 826.75,
+   "impressions_today": 1946,
+   "clicks_today": 68,
+   "ctr_today": 3.49,
+   "spend_mtd": 21188.04,
+   "impressions_mtd": 54948,
+   "clicks_mtd": 1415,
+   "ctr_mtd": 2.58
   }
  ],
  "crm": {
@@ -41,8 +41,8 @@
   "bookings_created_today": 2
  },
  "final_lead_count": 5,
- "cost_per_lead": 157.27,
- "cost_per_booking": 393.175,
+ "cost_per_lead": 165.35,
+ "cost_per_booking": 413.375,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 5,
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 20:09 IST on 23 Dec 2026, scheduled hourly run (partial day to 24:00 IST). Replaces the 19:08 snapshot."
+   "text": "Snapshot at about 21:10 IST on 23 Dec 2026, scheduled hourly run (partial day to 24:00 IST). Replaces the 20:09 snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta, pulled live for today: spend 786.35 (up from 758.15 at 19:08), impressions 1799, reach 1677, link clicks 44, leads 4. The single ACTIVE campaign (19Nov26) shows spend 786.35, impressions 1799, clicks 64, which agrees with the account-level pull to the paisa."
+   "text": "Meta, pulled live for today: spend 826.75 (up from 786.35 at 20:09), impressions 1946, reach 1815, link clicks 46, leads 4. The single ACTIVE campaign (19Nov26) shows the same spend, so the account-level and campaign-level pulls agree."
   },
   {
    "level": "warn",
-   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), no test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4. This is the same set of 6 submissions as the 19:08 snapshot, so no new form fills have come in since then."
+   "text": "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad). No test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4. No new form fills since the 20:09 snapshot."
   },
   {
    "level": "warn",
-   "text": "Bookings: 2 non-test deals in the 2.0 Vsl Pipeline with created_at 23 Dec or 22 Dec (UTC date-only) after their contact's form fill inside the window, found across Appointment Booked (44 deals, newest first), Show up (49; newest 20 Dec), No show up (31; newest 21 Dec); Reschedule returns none, Payment done and Won have none created today. One deal dated 23 Dec (form fill 07:23 UTC) and one dated 22 Dec (form fill 22 Dec 23:26 UTC, i.e. 23 Dec IST) are counted, as in earlier snapshots today. Bookings today = 2, unchanged from 19:08. Deal created_at is date-only, so this attribution rule is worth a second look."
+   "text": "Bookings: 2 non-test deals in the 2.0 Vsl Pipeline with created_at 23 Dec or 22 Dec (UTC date-only) after their contact's form fill inside the window, across Appointment Booked, Show up, No show up; Reschedule and Won have none, and this pipeline has no Payment done stage. Bookings today = 2, unchanged from 20:09. Deal created_at is date-only, so this attribution rule is worth a second look."
   },
   {
    "level": "warn",
@@ -82,7 +82,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21147.64. Paused campaigns with month-to-date spend are omitted, per this run's instruction to omit paused campaigns with no spend today. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
+   "text": "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21188.04. Paused campaigns with month-to-date spend are omitted, per this run's instruction to omit paused campaigns with no spend today. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
   }
  ]
 }
