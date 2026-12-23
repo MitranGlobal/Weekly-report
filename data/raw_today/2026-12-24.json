@@ -1,16 +1,16 @@
 {
   "date": "2026-12-24",
-  "pulled_at": "2026-12-24T00:12:00+05:30",
+  "pulled_at": "2026-12-24T01:12:00+05:30",
   "account": {
     "id": "392337929851918",
     "name": "mitranglobal ad account"
   },
   "currency": "INR",
   "meta": {
-    "spend": 0,
-    "impressions": 0,
-    "reach": 0,
-    "link_clicks": 0,
+    "spend": 32.24,
+    "impressions": 119,
+    "reach": 98,
+    "link_clicks": 4,
     "leads": 0,
     "purchases": 0
   },
@@ -23,13 +23,13 @@
   },
   "ad_sync_stale_days": 22,
   "notes": [
-    "Snapshot at about 00:12 IST on 24 Dec 2026, the first run of the new India day (partial day, just started).",
-    "Meta, pulled live for today (date_preset today): no spend, impressions, reach, clicks or leads reported yet, so the day is recorded as zero. Meta's 23 Dec final figures are now complete: spend 1044.14, impressions 2647, reach 2456, link clicks 56, leads 5. The 22:10 IST snapshot of 889.71 was partial, so the 23 Dec row in data/raw_month/2026-12.json has been corrected to the final figures. The 23 Dec daily snapshot (reports/daily_live/2026-12-23.json) is left as it was published.",
-    "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 0 form submissions so far (has_more false). Sanity check: 0 fills = 0 kept + 0 dropped.",
-    "CRM re-check of the full 23 Dec window (22 Dec 18:30 UTC to 23 Dec 18:30 UTC): 7 submissions, all Meta-ad visitors, 6 unique contacts. This matches the 22:10 snapshot, so the 23 Dec lead count stays at 6.",
-    "Bookings: 0 non-test deals created on 24 Dec. Checked Appointment Booked (44 deals, newest created 23 Dec), Reschedule (none), Show up (40, newest 20 Dec), No show up (31, newest 23 Dec) and Won (none) in the 2.0 Vsl Pipeline. Payment done is not a stage in that pipeline; the 6 deals in that stage elsewhere were all created Aug-Sep 2026.",
-    "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'); last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 22. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-    "Campaigns: one campaign (19Nov26) is ACTIVE (daily budget 999) and is the only ACTIVE campaign. No spend reported for it yet today. Month-to-date (1 Dec to 24 Dec) is 21406.14 spend. Paused campaigns with month-to-date spend are omitted, per this run's instruction; the data/raw_today/README.md month-to-date rule would include them, so that rule still needs settling."
+    "Snapshot at about 01:12 IST on 24 Dec 2026, the first hourly run of the day (partial day, 00:00 to about 01:12 IST).",
+    "Meta, pulled live for today: spend 32.24, impressions 119, reach 98, link clicks 4, leads 0. The single ACTIVE campaign (19Nov26) shows the same spend, so the account-level and campaign-level pulls agree.",
+    "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 0 form submissions (has_more false). A check from 23 Dec 12:00 UTC onward found only one submission, at 23 Dec 16:01 UTC (21:31 IST on 23 Dec), which belongs to yesterday's India day.",
+    "Bookings: 0. No non-test deal in Appointment Booked, Reschedule, Show up, No show up or Won has a created_at of 2026-12-24. Payment done is not a stage in the 2.0 Vsl Pipeline, so nothing was counted there. The latest created_at values are 23 Dec (Appointment Booked and No show up).",
+    "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 22. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
+    "Meta returned no purchase actions for today (omni_purchase null), so purchases = 0.",
+    "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 24 Dec) pulled fresh for it: spend 21443.29. Paused campaigns with month-to-date spend are omitted because they have no spend today, per this run's instruction. data/raw_today/README.md's month-to-date rule would include them, so that rule still needs settling."
   ],
   "campaigns_month_range": {
     "since": "2026-12-01",
@@ -43,15 +43,15 @@
       "objective": "OUTCOME_LEADS",
       "daily_budget": 999,
       "created_time": "2026-11-19",
-      "last_active": "2026-12-23",
-      "spend_today": 0,
-      "impressions_today": 0,
-      "clicks_today": 0,
-      "ctr_today": 0,
-      "spend_mtd": 21406.14,
-      "impressions_mtd": 55650,
-      "clicks_mtd": 1426,
-      "ctr_mtd": 2.56
+      "last_active": "2026-12-24",
+      "spend_today": 32.24,
+      "impressions_today": 119,
+      "clicks_today": 5,
+      "ctr_today": 4.2,
+      "spend_mtd": 21443.29,
+      "impressions_mtd": 55778,
+      "clicks_mtd": 1431,
+      "ctr_mtd": 2.57
     }
   ]
 }
