@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "pulled_at": "2026-12-23T16:08:00+05:30",
+ "pulled_at": "2026-12-23T17:10:00+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 646.55, "impressions": 1435, "reach": 1362, "link_clicks": 36, "leads": 4, "purchases": 0},
+ "meta": {"spend": 690.29, "impressions": 1519, "reach": 1426, "link_clicks": 38, "leads": 4, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 6,
@@ -13,13 +13,13 @@
  },
  "ad_sync_stale_days": 21,
  "notes": [
-  "Snapshot at about 16:08 IST on 23 Dec 2026, eleventh run of the day (partial day to 24:00 IST). Replaces the 15:12 snapshot.",
-  "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), no test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4.",
-  "Bookings: 2 non-test deals created inside the India-day window in the 2.0 Vsl Pipeline. One deal was created 23 Dec. A second was created 22 Dec UTC after its contact's form fill at 23:26 UTC, so it falls in the 23 Dec IST day. Three other deals dated 22 Dec carry no time and no form fill in the window, so they are not counted. Reschedule, Show up, No show up, Payment done and Won have no deals created 23 Dec. Bookings today = 2.",
-  "Meta: account-level totals (spend 646.55, impressions 1435, reach 1362, link clicks 36, leads 4) and the single ACTIVE campaign (spend 646.55, impressions 1435, clicks 52) agree on spend and impressions. Campaign clicks (52) are all clicks; account link clicks (36) are link clicks only, as before.",
+  "Snapshot at about 17:10 IST on 23 Dec 2026, twelfth run of the day (partial day to 24:00 IST). Replaces the 16:08 snapshot.",
+  "CRM window 22 Dec 18:30 UTC to 23 Dec 18:30 UTC returned 6 form submissions (has_more false), all Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad), no test entries. Five different contacts: one contact submitted twice (22 Dec 23:26 and 23:35 UTC) and is counted once. Sanity check: 6 fills = 6 kept + 0 dropped; 5 unique leads, versus Meta's 4. The same 6 submissions as the 16:08 snapshot, so no new form fills have come in since then.",
+  "Bookings: 2 non-test deals created inside the India-day window in the 2.0 Vsl Pipeline, found across Appointment Booked (44 deals), Show up (40), No show up (31); Reschedule, Won and Payment done return none (Payment done is not a stage in this pipeline). Deal created_at is date-only. One counts because it is dated 23 Dec. One counts because it is dated 22 Dec UTC after its contact's form fill at 22 Dec 23:26 UTC, which is 23 Dec IST. Three other 22 Dec deals have no form fill inside the window, so they are not counted. Bookings today = 2, unchanged from 16:08.",
+  "Meta: account-level totals (spend 690.29, impressions 1519, reach 1426, link clicks 38, leads 4) and the single ACTIVE campaign (spend 690.56, impressions 1522, clicks 56) agree to within ₹0.27 on spend, pulled at slightly different moments. Campaign clicks (56) are all clicks; account link clicks (38) are link clicks only, as before.",
   "Ad sync: get_ad_connection_health reports Meta as degraded (reason 'stale'), last full ad-data sync 2 Dec 2026, so ad_sync_stale_days = 21. Today's Meta figures were pulled live and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
   "Meta returned no purchase actions for today (omni_purchase null), so purchases = 0.",
-  "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21007.84. Three paused campaigns with month-to-date spend (10Dec26, 04dec26, 01Dec26) were left out, per the scheduled task's rule to omit paused campaigns with no spend today. RUNBOOK's monthly campaign rule asks for paused campaigns too, so that rule needs settling."
+  "Campaigns: one campaign (19Nov26) is ACTIVE and is the only campaign with spend today. Month-to-date figures (1 Dec to 23 Dec) pulled fresh for it: spend 21051.85. Three paused campaigns with month-to-date spend (10Dec26, 04dec26, 01Dec26) were left out, per the scheduled task's rule to omit paused campaigns with no spend today. RUNBOOK's monthly campaign rule asks for paused campaigns too, so that rule still needs settling."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-23"},
  "campaigns": [
@@ -31,13 +31,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-23",
-   "spend_today": 646.55,
-   "impressions_today": 1435,
-   "clicks_today": 52,
-   "ctr_today": 3.62,
-   "spend_mtd": 21007.84,
-   "impressions_mtd": 54437,
-   "clicks_mtd": 1399,
+   "spend_today": 690.56,
+   "impressions_today": 1522,
+   "clicks_today": 56,
+   "ctr_today": 3.68,
+   "spend_mtd": 21051.85,
+   "impressions_mtd": 54524,
+   "clicks_mtd": 1403,
    "ctr_mtd": 2.57
   }
  ]
