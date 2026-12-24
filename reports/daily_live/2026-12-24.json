@@ -1,17 +1,17 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T18:08:24+05:30",
+ "generated_at": "2026-12-24T19:08:11+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 512.1,
-  "impressions": 1203.0,
-  "reach": 1108.0,
-  "link_clicks": 25.0,
-  "leads": 3.0,
+  "spend": 526.24,
+  "impressions": 1279.0,
+  "reach": 1169.0,
+  "link_clicks": 26.0,
+  "leads": 4.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-24",
-   "spend_today": 512.1,
-   "impressions_today": 1203,
-   "clicks_today": 31,
-   "ctr_today": 2.58,
-   "spend_mtd": 21925.17,
-   "impressions_mtd": 56875,
-   "clicks_mtd": 1458,
+   "spend_today": 526.24,
+   "impressions_today": 1279,
+   "clicks_today": 32,
+   "ctr_today": 2.5,
+   "spend_mtd": 21939.31,
+   "impressions_mtd": 56951,
+   "clicks_mtd": 1459,
    "ctr_mtd": 2.56
   },
   {
@@ -92,13 +92,13 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 4,
- "cost_per_lead": 128.025,
- "cost_per_booking": 512.1,
+ "cost_per_lead": 131.56,
+ "cost_per_booking": 526.24,
  "reconciliation": {
-  "meta_leads": 3.0,
+  "meta_leads": 4.0,
   "crm_leads_deduped": 4,
-  "match": false,
-  "gap": -1.0,
+  "match": true,
+  "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,23 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 18:08 IST on 24 Dec 2026, scheduled run (partial day, up to 24:00 IST). Replaces the 17:08 snapshot."
+   "text": "Snapshot at about 19:08 IST on 24 Dec 2026, scheduled hourly run (partial day, up to 24:00 IST). Replaces the 18:08 snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta, pulled live for today (account level, scheduled run): spend 512.10 (up from 484.21 at 17:08), impressions 1203, reach 1108, link clicks 25, leads 3. Meta's omni_purchase field returned null, so purchases = 0."
+   "text": "Meta, pulled live for today (account level, scheduled run): spend 526.24 (up from 512.10 at 18:08), impressions 1279, reach 1169, link clicks 26, leads 4. Meta's omni_purchase field returned null, so purchases = 0."
   },
   {
    "level": "warn",
-   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (512.10) as the account-level pull, so the two agree."
+   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (526.24) as the account-level pull, so the two agree."
   },
   {
    "level": "warn",
-   "text": "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 4 form submissions (has_more false). All 4 are Meta-ad visitors (has_fbclid true, utm_source fb-ad), four different contacts, no test names, sources or addresses. Sanity check: 4 fills = 4 kept + 0 dropped; 4 unique leads. Meta counted 3 for the same day. One new form fill since the 17:08 snapshot (24 Dec 17:23 IST)."
+   "text": "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 4 form submissions (has_more false). All 4 are Meta-ad visitors (has_fbclid true, utm_source fb-ad), four different contacts, no test names, sources or addresses. Sanity check: 4 fills = 4 kept + 0 dropped; 4 unique leads. Meta counted 4 for the same day. No new form fills since the 18:08 snapshot."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 non-test deal with created_at 2026-12-24 (in the Appointment Booked stage; name withheld from published notes). Stages checked: Appointment Booked (45 deals, newest created 24 Dec), Reschedule (0), Show up (40, newest created 20 Dec), No show up (31, newest created 21 Dec), Won (0). The 2.0 Vsl Pipeline has no 'Payment done' stage, so that stage could not be checked; the 17:08 snapshot's Payment done deals were dated Aug-Sep and cannot fall on today. Deal created_at is date-only, so the attribution rule is worth a second look."
+   "text": "Bookings: 1 non-test deal with created_at 2026-12-24 (in the Appointment Booked stage; name withheld from published notes). Stages checked: Appointment Booked (45 deals, newest created 24 Dec), Reschedule (0), Show up (40, newest created 20 Dec), No show up (31, newest created 21 Dec), Won (0), Payment done (6, all created Aug-Sep). Deal created_at is date-only, so the attribution rule is worth a second look."
   },
   {
    "level": "warn",
@@ -133,7 +133,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign table follows data/raw_today/README.md: today's ACTIVE slice merged with the month-to-date list (amount_spent > 0, paused included). The run prompt's ACTIVE-only wording conflicted with the README; the README rule was followed, so the three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent this month are listed again."
+   "text": "Campaign table follows data/raw_today/README.md: today's ACTIVE slice merged with the month-to-date list (amount_spent > 0, paused included), so the three paused December campaigns (10Dec26, 04dec26, 01Dec26) that spent this month are listed again."
   }
  ]
 }
