@@ -1,16 +1,16 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T14:08:00+05:30",
+ "generated_at": "2026-12-24T15:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 392.91,
-  "impressions": 887.0,
-  "reach": 838.0,
-  "link_clicks": 20.0,
+  "spend": 423.61,
+  "impressions": 955.0,
+  "reach": 906.0,
+  "link_clicks": 21.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-24",
-   "spend_today": 392.91,
-   "impressions_today": 887,
+   "spend_today": 423.61,
+   "impressions_today": 955,
    "clicks_today": 26,
-   "ctr_today": 2.93,
-   "spend_mtd": 21805.93,
-   "impressions_mtd": 56557,
+   "ctr_today": 2.72,
+   "spend_mtd": 21836.64,
+   "impressions_mtd": 56626,
    "clicks_mtd": 1453,
    "ctr_mtd": 2.57
   },
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 130.97,
+ "cost_per_lead": 141.20333333333335,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 14:08 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 13:10 snapshot."
+   "text": "Snapshot at about 15:08 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 14:08 snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta, pulled live for today (scheduled run): spend 392.91 (up from 364.17 at 13:10), impressions 887, reach 838, link clicks 20, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
+   "text": "Meta, pulled live for today (scheduled run): spend 423.61 (up from 392.91 at 14:08), impressions 955, reach 906, link clicks 21, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
   },
   {
    "level": "warn",
-   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (392.91) as the account-level pull, so the two agree."
+   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (423.61) as the account-level pull, so the two agree."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: none created today. query_opportunities checked all six booking stages, sorted by created_at: Appointment Booked (44, newest created 23 Dec), Reschedule (0), Show up (40, newest created 20 Dec), No show up (31, newest created 21 Dec), Payment done (6, created Aug-Sep), Won (2, created Aug-Sep). No deal has created_at 2026-12-24. Bookings for today stay at 0."
+   "text": "Bookings: none created today. query_opportunities checked all six booking stages, sorted by created_at desc: Appointment Booked (44, newest created 23 Dec), Reschedule (0), Show up (49, newest created 20 Dec), No show up (31, newest created 21 Dec), Payment done (6, created Aug-Sep), Won (2, created Aug-Sep). No deal has created_at 2026-12-24. Bookings for today stay at 0."
   },
   {
    "level": "warn",
