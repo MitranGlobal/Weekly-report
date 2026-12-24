@@ -1,16 +1,16 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T15:08:00+05:30",
+ "generated_at": "2026-12-24T16:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 423.61,
-  "impressions": 955.0,
-  "reach": 906.0,
-  "link_clicks": 21.0,
+  "spend": 444.3,
+  "impressions": 1023.0,
+  "reach": 963.0,
+  "link_clicks": 23.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-24",
-   "spend_today": 423.61,
-   "impressions_today": 955,
-   "clicks_today": 26,
-   "ctr_today": 2.72,
-   "spend_mtd": 21836.64,
-   "impressions_mtd": 56626,
-   "clicks_mtd": 1453,
+   "spend_today": 444.3,
+   "impressions_today": 1023,
+   "clicks_today": 28,
+   "ctr_today": 2.74,
+   "spend_mtd": 21857.37,
+   "impressions_mtd": 56695,
+   "clicks_mtd": 1455,
    "ctr_mtd": 2.57
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 141.20333333333335,
+ "cost_per_lead": 148.1,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 15:08 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 14:08 snapshot."
+   "text": "Snapshot at about 16:09 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 15:08 snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta, pulled live for today (scheduled run): spend 423.61 (up from 392.91 at 14:08), impressions 955, reach 906, link clicks 21, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
+   "text": "Meta, pulled live for today (scheduled run): spend 444.30 (up from 423.61 at 15:08), impressions 1023, reach 963, link clicks 23, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
   },
   {
    "level": "warn",
-   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (423.61) as the account-level pull, so the two agree."
+   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (444.30) as the account-level pull, so the two agree."
   },
   {
    "level": "warn",
