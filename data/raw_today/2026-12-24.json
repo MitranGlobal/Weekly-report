@@ -1,34 +1,34 @@
 {
   "date": "2026-12-24",
-  "pulled_at": "2026-12-24T07:10:00+05:30",
+  "pulled_at": "2026-12-24T08:08:14+05:30",
   "account": {
     "id": "392337929851918",
     "name": "mitranglobal ad account"
   },
   "currency": "INR",
   "meta": {
-    "spend": 124.17,
-    "impressions": 306,
-    "reach": 285,
+    "spend": 166.41,
+    "impressions": 412,
+    "reach": 387,
     "link_clicks": 8,
     "leads": 2,
     "purchases": 0
   },
   "crm": {
     "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-    "form_fills_all": 2,
-    "form_fills_meta": 2,
-    "leads_meta_unique": 2,
+    "form_fills_all": 3,
+    "form_fills_meta": 3,
+    "leads_meta_unique": 3,
     "bookings_created_today": 0
   },
   "ad_sync_stale_days": 22,
   "notes": [
-    "Snapshot at about 07:10 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 06:08 snapshot.",
-    "Meta, pulled live for today: spend 124.17 (up from 101.37 at 06:08), impressions 306, reach 285, link clicks 8, leads 2. The single ACTIVE campaign (19Nov26) shows the same spend (124.17), so the account-level and campaign-level pulls agree. Meta's purchase field is not supported at account level, so purchases is shown as 0.",
-    "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 2 form submissions (has_more false). Both are Meta-ad visitors (has_fbclid true, utm_source fb-ad), neither is a test, and they are two different contacts. Sanity check: 2 fills = 2 kept + 0 dropped; 2 unique leads, matching Meta's 2. Neither contact had submitted this form before today.",
-    "Bookings: none created today. query_opportunities in the 2.0 Vsl Pipeline for Appointment Booked (44 deals), Reschedule (0), Show up (40), No show up (31) and Won (0) shows no deal with created_at 2026-12-24; the newest deals are dated 2026-12-23. The 'Payment done' stage does not exist in this pipeline. Bookings for today stay at 0.",
+    "Snapshot at about 08:08 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 07:10 snapshot.",
+    "Meta, pulled live for today: spend 166.41 (up from 124.17 at 07:10), impressions 412, reach 387, link clicks 8, leads 2. The single ACTIVE campaign (19Nov26) shows the same spend (166.41), so the account-level and campaign-level pulls agree. Meta's purchase field is not supported at account level, so purchases is shown as 0.",
+    "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 3 form submissions (has_more false). All 3 are Meta-ad visitors (has_fbclid true, utm_source fb-ad), none is a test, and they are three different contacts, none of whom had submitted this form before today. Sanity check: 3 fills = 3 kept + 0 dropped; 3 unique leads. Meta counted 2 for the same day, so the CRM is one higher, as expected.",
+    "Bookings: none created today. query_opportunities for Appointment Booked (44 deals), Reschedule (0), Show up (49), No show up (31), Won (2) and Payment done (6) shows no deal with created_at 2026-12-24; the newest Appointment Booked deals are dated 2026-12-23. Bookings for today stay at 0.",
     "CRM Meta ad-spend sync is 22 days stale (last report 2 Dec 2026; get_ad_connection_health state 'degraded'). Leads and bookings are still live; only the CRM's own cost-per-lead calc may lag. Fix in Lead Generation → Ad Launcher → Settings.",
-    "Campaign table lists only campaigns that are ACTIVE or spent today, per this run's instruction. Three paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26; month-to-date 10,294.56 combined) are left out. data/raw_today/README.md would include them, so this differs from the 06:08 snapshot."
+    "Campaign table lists only campaigns that are ACTIVE or spent today, per this run's instruction. Paused campaigns that spent earlier this month are left out of this table, so it differs from the lifetime and month-to-date view on the Campaign explorer tab."
   ],
   "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-24"},
   "campaigns": [
@@ -40,13 +40,13 @@
       "daily_budget": 999,
       "created_time": "2026-11-19",
       "last_active": "2026-12-24",
-      "spend_today": 124.17,
-      "impressions_today": 306,
-      "clicks_today": 10,
-      "ctr_today": 3.27,
-      "spend_mtd": 21535.81,
-      "impressions_mtd": 55967,
-      "clicks_mtd": 1437,
+      "spend_today": 166.41,
+      "impressions_today": 412,
+      "clicks_today": 14,
+      "ctr_today": 3.40,
+      "spend_mtd": 21578.05,
+      "impressions_mtd": 56073,
+      "clicks_mtd": 1441,
       "ctr_mtd": 2.57
     }
   ]
