@@ -1,16 +1,16 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T03:10:00+05:30",
+ "generated_at": "2026-12-25T04:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 98.79,
-  "impressions": 269.0,
-  "reach": 263.0,
-  "link_clicks": 3.0,
+  "spend": 103.75,
+  "impressions": 285.0,
+  "reach": 284.0,
+  "link_clicks": 4.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-25",
-   "spend_today": 98.79,
-   "impressions_today": 269,
-   "clicks_today": 7,
-   "ctr_today": 2.6,
-   "spend_mtd": 22358.98,
-   "impressions_mtd": 58200,
-   "clicks_mtd": 1485,
+   "spend_today": 103.75,
+   "impressions_today": 285,
+   "clicks_today": 8,
+   "ctr_today": 2.81,
+   "spend_mtd": 22363.94,
+   "impressions_mtd": 58216,
+   "clicks_mtd": 1486,
    "ctr_mtd": 2.55
   }
  ],
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 03:10 IST on 25 Dec 2026 (hourly scheduled run; about three hours of the India day have elapsed, so these numbers are early and will grow)."
+   "text": "Snapshot at about 04:08 IST on 25 Dec 2026 (hourly scheduled run; only about four hours of the India day have elapsed, so these numbers are early and will grow)."
   },
   {
    "level": "warn",
-   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 25 Dec only). Spend 98.79 equals the single ACTIVE campaign's spend today. Meta's lead field is empty for today, so Meta leads = 0."
+   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 25 Dec only). Spend 103.75 equals the single ACTIVE campaign's spend today. Meta's lead field is empty for today, so Meta leads = 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 24 Dec 18:30 UTC to 25 Dec 18:30 UTC returned 0 form submissions for the Condtioning Lead 2.0 form, so form_fills_all = 0, form_fills_meta = 0, leads_meta_unique = 0. Sanity check: 0 fills = 0 unique + 0 dropped."
+   "text": "CRM window 24 Dec 18:30 UTC to 25 Dec 18:30 UTC returned 0 form submissions for the Condtioning Lead 2.0 form, so form_fills_all = 0, form_fills_meta = 0, leads_meta_unique = 0. Sanity check: 0 fills = 0 unique + 0 dropped. The same query for the previous India day (23 Dec 18:30 UTC to 24 Dec 18:30 UTC) returned 5 Meta-ad submissions, so the query itself is working."
   },
   {
    "level": "warn",
-   "text": "Bookings: the 2.0 Vsl Pipeline stages Appointment Booked (45 records), Show up (40), No show up (31) and Reschedule/Won (none) hold no deal created on 25 Dec 2026. Newest Appointment Booked record is dated 24 Dec. The pipeline has no 'Payment done' stage. Bookings today = 0."
+   "text": "Bookings: no deal created on 25 Dec exists in Appointment Booked (newest is dated 24 Dec), Show up (newest 20 Dec), No show up (newest 21 Dec), Reschedule (none), Payment done (newest Sep 2026) or Won (newest Sep 2026). Bookings today = 0."
   },
   {
    "level": "warn",
@@ -78,7 +78,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's pull (ACTIVE only) returned one campaign with spend today. Its month-to-date figures come from a second pull (1-25 Dec, same ACTIVE filter). Per this run's instructions, paused campaigns were omitted, so paused campaigns that spent earlier this month are not in the array (the README's MTD pull would include them)."
+   "text": "Campaigns: today's pull (ACTIVE only) returned one campaign with spend today. Its month-to-date figures come from a second pull (1-25 Dec, same ACTIVE filter). Per this run's instructions, paused campaigns were omitted, so paused campaigns that spent earlier this month (Schedule | ADV | Video | 10Dec26, Schedule | MA | Video | 04dec26, Schedule | ADV | Video | 01Dec26) are not in the array, even though the README's MTD pull would include them."
   }
  ]
 }
