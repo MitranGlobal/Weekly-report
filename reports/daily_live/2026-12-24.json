@@ -1,15 +1,15 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T16:09:00+05:30",
+ "generated_at": "2026-12-24T17:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 444.3,
-  "impressions": 1023.0,
-  "reach": 963.0,
+  "spend": 484.21,
+  "impressions": 1114.0,
+  "reach": 1053.0,
   "link_clicks": 23.0,
   "leads": 3.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-24",
-   "spend_today": 444.3,
-   "impressions_today": 1023,
-   "clicks_today": 28,
-   "ctr_today": 2.74,
-   "spend_mtd": 21857.37,
-   "impressions_mtd": 56695,
-   "clicks_mtd": 1455,
-   "ctr_mtd": 2.57
+   "spend_today": 484.21,
+   "impressions_today": 1114,
+   "clicks_today": 29,
+   "ctr_today": 2.6,
+   "spend_mtd": 21897.28,
+   "impressions_mtd": 56786,
+   "clicks_mtd": 1456,
+   "ctr_mtd": 2.56
   },
   {
    "id": "120252948403310412",
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 148.1,
+ "cost_per_lead": 161.40333333333334,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 16:09 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 15:08 snapshot."
+   "text": "Snapshot at about 17:08 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 16:09 snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta, pulled live for today (scheduled run): spend 444.30 (up from 423.61 at 15:08), impressions 1023, reach 963, link clicks 23, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
+   "text": "Meta, pulled live for today (scheduled run): spend 484.21 (up from 444.30 at 16:09), impressions 1114, reach 1053, link clicks 23, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
   },
   {
    "level": "warn",
-   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (444.30) as the account-level pull, so the two agree."
+   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (484.21) as the account-level pull, so the two agree."
   },
   {
    "level": "warn",
-   "text": "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 3 form submissions (has_more false). All 3 are Meta-ad visitors (has_fbclid true, contact_source fb-ad, utm_source fb-ad), three different contacts, no test names, sources or addresses. Sanity check: 3 fills = 3 kept + 0 dropped; 3 unique leads. Meta counted 3 for the same day, so the CRM and Meta agree."
+   "text": "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 3 form submissions (has_more false). All 3 are Meta-ad visitors (has_fbclid true, contact_source fb-ad, utm_source fb-ad), three different contacts, no test names, sources or addresses. Sanity check: 3 fills = 3 kept + 0 dropped; 3 unique leads. Meta counted 3 for the same day, so the CRM and Meta agree. No new fills since the 16:09 snapshot."
   },
   {
    "level": "warn",
