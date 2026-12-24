@@ -1,15 +1,15 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T10:12:00+05:30",
+ "generated_at": "2026-12-24T11:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 257.37,
-  "impressions": 587.0,
-  "reach": 559.0,
+  "spend": 313.13,
+  "impressions": 649.0,
+  "reach": 627.0,
   "link_clicks": 15.0,
   "leads": 3.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-24",
-   "spend_today": 257.37,
-   "impressions_today": 587,
-   "clicks_today": 18,
-   "ctr_today": 3.07,
-   "spend_mtd": 21670.14,
-   "impressions_mtd": 56255,
-   "clicks_mtd": 1445,
+   "spend_today": 313.13,
+   "impressions_today": 649,
+   "clicks_today": 20,
+   "ctr_today": 3.08,
+   "spend_mtd": 21726.13,
+   "impressions_mtd": 56318,
+   "clicks_mtd": 1447,
    "ctr_mtd": 2.57
   }
  ],
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 3,
- "cost_per_lead": 85.79,
+ "cost_per_lead": 104.37666666666667,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 3.0,
@@ -58,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at about 10:12 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 09:10 snapshot."
+   "text": "Snapshot at about 11:10 IST on 24 Dec 2026, hourly run (partial day, up to 24:00 IST). Replaces the 10:12 snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta, pulled live for today: spend 257.37 (up from 209.14 at 09:10), impressions 587, reach 559, link clicks 15, leads 3. Meta's purchase field returned null at account level, so purchases is shown as 0."
+   "text": "Meta, pulled live for today: spend 313.13 (up from 257.37 at 10:12), impressions 649, reach 627, link clicks 15, leads 3. Meta's omni_purchase field returned null at account level, so purchases is shown as 0."
   },
   {
    "level": "warn",
-   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (257.37) as the account-level pull, so the two agree."
+   "text": "The single ACTIVE campaign (19Nov26) shows the same spend (313.13) as the account-level pull, so the two agree."
   },
   {
    "level": "warn",
@@ -82,7 +82,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaign table lists only campaigns that are ACTIVE or spent today, per this run's instruction. The month-to-date pull was also filtered to ACTIVE, so paused campaigns that spent earlier in December (10Dec26, 04dec26, 01Dec26) are left out of this table. This differs from the README's month-to-date rule, which would include them; that rule still needs settling."
+   "text": "Campaign table lists only campaigns that are ACTIVE or spent today, per this run's instruction. The month-to-date pull was also filtered to ACTIVE, so paused campaigns that spent earlier in December are left out of this table. This differs from the README's month-to-date rule, which would include them; that rule still needs settling."
   }
  ]
 }
