@@ -1,16 +1,16 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T21:08:00+05:30",
+ "generated_at": "2026-12-24T22:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 606.67,
-  "impressions": 1530.0,
-  "reach": 1378.0,
-  "link_clicks": 32.0,
+  "spend": 675.27,
+  "impressions": 1728.0,
+  "reach": 1528.0,
+  "link_clicks": 34.0,
   "leads": 4.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-24",
-   "spend_today": 606.67,
-   "impressions_today": 1530,
-   "clicks_today": 39,
-   "ctr_today": 2.55,
-   "spend_mtd": 22020.59,
-   "impressions_mtd": 57204,
-   "clicks_mtd": 1466,
+   "spend_today": 675.27,
+   "impressions_today": 1728,
+   "clicks_today": 45,
+   "ctr_today": 2.6,
+   "spend_mtd": 22089.19,
+   "impressions_mtd": 57402,
+   "clicks_mtd": 1472,
    "ctr_mtd": 2.56
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 4,
- "cost_per_lead": 151.6675,
- "cost_per_booking": 606.67,
+ "cost_per_lead": 168.8175,
+ "cost_per_booking": 675.27,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 4,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 21:08 IST on 24 Dec 2026 (hourly run, partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918). Spend 606.67 equals the sum of the single ACTIVE campaign's spend today."
+   "text": "Snapshot at 22:09 IST on 24 Dec 2026 (hourly run, partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918). Spend 675.27 equals the sum of the single ACTIVE campaign's spend today."
   },
   {
    "level": "warn",
-   "text": "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 4 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests, four different contact_ids. Each of the four has only this one submission on the form, so none is a repeat for the month. Final CRM-deduped leads = 4; Meta reports 4. Sanity check: 4 fills = 4 unique + 0 dropped."
+   "text": "CRM window 23 Dec 18:30 UTC to 24 Dec 18:30 UTC returned 4 form submissions, all Meta-ad visitors (has_fbclid true, utm_source fb-ad), no tests (none of the four names or @mitranglobal.com addresses match the test rules), four different contact_ids. Each contact has only this one submission on the form, so none is a repeat for the month. Final CRM-deduped leads = 4; Meta reports 4. Sanity check: 4 fills = 4 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (its lead came in at 17:23 IST). No Reschedule, Show up, No show up, Payment done or Won deals were created today. Bookings today = 1."
+   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (Sanam mehta, a real-looking name, not a test). No Reschedule, Show up, No show up, Payment done or Won deals were created today (the 2.0 Vsl Pipeline has no Payment done stage). Bookings today = 1."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the scheduled prompt asked for ACTIVE-only rows, but data/raw_today/README.md asks for the month-to-date list including paused campaigns that spent this month, and the Live campaigns card on meta.html says 'active or paused'. The README format was followed (same as the earlier run today). Campaign MTD window 1–24 Dec 2026."
+   "text": "Campaigns: the scheduled prompt asked for ACTIVE-only rows, but data/raw_today/README.md and RUNBOOK ask for the month-to-date list including paused campaigns that spent this month, and the Live campaigns card on meta.html says 'active or paused'. The README format was followed (same as the earlier runs today). Campaign MTD window 1–24 Dec 2026."
   }
  ]
 }
