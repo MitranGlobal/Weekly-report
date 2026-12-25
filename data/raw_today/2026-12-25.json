@@ -1,13 +1,16 @@
 {
  "date": "2026-12-25",
- "pulled_at": "2026-12-25T10:15:00+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-25T11:08:29+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
  "meta": {
-  "spend": 361.96,
-  "impressions": 735,
-  "reach": 711,
-  "link_clicks": 15,
+  "spend": 422.98,
+  "impressions": 802,
+  "reach": 783,
+  "link_clicks": 17,
   "leads": 1,
   "purchases": 0
  },
@@ -20,11 +23,16 @@
  },
  "ad_sync_stale_days": 23,
  "notes": [
-  "CRM's Meta ad-report sync last ran 2 Dec 2026 (get_ad_connection_health: degraded, stale). Leads and bookings are live; only the CRM's own cost-per-lead calc lags. Fix in Lead Generation > Ad Launcher > Settings.",
-  "Campaigns: ACTIVE-only pull for today; paused campaigns with no spend today omitted. Only one campaign was ACTIVE and spending today.",
-  "Bookings: CRM stages Appointment Booked, Reschedule, Show up, No show up, Won and Payment done (the last does not exist in this pipeline). 116 booking-stage records checked; none created today (IST)."
+  "Snapshot taken mid-morning IST on 25 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918).",
+  "CRM window 24 Dec 18:30 UTC to 25 Dec 18:30 UTC returned 1 form submission (07:31 IST), Meta-ad visitor (has_fbclid true, utm_source fb-ad), no test markers. Sanity check: 1 fill = 1 unique + 0 dropped.",
+  "Bookings: CRM deals created today (IST) in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won: none. The newest deal in each of those stages was created 24 Dec or earlier.",
+  "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (23 days old), so ad_sync_stale_days = 23. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation > Ad Launcher > Settings.",
+  "Campaigns: ACTIVE-only pull for today, per this run's instructions; paused campaigns were omitted (the README's month-to-date list was not used this run). One campaign was ACTIVE and spending today; MTD figures are 1-25 Dec 2026."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-25"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-25"
+ },
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -34,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-25",
-   "spend_today": 361.96,
-   "impressions_today": 735,
-   "clicks_today": 22,
+   "spend_today": 422.98,
+   "impressions_today": 802,
+   "clicks_today": 24,
    "ctr_today": 2.99,
-   "spend_mtd": 22623.63,
-   "impressions_mtd": 58676,
-   "clicks_mtd": 1500,
+   "spend_mtd": 22684.65,
+   "impressions_mtd": 58743,
+   "clicks_mtd": 1502,
    "ctr_mtd": 2.56
   }
  ]
