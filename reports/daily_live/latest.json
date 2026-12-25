@@ -1,16 +1,16 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T17:08:00+05:30",
+ "generated_at": "2026-12-25T18:09:12+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 567.6,
-  "impressions": 1199.0,
-  "reach": 1178.0,
-  "link_clicks": 24.0,
+  "spend": 616.23,
+  "impressions": 1280.0,
+  "reach": 1247.0,
+  "link_clicks": 27.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-25",
-   "spend_today": 567.6,
-   "impressions_today": 1199,
-   "clicks_today": 33,
-   "ctr_today": 2.75,
-   "spend_mtd": 22830.24,
-   "impressions_mtd": 59143,
-   "clicks_mtd": 1511,
-   "ctr_mtd": 2.55
+   "spend_today": 616.23,
+   "impressions_today": 1280,
+   "clicks_today": 38,
+   "ctr_today": 2.97,
+   "spend_mtd": 22878.87,
+   "impressions_mtd": 59224,
+   "clicks_mtd": 1516,
+   "ctr_mtd": 2.56
   },
   {
    "id": "120252948403310412",
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 1,
-  "form_fills_meta": 1,
-  "leads_meta_unique": 1,
-  "bookings_created_today": 0
+  "form_fills_all": 2,
+  "form_fills_meta": 2,
+  "leads_meta_unique": 2,
+  "bookings_created_today": 1
  },
- "final_lead_count": 1,
- "cost_per_lead": 567.6,
- "cost_per_booking": null,
+ "final_lead_count": 2,
+ "cost_per_lead": 308.115,
+ "cost_per_booking": 616.23,
  "reconciliation": {
   "meta_leads": 1.0,
-  "crm_leads_deduped": 1,
-  "match": true,
-  "gap": 0.0,
+  "crm_leads_deduped": 2,
+  "match": false,
+  "gap": -1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,15 +109,15 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 17:08 IST on 25 Dec 2026 (hourly scheduled run, partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918, scheduled run, date_preset today); spend 567.60 equals the single ACTIVE campaign's spend today."
+   "text": "Snapshot at 18:09 IST on 25 Dec 2026 (scheduled run, partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918, date_preset today); spend 616.23 equals the single ACTIVE campaign's spend today."
   },
   {
    "level": "warn",
-   "text": "CRM window 24 Dec 18:30 UTC to 25 Dec 18:30 UTC returned 1 form submission (07:31 IST), Meta-ad visitor (has_fbclid true, utm_source fb-ad), no test markers (name and email checked, not a test). Sanity check: 1 fill = 1 unique + 0 dropped."
+   "text": "CRM window 24 Dec 18:30 UTC to 25 Dec 18:30 UTC returned 2 form submissions (18:02 IST and 07:31 IST on 25 Dec), both Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers. Sanity check: 2 fills = 2 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deals created today (IST) in Appointment Booked (newest created 24 Dec), Reschedule (none), Show up (newest created 20 Dec), No show up (newest created 21 Dec), Payment done (newest created 6 Sep) or Won (newest created 3 Sep). Bookings today = 0."
+   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (non-test). Show up, No show up, Reschedule and Won have no deals created today; the 2.0 Vsl Pipeline has no Payment done stage. Pipeline stages CC1 Qualified, CC2 Booked and Platinum Pitched are not in the RUNBOOK's booked-or-later list and were not counted."
   },
   {
    "level": "warn",
@@ -125,7 +125,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice is ACTIVE-only; the month-to-date list (1-25 Dec 2026, amount_spent > 0) includes paused campaigns that spent this month, per data/raw_today/README.md. Campaign pulls succeeded."
+   "text": "Campaigns: today's slice is ACTIVE-only; the month-to-date list (1-25 Dec 2026, amount_spent > 0) includes three paused campaigns that spent earlier this month, per data/raw_today/README.md. Campaign pulls succeeded."
   }
  ]
 }
