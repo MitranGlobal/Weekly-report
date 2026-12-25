@@ -1,15 +1,15 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T13:10:00+05:30",
+ "generated_at": "2026-12-25T14:08:32+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 449.27,
-  "impressions": 891.0,
-  "reach": 866.0,
+  "spend": 471.01,
+  "impressions": 975.0,
+  "reach": 961.0,
   "link_clicks": 17.0,
   "leads": 1.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-25",
-   "spend_today": 449.27,
-   "impressions_today": 891,
-   "clicks_today": 24,
-   "ctr_today": 2.69,
-   "spend_mtd": 22711.04,
-   "impressions_mtd": 58833,
-   "clicks_mtd": 1502,
+   "spend_today": 471.01,
+   "impressions_today": 975,
+   "clicks_today": 26,
+   "ctr_today": 2.67,
+   "spend_mtd": 22733.65,
+   "impressions_mtd": 58919,
+   "clicks_mtd": 1504,
    "ctr_mtd": 2.55
   }
  ],
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 449.27,
+ "cost_per_lead": 471.01,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -58,7 +58,7 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot taken around 13:10 IST on 25 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918)."
+   "text": "Snapshot taken around 14:08 IST on 25 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918)."
   },
   {
    "level": "warn",
@@ -66,7 +66,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: CRM deals created today (IST) in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won: none. The newest deal in each of those stages was created 24 Dec or earlier (Appointment Booked 24 Dec, Show up 20 Dec, No show up 21 Dec; Reschedule and Payment done had none from today; Won deals date from Sep 2026). 2.0 Vsl Pipeline has no Payment done stage."
+   "text": "Bookings: CRM deals in 2.0 Vsl Pipeline in Appointment Booked, Reschedule, Show up, No show up or Won, created today (IST): none. The newest deal in each stage was created 24 Dec or earlier. The pipeline has no Payment done stage."
   },
   {
    "level": "warn",

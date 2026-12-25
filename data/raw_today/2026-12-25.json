@@ -1,15 +1,15 @@
 {
  "date": "2026-12-25",
- "pulled_at": "2026-12-25T13:10:00+05:30",
+ "pulled_at": "2026-12-25T14:08:32+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 449.27,
-  "impressions": 891,
-  "reach": 866,
+  "spend": 471.01,
+  "impressions": 975,
+  "reach": 961,
   "link_clicks": 17,
   "leads": 1,
   "purchases": 0
@@ -23,9 +23,9 @@
  },
  "ad_sync_stale_days": 23,
  "notes": [
-  "Snapshot taken around 13:10 IST on 25 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918).",
+  "Snapshot taken around 14:08 IST on 25 Dec 2026 (partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918).",
   "CRM window 24 Dec 18:30 UTC to 25 Dec 18:30 UTC returned 1 form submission (07:31 IST), Meta-ad visitor (has_fbclid true, utm_source fb-ad), no test markers. Sanity check: 1 fill = 1 unique + 0 dropped.",
-  "Bookings: CRM deals created today (IST) in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won: none. The newest deal in each of those stages was created 24 Dec or earlier (Appointment Booked 24 Dec, Show up 20 Dec, No show up 21 Dec; Reschedule and Payment done had none from today; Won deals date from Sep 2026). 2.0 Vsl Pipeline has no Payment done stage.",
+  "Bookings: CRM deals in 2.0 Vsl Pipeline in Appointment Booked, Reschedule, Show up, No show up or Won, created today (IST): none. The newest deal in each stage was created 24 Dec or earlier. The pipeline has no Payment done stage.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (23 days old), so ad_sync_stale_days = 23. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation > Ad Launcher > Settings.",
   "Campaigns: ACTIVE-only pull for today, per this run's instructions; paused campaigns were omitted. One campaign was ACTIVE and spending today; MTD figures are 1-25 Dec 2026 (ACTIVE filter)."
  ],
@@ -42,13 +42,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-25",
-   "spend_today": 449.27,
-   "impressions_today": 891,
-   "clicks_today": 24,
-   "ctr_today": 2.69,
-   "spend_mtd": 22711.04,
-   "impressions_mtd": 58833,
-   "clicks_mtd": 1502,
+   "spend_today": 471.01,
+   "impressions_today": 975,
+   "clicks_today": 26,
+   "ctr_today": 2.67,
+   "spend_mtd": 22733.65,
+   "impressions_mtd": 58919,
+   "clicks_mtd": 1504,
    "ctr_mtd": 2.55
   }
  ]
