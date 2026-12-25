@@ -1,15 +1,15 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T21:10:00+05:30",
+ "generated_at": "2026-12-25T22:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 725.89,
-  "impressions": 1522.0,
-  "reach": 1462.0,
+  "spend": 749.59,
+  "impressions": 1628.0,
+  "reach": 1562.0,
   "link_clicks": 33.0,
   "leads": 2.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-25",
-   "spend_today": 725.89,
-   "impressions_today": 1522,
+   "spend_today": 751.69,
+   "impressions_today": 1633,
    "clicks_today": 43,
-   "ctr_today": 2.83,
-   "spend_mtd": 22988.74,
-   "impressions_mtd": 59469,
+   "ctr_today": 2.63,
+   "spend_mtd": 23014.54,
+   "impressions_mtd": 59580,
    "clicks_mtd": 1521,
-   "ctr_mtd": 2.56
+   "ctr_mtd": 2.55
   },
   {
    "id": "120252948403310412",
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 2,
- "cost_per_lead": 362.945,
- "cost_per_booking": 725.89,
+ "cost_per_lead": 374.795,
+ "cost_per_booking": 749.59,
  "reconciliation": {
   "meta_leads": 2.0,
   "crm_leads_deduped": 2,
@@ -109,7 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Snapshot at 2026-12-25T21:10 IST (scheduled run, partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918, date_preset today): spend 725.89, impressions 1522, reach 1462, link clicks 33, Meta leads 2. The single ACTIVE campaign's spend today is 725.89, which equals the account total."
+   "text": "Snapshot at 2026-12-25T22:12 IST (hourly scheduled run, partial day, runs to 24:00 IST). Meta figures pulled live for today only (account 392337929851918, time_range 25 Dec IST): spend 749.59, impressions 1628, reach 1562, link clicks 33, Meta leads 2."
+  },
+  {
+   "level": "warn",
+   "text": "Campaign spend today is 751.69 for the single ACTIVE campaign against 749.59 at account level: the two Meta pulls ran a few seconds apart, so the campaign figure is the slightly later reading (difference Rs 2.10)."
   },
   {
    "level": "warn",
@@ -117,7 +121,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (non-test). Checked every stage from Appointment Booked onward in 2.0 Vsl Pipeline: Reschedule 0 deals, Show up and No show up newest records are from 20 Dec and 21 Dec (none created today), Won 0 deals; 'Payment done' does not exist in this pipeline."
+   "text": "Bookings: 1 deal created today (IST) in Appointment Booked (non-test). Checked Appointment Booked, Reschedule, Show up, No show up and Won in 2.0 Vsl Pipeline: no Reschedule or Won deals exist; Show up and No show up deals were all created before today. 'Payment done' is not a stage in this pipeline."
   },
   {
    "level": "warn",
