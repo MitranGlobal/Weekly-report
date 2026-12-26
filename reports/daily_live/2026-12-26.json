@@ -1,16 +1,16 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:08:00+05:30",
+ "generated_at": "2026-12-26T08:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 188.83,
-  "impressions": 519.0,
-  "reach": 469.0,
-  "link_clicks": 11.0,
+  "spend": 252.61,
+  "impressions": 691.0,
+  "reach": 621.0,
+  "link_clicks": 12.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-26",
-   "spend_today": 188.83,
-   "impressions_today": 519,
-   "clicks_today": 13,
-   "ctr_today": 2.5,
-   "spend_mtd": 23368.26,
-   "impressions_mtd": 60647,
-   "clicks_mtd": 1549,
+   "spend_today": 252.61,
+   "impressions_today": 691,
+   "clicks_today": 15,
+   "ctr_today": 2.17,
+   "spend_mtd": 23433.47,
+   "impressions_mtd": 60821,
+   "clicks_mtd": 1551,
    "ctr_mtd": 2.55
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 94.415,
+ "cost_per_lead": 126.305,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 07:08 IST, 26 Dec 2026 (scheduled hourly run). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Run at 08:10 IST, 26 Dec 2026 (scheduled hourly run). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST): spend 188.83, impressions 519, reach 469, link clicks 11, Meta leads 1. Account-level purchases is not supported at this level, so purchases is recorded as 0."
+   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST): spend 252.61, impressions 691, reach 621, link clicks 12, Meta leads 1. Account-level purchases is not supported at this level, so purchases is recorded as 0."
   },
   {
    "level": "warn",
@@ -121,7 +121,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: CRM pipeline stages checked in 2.0 Vsl Pipeline (Appointment Booked 46 deals, Show up 40, No show up 31, Reschedule 0, Won 0; no Payment done stage exists). Newest Appointment Booked is created 25 Dec, so no deal was created 26 Dec and bookings_created_today is 0."
+   "text": "Bookings: CRM pipeline stages checked in 2.0 Vsl Pipeline (Appointment Booked 46 deals, newest created 25 Dec; Show up 40, newest 20 Dec; No show up 31, newest 21 Dec; Reschedule 0; Won 0). No deal was created 26 Dec, so bookings_created_today is 0."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 188.83, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
+   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 252.61, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
   }
  ]
 }
