@@ -1,16 +1,16 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T00:08:50+05:30",
+ "generated_at": "2026-12-27T01:08:17+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
-  "link_clicks": 0.0,
+  "spend": 28.22,
+  "impressions": 165.0,
+  "reach": 155.0,
+  "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,14 +22,14 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-26",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 24118.65,
-   "impressions_mtd": 63077,
-   "clicks_mtd": 1592,
+   "last_active": "2026-12-27",
+   "spend_today": 28.22,
+   "impressions_today": 165,
+   "clicks_today": 1,
+   "ctr_today": 0.61,
+   "spend_mtd": 24148.8,
+   "impressions_mtd": 63264,
+   "clicks_mtd": 1594,
    "ctr_mtd": 2.52
   },
   {
@@ -109,23 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 2026-12-27T00:08:50+05:30 (27 Dec 2026, first hour of the IST day). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Scheduled run at 2026-12-27T01:08:17+05:30 (27 Dec 2026, early IST day). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 27 Dec IST returned no metric row (no spend, impressions, reach, link clicks or leads recorded yet); a daily-increment read over 26-27 Dec likewise has no 27 Dec row. Today's Meta figures are therefore recorded as 0."
+   "text": "Meta account-level pull for 27 Dec IST (date_preset=today) returned spend Rs 28.22, 165 impressions, 155 reach, 1 link click and no Meta lead event yet."
   },
   {
    "level": "warn",
-   "text": "Campaign month-to-date pull (1-27 Dec, amount_spent > 0) moved by about 60.8 against yesterday's file, which matches the late-arriving 26 Dec data, not 27 Dec spend: Meta's 26 Dec row now reads spend 930.85, impressions 2949, link clicks 40, Meta leads 5 (the 23:08 IST snapshot had 870 / 2670 / 39 / 5). The 26 Dec figures in data/raw_today/2026-12-26.json and data/raw_month/2026-12.json are the earlier snapshot and were not rewritten in this run."
+   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 0 form submissions on the Condtioning Lead 2.0 form (no next page). A wider check (25 Dec 18:30 UTC to 27 Dec 18:30 UTC) returned 9 submissions, all dated 25-26 Dec, so the 27 Dec window is genuinely empty so far."
   },
   {
    "level": "warn",
-   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 0 form submissions on the Condtioning Lead 2.0 form (no next page). Sanity check: 0 fills = 0 unique + 0 dropped."
-  },
-  {
-   "level": "warn",
-   "text": "Bookings: no deal created 27 Dec in any booked stage. Newest records by created_at: Appointment Booked 26 Dec, Show up 20 Dec, No show up 21 Dec, Reschedule, Won and Payment done (the last has no such stage in this pipeline) have none. Bookings created today = 0."
+   "text": "Bookings: no deal created 27 Dec in any booked stage. Newest records by created_at: Appointment Booked 26 Dec, Show up 20 Dec, No show up 21 Dec; Reschedule and Won have no deals in this pipeline. Bookings created today = 0."
   },
   {
    "level": "warn",
@@ -133,7 +129,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's ACTIVE-only slice returned no spend, impressions or clicks for the one active campaign (19Nov26), consistent with the zero account-level row. The month-to-date list (1-27 Dec 2026, amount_spent > 0, any status) has four campaigns; the three paused ones are kept per data/raw_today/README.md. Both campaign pulls succeeded."
+   "text": "Campaigns: today's ACTIVE-only slice returned spend Rs 28.22, 165 impressions and 1 click for the one active campaign (19Nov26). The month-to-date list (1-27 Dec 2026, amount_spent > 0, any status) has four campaigns; the three paused ones are kept per data/raw_today/README.md. Both campaign pulls succeeded."
+  },
+  {
+   "level": "warn",
+   "text": "Late-arriving data: the 19Nov26 campaign's month-to-date spend moved from Rs 24,118.65 (00:08 IST snapshot) to Rs 24,148.80 in this pull, and the 26 Dec figures in data/raw_today/2026-12-26.json and data/raw_month/2026-12.json are the earlier snapshot and were not rewritten in this run."
   }
  ]
 }
