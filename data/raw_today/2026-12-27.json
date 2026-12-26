@@ -1,16 +1,16 @@
 {
  "date": "2026-12-27",
- "pulled_at": "2026-12-27T01:08:17+05:30",
+ "pulled_at": "2026-12-27T02:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 28.22,
-  "impressions": 165,
-  "reach": 155,
-  "link_clicks": 1,
+  "spend": 51.63,
+  "impressions": 254,
+  "reach": 246,
+  "link_clicks": 2,
   "leads": 0,
   "purchases": 0
  },
@@ -23,13 +23,13 @@
  },
  "ad_sync_stale_days": 25,
  "notes": [
-  "Scheduled run at 2026-12-27T01:08:17+05:30 (27 Dec 2026, early IST day). Partial day: figures run from 00:00 IST to the pull time and will grow.",
-  "Meta account-level pull for 27 Dec IST (date_preset=today) returned spend Rs 28.22, 165 impressions, 155 reach, 1 link click and no Meta lead event yet.",
-  "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 0 form submissions on the Condtioning Lead 2.0 form (no next page). A wider check (25 Dec 18:30 UTC to 27 Dec 18:30 UTC) returned 9 submissions, all dated 25-26 Dec, so the 27 Dec window is genuinely empty so far.",
-  "Bookings: no deal created 27 Dec in any booked stage. Newest records by created_at: Appointment Booked 26 Dec, Show up 20 Dec, No show up 21 Dec; Reschedule and Won have no deals in this pipeline. Bookings created today = 0.",
+  "Scheduled run at 2026-12-27T02:09 IST (27 Dec 2026, early IST day). Partial day: figures run from 00:00 IST to the pull time and will grow.",
+  "Meta account-level pull for 27 Dec IST (date_preset=today) returned spend Rs 51.63, 254 impressions, 246 reach, 2 link clicks and no Meta lead event yet.",
+  "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 0 form submissions on the Condtioning Lead 2.0 form (no next page), so the 27 Dec window is empty so far.",
+  "Bookings: no deal dated 27 Dec in any booked stage. Newest records by created_at: Appointment Booked 26 Dec, Show up 20 Dec, No show up 21 Dec; Reschedule and Won have no deals in this pipeline, and it has no Payment done stage. Bookings created today = 0.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (25 days old), so ad_sync_stale_days = 25. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: today's ACTIVE-only slice returned spend Rs 28.22, 165 impressions and 1 click for the one active campaign (19Nov26). The month-to-date list (1-27 Dec 2026, amount_spent > 0, any status) has four campaigns; the three paused ones are kept per data/raw_today/README.md. Both campaign pulls succeeded.",
-  "Late-arriving data: the 19Nov26 campaign's month-to-date spend moved from Rs 24,118.65 (00:08 IST snapshot) to Rs 24,148.80 in this pull, and the 26 Dec figures in data/raw_today/2026-12-26.json and data/raw_month/2026-12.json are the earlier snapshot and were not rewritten in this run."
+  "Campaigns: today's ACTIVE-only slice returned spend Rs 51.63, 254 impressions and 2 clicks for the one active campaign (19Nov26). The month-to-date list (1-27 Dec 2026, amount_spent > 0, any status) has four campaigns; the three paused ones are kept per data/raw_today/README.md. Both campaign pulls succeeded.",
+  "Late-arriving data: the 19Nov26 campaign's month-to-date spend moved from Rs 24,148.80 (01:08 IST snapshot) to Rs 24,171.08 in this pull. The 26 Dec figures in data/raw_today/2026-12-26.json and data/raw_month/2026-12.json are the earlier snapshot and were not rewritten in this run."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -44,13 +44,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-27",
-   "spend_today": 28.22,
-   "impressions_today": 165,
-   "clicks_today": 1,
-   "ctr_today": 0.61,
-   "spend_mtd": 24148.8,
-   "impressions_mtd": 63264,
-   "clicks_mtd": 1594,
+   "spend_today": 51.63,
+   "impressions_today": 254,
+   "clicks_today": 2,
+   "ctr_today": 0.79,
+   "spend_mtd": 24171.08,
+   "impressions_mtd": 63349,
+   "clicks_mtd": 1595,
    "ctr_mtd": 2.52
   },
   {
