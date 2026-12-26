@@ -1,28 +1,39 @@
 {
  "date": "2026-12-26",
- "pulled_at": "2026-12-26T11:08:00+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-26T12:09:00+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
  "meta": {
-  "spend": 399.48, "impressions": 1200, "reach": 1122, "link_clicks": 19, "leads": 2, "purchases": 0
+  "spend": 456.86,
+  "impressions": 1334,
+  "reach": 1232,
+  "link_clicks": 22,
+  "leads": 3,
+  "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 3,
-  "form_fills_meta": 3,
-  "leads_meta_unique": 3,
+  "form_fills_all": 4,
+  "form_fills_meta": 4,
+  "leads_meta_unique": 4,
   "bookings_created_today": 1
  },
  "ad_sync_stale_days": 24,
  "notes": [
-  "Run at 11:08 IST, 26 Dec 2026 (scheduled hourly run). Partial day: figures run from 00:00 IST to the pull time and will grow.",
-  "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST): spend 399.48, impressions 1200, reach 1122, link clicks 19, Meta leads 2. Account-level purchases is not supported at this level, so purchases is recorded as 0.",
-  "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 3 form submissions (26 Dec 01:00 IST, 01:27 IST and 08:53 IST), total 3, no next page. All three are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers, three distinct contacts. Sanity check: 3 fills = 3 unique + 0 dropped. Same three submissions as the 10:08 run, so no new form fills since then.",
-  "Bookings: CRM pipeline stages checked in 2.0 Vsl Pipeline (Appointment Booked 47 deals, newest created 26 Dec; Show up 40, newest 20 Dec; No show up 31, newest 21 Dec; Reschedule 0; Won 0; the pipeline has no Payment done stage). One deal was created 26 Dec in Appointment Booked, so bookings_created_today is 1.",
+  "Run at 12:09 IST, 26 Dec 2026 (scheduled hourly run). Partial day: figures run from 00:00 IST to the pull time and will grow.",
+  "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST): spend 456.86, impressions 1334, reach 1232, link clicks 22, Meta leads 3. Account-level omni_purchase returned null, so purchases is recorded as 0.",
+  "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 4 form submissions (26 Dec 01:00 IST, 01:27 IST, 08:53 IST and 11:20 IST), total 4, no next page. All four are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names or emails, four distinct contacts. Sanity check: 4 fills = 4 unique + 0 dropped. The 11:20 IST submission is new since the 11:08 run.",
+  "Bookings: CRM pipeline stages checked in 2.0 Vsl Pipeline (Appointment Booked, Reschedule, Show up, No show up, Won; the pipeline has no Payment done stage). Only one deal was created 26 Dec in any booked stage, in Appointment Booked. A deal created 25 Dec is not counted today. Note: the Appointment Booked query returned 23 of 47 deals, newest first, so all of today's deals are included.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (24 days old), so ad_sync_stale_days = 24. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 399.48, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
+  "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 456.86, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded. last_active for the running campaign is set to today, its most recent spend date."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-26"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-26"
+ },
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -32,8 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-26",
-   "spend_today": 399.48, "impressions_today": 1200, "clicks_today": 26, "ctr_today": 2.17,
-   "spend_mtd": 23580.38, "impressions_mtd": 61331, "clicks_mtd": 1562, "ctr_mtd": 2.55
+   "spend_today": 456.86,
+   "impressions_today": 1334,
+   "clicks_today": 27,
+   "ctr_today": 2.02,
+   "spend_mtd": 23644.47,
+   "impressions_mtd": 61466,
+   "clicks_mtd": 1563,
+   "ctr_mtd": 2.54
   },
   {
    "id": "120252948403310412",
@@ -43,8 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 4284.88, "impressions_mtd": 10589, "clicks_mtd": 241, "ctr_mtd": 2.28
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 4284.88,
+   "impressions_mtd": 10589,
+   "clicks_mtd": 241,
+   "ctr_mtd": 2.28
   },
   {
    "id": "120252838300310412",
@@ -54,8 +77,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 3558.49,
+   "impressions_mtd": 11678,
+   "clicks_mtd": 261,
+   "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
@@ -65,8 +94,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-03",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2451.19,
+   "impressions_mtd": 7921,
+   "clicks_mtd": 252,
+   "ctr_mtd": 3.18
   }
  ]
 }
