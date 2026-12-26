@@ -1,34 +1,34 @@
 {
  "date": "2026-12-26",
- "pulled_at": "2026-12-26T22:10:33+05:30",
+ "pulled_at": "2026-12-26T23:08:37+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 836.28,
-  "impressions": 2506,
-  "reach": 2274,
-  "link_clicks": 38,
-  "leads": 4,
+  "spend": 870,
+  "impressions": 2670,
+  "reach": 2455,
+  "link_clicks": 39,
+  "leads": 5,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 6,
+  "form_fills_all": 7,
+  "form_fills_meta": 7,
+  "leads_meta_unique": 7,
   "bookings_created_today": 1
  },
  "ad_sync_stale_days": 24,
  "notes": [
-  "Re-run at 22:10 IST, 26 Dec 2026 (scheduled hourly run). Partial day: figures run from 00:00 IST to the pull time and will grow.",
-  "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 836.28, impressions 2506, reach 2274, link clicks 38, Meta leads 4. Account-level omni_purchase returned null, so purchases is recorded as 0.",
-  "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 6 form submissions, no next page. All six are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names or emails, six distinct contacts. Sanity check: 6 fills = 6 unique + 0 dropped.",
-  "Bookings: 1 deal created 26 Dec in Appointment Booked (non-test). Show up, No show up, Reschedule and Won hold no deal created today (newest created 20, 21, 21 Dec respectively); the 2.0 Vsl Pipeline has no Payment done stage.",
+  "Re-run at 2026-12-26T23:08:37+05:30 (scheduled run, 26 Dec 2026). Partial day: figures run from 00:00 IST to the pull time and will grow.",
+  "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 870, impressions 2670, reach 2455, link clicks 39, Meta leads 5. Account-level omni_purchase returned null, so purchases is recorded as 0.",
+  "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 7 form submissions on the Condtioning Lead 2.0 form, no next page. All seven are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names, seven distinct contacts. Sanity check: 7 fills = 7 unique + 0 dropped.",
+  "Bookings: 1 deal created 26 Dec in Appointment Booked (non-test). Show up (newest created 20 Dec), No show up (newest 21 Dec), Reschedule (none), Won and Payment done (created Aug-Sep) hold no deal created today.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync on 2 Dec 2026 (24 days old), so ad_sync_stale_days = 24. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation → Ad Launcher → Settings.",
-  "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 836.28, matching the account-level 836.28). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
+  "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 870, matching the account-level 870). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,13 +43,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-26",
-   "spend_today": 836.28,
-   "impressions_today": 2506,
-   "clicks_today": 50,
-   "ctr_today": 2.0,
-   "spend_mtd": 24024,
-   "impressions_mtd": 62640,
-   "clicks_mtd": 1586,
+   "spend_today": 870,
+   "impressions_today": 2670,
+   "clicks_today": 52,
+   "ctr_today": 1.95,
+   "spend_mtd": 24057.86,
+   "impressions_mtd": 62805,
+   "clicks_mtd": 1588,
    "ctr_mtd": 2.53
   },
   {
