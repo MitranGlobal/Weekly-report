@@ -1,16 +1,16 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T17:08:19+05:30",
+ "generated_at": "2026-12-26T18:08:37+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 637.83,
-  "impressions": 1857.0,
-  "reach": 1700.0,
-  "link_clicks": 26.0,
+  "spend": 670.19,
+  "impressions": 1970.0,
+  "reach": 1806.0,
+  "link_clicks": 29.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-26",
-   "spend_today": 637.83,
-   "impressions_today": 1857,
-   "clicks_today": 35,
-   "ctr_today": 1.88,
-   "spend_mtd": 23825.51,
-   "impressions_mtd": 61990,
-   "clicks_mtd": 1571,
-   "ctr_mtd": 2.53
+   "spend_today": 670.19,
+   "impressions_today": 1970,
+   "clicks_today": 39,
+   "ctr_today": 1.98,
+   "spend_mtd": 23857.87,
+   "impressions_mtd": 62103,
+   "clicks_mtd": 1575,
+   "ctr_mtd": 2.54
   },
   {
    "id": "120252948403310412",
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 5,
- "cost_per_lead": 127.566,
- "cost_per_booking": 637.83,
+ "cost_per_lead": 134.038,
+ "cost_per_booking": 670.19,
  "reconciliation": {
   "meta_leads": 3.0,
   "crm_leads_deduped": 5,
@@ -109,11 +109,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 17:08 IST, 26 Dec 2026 (scheduled run). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Run at 18:08 IST, 26 Dec 2026 (scheduled run). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 637.83, impressions 1857, reach 1700, link clicks 26, Meta leads 3. Account-level omni_purchase returned null, so purchases is recorded as 0."
+   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 670.19, impressions 1970, reach 1806, link clicks 29, Meta leads 3. Account-level omni_purchase returned null, so purchases is recorded as 0."
   },
   {
    "level": "warn",
@@ -121,7 +121,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: CRM pipeline stages checked (Appointment Booked, Show up, No show up, Reschedule, Won, Payment done). Only one deal was created 26 Dec in any booked stage, in Appointment Booked (contact name withheld from published notes)."
+   "text": "Bookings: CRM pipeline stages checked (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Only one deal was created 26 Dec in any booked stage, in Appointment Booked (contact name withheld from published notes). Payment done is not a stage in this pipeline."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 637.83, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
+   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 670.19, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
   }
  ]
 }
