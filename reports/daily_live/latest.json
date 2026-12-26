@@ -1,16 +1,16 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T18:08:37+05:30",
+ "generated_at": "2026-12-26T19:09:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 670.19,
-  "impressions": 1970.0,
-  "reach": 1806.0,
-  "link_clicks": 29.0,
+  "spend": 698.4,
+  "impressions": 2077.0,
+  "reach": 1911.0,
+  "link_clicks": 31.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-26",
-   "spend_today": 670.19,
-   "impressions_today": 1970,
-   "clicks_today": 39,
-   "ctr_today": 1.98,
-   "spend_mtd": 23857.87,
-   "impressions_mtd": 62103,
-   "clicks_mtd": 1575,
-   "ctr_mtd": 2.54
+   "spend_today": 698.4,
+   "impressions_today": 2077,
+   "clicks_today": 41,
+   "ctr_today": 1.97,
+   "spend_mtd": 23886.08,
+   "impressions_mtd": 62210,
+   "clicks_mtd": 1577,
+   "ctr_mtd": 2.53
   },
   {
    "id": "120252948403310412",
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 5,
-  "form_fills_meta": 5,
-  "leads_meta_unique": 5,
+  "form_fills_all": 6,
+  "form_fills_meta": 6,
+  "leads_meta_unique": 6,
   "bookings_created_today": 1
  },
- "final_lead_count": 5,
- "cost_per_lead": 134.038,
- "cost_per_booking": 670.19,
+ "final_lead_count": 6,
+ "cost_per_lead": 116.39999999999999,
+ "cost_per_booking": 698.4,
  "reconciliation": {
   "meta_leads": 3.0,
-  "crm_leads_deduped": 5,
+  "crm_leads_deduped": 6,
   "match": false,
-  "gap": -2.0,
+  "gap": -3.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 18:08 IST, 26 Dec 2026 (scheduled run). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Run at 19:09 IST, 26 Dec 2026 (scheduled run). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 670.19, impressions 1970, reach 1806, link clicks 29, Meta leads 3. Account-level omni_purchase returned null, so purchases is recorded as 0."
+   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 698.40, impressions 2077, reach 1911, link clicks 31, Meta leads 3. Account-level omni_purchase returned null, so purchases is recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 5 form submissions, total 5, no next page. All five are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names or emails, five distinct contacts. Sanity check: 5 fills = 5 unique + 0 dropped."
+   "text": "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 6 form submissions, total 6, no next page. All six are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names or emails, six distinct contacts. Sanity check: 6 fills = 6 unique + 0 dropped. The earlier 18:08 IST snapshot showed 5 for the same window; the two extra submissions were made at 01:00 and 01:27 IST today and were missed by that pull. CRM now exceeds Meta's own lead count (6 vs 3), the normal direction for this form."
   },
   {
    "level": "warn",
-   "text": "Bookings: CRM pipeline stages checked (Appointment Booked, Reschedule, Show up, No show up, Payment done, Won). Only one deal was created 26 Dec in any booked stage, in Appointment Booked (contact name withheld from published notes). Payment done is not a stage in this pipeline."
+   "text": "Bookings: CRM pipeline stages checked (Appointment Booked, Reschedule, Show up, No show up, Won; Payment done is not a stage in the 2.0 Vsl Pipeline). Only one deal was created 26 Dec in any booked stage, in Appointment Booked (contact name withheld from published notes). Reschedule and Won hold no deals."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 670.19, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
+   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 698.40, matching the account-level figure). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
   }
  ]
 }
