@@ -1,17 +1,17 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T20:09:00+05:30",
+ "generated_at": "2026-12-26T21:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 743.25,
-  "impressions": 2194.0,
-  "reach": 2027.0,
-  "link_clicks": 35.0,
-  "leads": 3.0,
+  "spend": 794.58,
+  "impressions": 2363.0,
+  "reach": 2150.0,
+  "link_clicks": 36.0,
+  "leads": 4.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-26",
-   "spend_today": 742.33,
-   "impressions_today": 2190,
-   "clicks_today": 44,
-   "ctr_today": 2.01,
-   "spend_mtd": 23930.01,
-   "impressions_mtd": 62323,
-   "clicks_mtd": 1580,
-   "ctr_mtd": 2.54
+   "spend_today": 794.58,
+   "impressions_today": 2363,
+   "clicks_today": 48,
+   "ctr_today": 2.03,
+   "spend_mtd": 23982.26,
+   "impressions_mtd": 62496,
+   "clicks_mtd": 1584,
+   "ctr_mtd": 2.53
   },
   {
    "id": "120252948403310412",
@@ -92,13 +92,13 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 6,
- "cost_per_lead": 123.875,
- "cost_per_booking": 743.25,
+ "cost_per_lead": 132.43,
+ "cost_per_booking": 794.58,
  "reconciliation": {
-  "meta_leads": 3.0,
+  "meta_leads": 4.0,
   "crm_leads_deduped": 6,
   "match": false,
-  "gap": -3.0,
+  "gap": -2.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 20:09 IST, 26 Dec 2026 (scheduled run). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Run at 21:08 IST, 26 Dec 2026 (scheduled run). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 743.25, impressions 2194, reach 2027, link clicks 35, Meta leads 3. Account-level omni_purchase returned null, so purchases is recorded as 0."
+   "text": "Meta figures pulled live for today only (account 392337929851918, time_range 26 Dec IST, scheduled_task_run): spend 794.58, impressions 2363, reach 2150, link clicks 36, Meta leads 4. Account-level omni_purchase returned null, so purchases is recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 6 form submissions, no next page. All six are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names or emails, six distinct contacts. None of the six had an earlier submission in December (checked contact by contact from 1 Dec). Sanity check: 6 fills = 6 unique + 0 dropped."
+   "text": "CRM window 25 Dec 18:30 UTC to 26 Dec 18:30 UTC returned 6 form submissions, no next page. All six are Meta-ad visitors (has_fbclid true, utm_source fb-ad), no test markers in names or emails, six distinct contacts. Sanity check: 6 fills = 6 unique + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created 26 Dec in Appointment Booked (non-test). Show up, No show up, Reschedule and Won hold no deal created today. Payment done is not a stage in the 2.0 Vsl Pipeline."
+   "text": "Bookings: 1 deal created 26 Dec in Appointment Booked (non-test). Show up and No show up hold no deal created today (newest created 20 Dec and 21 Dec); Reschedule and Won are empty."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 742.33, within ₹1 of the account-level 743.25). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
+   "text": "Campaigns: today's slice is ACTIVE-only (one campaign running, spend 794.58, matching the account-level 794.58). The month-to-date list (1-26 Dec 2026, amount_spent > 0, any status) includes three paused campaigns that spent earlier this month, kept per data/raw_today/README.md. Both campaign pulls succeeded."
   }
  ]
 }
