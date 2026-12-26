@@ -1,16 +1,16 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T03:10:00+05:30",
+ "generated_at": "2026-12-27T04:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 63.19,
-  "impressions": 286.0,
-  "reach": 276.0,
-  "link_clicks": 2.0,
+  "spend": 77.42,
+  "impressions": 325.0,
+  "reach": 315.0,
+  "link_clicks": 3.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-27",
-   "spend_today": 63.19,
-   "impressions_today": 286,
-   "clicks_today": 2,
-   "ctr_today": 0.7,
-   "spend_mtd": 24182.64,
-   "impressions_mtd": 63381,
-   "clicks_mtd": 1595,
+   "spend_today": 77.42,
+   "impressions_today": 325,
+   "clicks_today": 4,
+   "ctr_today": 1.23,
+   "spend_mtd": 24196.87,
+   "impressions_mtd": 63420,
+   "clicks_mtd": 1597,
    "ctr_mtd": 2.52
   },
   {
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 2026-12-27 03:10 IST (early IST day). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Scheduled run at 2026-12-27 04:08 IST (early IST day). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 27 Dec IST (today only) returned spend Rs 63.19, 286 impressions, 276 reach, 2 link clicks and no Meta lead event yet."
+   "text": "Meta account-level pull for 27 Dec IST (today only) returned spend Rs 77.42, 325 impressions, 315 reach, 3 link clicks and no Meta lead event yet."
   },
   {
    "level": "warn",
-   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 0 form submissions on the Condtioning Lead 2.0 form (no next page), so the 27 Dec window is empty so far."
+   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 0 form submissions on the Condtioning Lead 2.0 form, and 0 across all forms, so the 27 Dec window is empty so far."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created 27 Dec in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). Newest Appointment Booked is dated 26 Dec. Bookings created today = 0."
+   "text": "Bookings: no deal created 27 Dec in Appointment Booked, Reschedule, Show up, No show up or Won. Newest Appointment Booked is dated 26 Dec. Bookings created today = 0."
   },
   {
    "level": "warn",
@@ -129,11 +129,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the month-to-date list (1-27 Dec 2026, any status, spend > 0) has four campaigns totalling Rs 34,477.20. That equals Meta's account-level month-to-date pull for the same range exactly. Campaign-level today slice (ACTIVE only) = Rs 63.19, matching the account total for today."
+   "text": "Campaigns: the month-to-date list (1-27 Dec 2026, spend > 0) has four campaigns totalling Rs 34,491.43. That equals Meta's account-level month-to-date pull for the same range exactly. Campaign-level today slice (ACTIVE only) = Rs 77.42, matching the account total for today."
   },
   {
    "level": "warn",
-   "text": "Late-arriving spend: the account's 1-26 Dec daily rows in data/raw_month/2026-12.json total Rs 33,934.79, while Meta's current 1-26 Dec figure is Rs 34,414.01 (34,477.20 less today's 63.19). The Rs 479.22 difference is spend Meta has added to earlier days since those rows were pulled. Past rows were not rewritten in this run."
+   "text": "Late-arriving spend: the account's 1-26 Dec daily rows in data/raw_month/2026-12.json total Rs 33,934.79, while Meta's current 1-26 Dec figure is Rs 34,414.01 (34,491.43 less today's 77.42). The Rs 479.22 difference is spend Meta has added to earlier days since those rows were pulled. Past rows were not rewritten in this run."
   }
  ]
 }
