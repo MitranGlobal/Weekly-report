@@ -1,31 +1,31 @@
 {
  "date": "2026-12-27",
- "pulled_at": "2026-12-27T12:08:09+05:30",
+ "pulled_at": "2026-12-27T14:08:15+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 513.08, "impressions": 1172, "reach": 1121, "link_clicks": 23, "leads": 1, "purchases": 0
+  "spend": 607.81, "impressions": 1374, "reach": 1309, "link_clicks": 28, "leads": 3, "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 1,
-  "form_fills_meta": 1,
-  "leads_meta_unique": 1,
+  "form_fills_all": 3,
+  "form_fills_meta": 3,
+  "leads_meta_unique": 3,
   "bookings_created_today": 1
  },
  "ad_sync_stale_days": 25,
  "notes": [
-  "Scheduled run at 2026-12-27T12:08:09+05:30. Partial day: figures run from 00:00 IST to the pull time and will grow.",
-  "Meta account-level pull for 27 Dec IST (today only, scheduled_task_run) returned spend Rs 513.08, 1172 impressions, 1121 reach, 23 link clicks and 1 Meta lead event. Purchases: none (omni_purchase null). Replaces the 11:08 IST pull (Rs 431.05), which was earlier in the day.",
-  "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 1 form submission on the Condtioning Lead 2.0 form (Meta ad, has_fbclid true, utm_source fb-ad, not a test). Kept 1, dropped 0, final 1. Same single lead as the 11:08 run.",
-  "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as today's lead; not a test). Re-checked with no pipeline filter: newest Appointment Booked deals are 27 Dec (Shivi), 26 Dec, 25 Dec. Reschedule (none), Show up (newest created 20 Dec), No show up (newest 21 Dec), Payment done (newest Sep 2026) and Won (Sep 2026) hold no deal created today. Bookings created today = 1.",
+  "Scheduled run at 2026-12-27T14:08 IST. Partial day: figures run from 00:00 IST to the pull time and will grow.",
+  "Meta account-level pull for 27 Dec IST (today only, scheduled_task_run) returned spend Rs 607.81, 1374 impressions, 1309 reach, 28 link clicks and 3 Meta lead events. Purchases: none (omni_purchase null). Replaces the 12:08 IST pull (Rs 513.08).",
+  "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 3 form submissions on the Condtioning Lead 2.0 form, all Meta ads (has_fbclid true, utm_source fb-ad), none tests. Kept 3, dropped 0, final 3. Two are new since the 12:08 run; the third is the 06:22 IST lead. No earlier December submissions from these three contacts.",
+  "Bookings: 1 deal created 27 Dec in Appointment Booked (same contact as the 06:22 IST lead; not a test). Newest Appointment Booked after that is 26 Dec. Reschedule: none. Show up (newest 20 Dec), No show up (newest 21 Dec), Payment done (newest Sep 2026) and Won (Sep 2026) hold no deal created today. Bookings created today = 1.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync 2 Dec 2026 (25 days old), so ad_sync_stale_days = 25. Today's Meta figures were pulled live, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: today's ACTIVE slice has one campaign, 19Nov26, whose spend Rs 513.08 matches the account total for today. The month-to-date list (amount_spent > 0, any status) includes the three paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), listed with their MTD figures and zero spend today.",
+  "Campaigns: today's ACTIVE slice has one campaign, 19Nov26, whose spend Rs 607.81 matches the account total for today. The month-to-date list (amount_spent > 0, any status) includes the three paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), listed with their MTD figures and zero spend today.",
   "Late-arriving spend: earlier 1-26 Dec daily rows in data/raw_month/2026-12.json were pulled before Meta added spend to some days. Past rows were not rewritten in this run."
  ],
  "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-27"},
  "campaigns": [
-  {"id": "120252592269270412", "name": "Schedule | ADV | Video | 19Nov26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-19", "last_active": "2026-12-27", "spend_today": 513.08, "impressions_today": 1172, "clicks_today": 30, "ctr_today": 2.56, "spend_mtd": 24632.69, "impressions_mtd": 64273, "clicks_mtd": 1623, "ctr_mtd": 2.53},
+  {"id": "120252592269270412", "name": "Schedule | ADV | Video | 19Nov26", "status": "ACTIVE", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-19", "last_active": "2026-12-27", "spend_today": 607.81, "impressions_today": 1374, "clicks_today": 37, "ctr_today": 2.69, "spend_mtd": 24727.42, "impressions_mtd": 64476, "clicks_mtd": 1630, "ctr_mtd": 2.53},
   {"id": "120252948403310412", "name": "Schedule | ADV | Video | 10Dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-12-10", "last_active": "2026-12-15", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null, "spend_mtd": 4284.88, "impressions_mtd": 10589, "clicks_mtd": 241, "ctr_mtd": 2.28},
   {"id": "120252838300310412", "name": "Schedule | MA | Video | 04dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-12-04", "last_active": "2026-12-08", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null, "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23},
   {"id": "120252751248830412", "name": "Schedule | ADV | Video | 01Dec26", "status": "PAUSED", "objective": "OUTCOME_LEADS", "daily_budget": 999, "created_time": "2026-11-30", "last_active": "2026-12-03", "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": null, "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18}
