@@ -1,16 +1,16 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T09:09:00+05:30",
+ "generated_at": "2026-12-27T10:08:18+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 349.34,
-  "impressions": 843.0,
-  "reach": 809.0,
-  "link_clicks": 15.0,
+  "spend": 398.85,
+  "impressions": 964.0,
+  "reach": 920.0,
+  "link_clicks": 19.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-27",
-   "spend_today": 349.34,
-   "impressions_today": 843,
-   "clicks_today": 20,
-   "ctr_today": 2.37,
-   "spend_mtd": 24468.79,
-   "impressions_mtd": 63941,
-   "clicks_mtd": 1613,
-   "ctr_mtd": 2.52
+   "spend_today": 398.85,
+   "impressions_today": 964,
+   "clicks_today": 25,
+   "ctr_today": 2.59,
+   "spend_mtd": 24518.3,
+   "impressions_mtd": 64062,
+   "clicks_mtd": 1618,
+   "ctr_mtd": 2.53
   }
  ],
  "crm": {
@@ -41,8 +41,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 1,
- "cost_per_lead": 349.34,
- "cost_per_booking": 349.34,
+ "cost_per_lead": 398.85,
+ "cost_per_booking": 398.85,
  "reconciliation": {
   "meta_leads": 1.0,
   "crm_leads_deduped": 1,
@@ -58,11 +58,11 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 2026-12-27T09:09 IST. Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Scheduled run at 2026-12-27T10:08:18+05:30 IST. Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 27 Dec IST (today only) returned spend Rs 349.34, 843 impressions, 809 reach, 15 link clicks and 1 Meta lead event. Purchases: none."
+   "text": "Meta account-level pull for 27 Dec IST (today only) returned spend Rs 398.85, 964 impressions, 920 reach, 19 link clicks and 1 Meta lead event. Purchases: none."
   },
   {
    "level": "warn",
@@ -70,7 +70,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as today's lead; not a test). Reschedule, Show up, No show up and Won were checked: none created today. The 2.0 Vsl Pipeline has no Payment done stage. Bookings created today = 1."
+   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as today's lead; not a test). Reschedule, Show up, No show up and Won have no deals created today; the 2.0 Vsl Pipeline has no Payment done stage. Bookings created today = 1."
   },
   {
    "level": "warn",
@@ -78,7 +78,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the today slice (ACTIVE) has one campaign, 19Nov26, whose spend Rs 349.34 matches the account total for today. Per this run's instruction, only ACTIVE or same-day-spending campaigns are listed; the paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26) are omitted from the campaigns array. Their month-to-date spend is still in the account totals."
+   "text": "Campaigns: the today slice (ACTIVE) has one campaign, 19Nov26, whose spend Rs 398.85 matches the account total for today. Per this run's instruction, only ACTIVE or same-day-spending campaigns are listed; the paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26) are omitted from the campaigns array. Their month-to-date spend is still in the account totals."
   },
   {
    "level": "warn",
