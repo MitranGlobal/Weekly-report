@@ -296,15 +296,15 @@
    "bookings": 1
   },
   {
-    "date": "2026-12-27",
-    "meta": {
-      "spend": 914.42,
-      "impressions": 2179,
-      "link_clicks": 37,
-      "leads": 4
-    },
-    "crm_leads_deduped": 4,
-    "bookings": 1
+   "date": "2026-12-27",
+   "meta": {
+    "spend": 960.79,
+    "impressions": 2350,
+    "link_clicks": 42,
+    "leads": 4
+   },
+   "crm_leads_deduped": 4,
+   "bookings": 1
   }
  ]
 }
