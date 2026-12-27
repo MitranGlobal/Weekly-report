@@ -1,16 +1,16 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T07:08:39+05:30",
+ "generated_at": "2026-12-27T08:08:33+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 167.87,
-  "impressions": 524.0,
-  "reach": 484.0,
-  "link_clicks": 8.0,
+  "spend": 233.8,
+  "impressions": 659.0,
+  "reach": 642.0,
+  "link_clicks": 11.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-27",
-   "spend_today": 167.87,
-   "impressions_today": 524,
-   "clicks_today": 10,
-   "ctr_today": 1.91,
-   "spend_mtd": 24287.32,
-   "impressions_mtd": 63619,
-   "clicks_mtd": 1603,
+   "spend_today": 233.8,
+   "impressions_today": 659,
+   "clicks_today": 15,
+   "ctr_today": 2.28,
+   "spend_mtd": 24353.25,
+   "impressions_mtd": 63755,
+   "clicks_mtd": 1608,
    "ctr_mtd": 2.52
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 1,
- "cost_per_lead": 167.87,
- "cost_per_booking": 167.87,
+ "cost_per_lead": 233.8,
+ "cost_per_booking": 233.8,
  "reconciliation": {
   "meta_leads": 1.0,
   "crm_leads_deduped": 1,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 2026-12-27T07:08:39+05:30 (IST). Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Scheduled run at 2026-12-27T08:08:33+05:30 (IST). Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 27 Dec IST (today only) returned spend Rs 167.87, 524 impressions, 484 reach, 8 link clicks and 1 Meta lead event."
+   "text": "Meta account-level pull for 27 Dec IST (today only) returned spend Rs 233.80, 659 impressions, 642 reach, 11 link clicks and 1 Meta lead event."
   },
   {
    "level": "warn",
-   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 1 form submission on the Condtioning Lead 2.0 form (Meta ad, has_fbclid true, not a test, first appearance of this contact in December). Kept 1, dropped 0, final 1."
+   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 1 form submission on the Condtioning Lead 2.0 form (Meta ad, has_fbclid true, not a test). Kept 1, dropped 0, final 1."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as today's lead; not a test). No Reschedule, Show up, No show up or Won deal was created today. Bookings created today = 1."
+   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as today's lead; not a test). Reschedule, Show up, No show up, Payment done and Won were checked: none created today. Bookings created today = 1."
   },
   {
    "level": "warn",
@@ -129,11 +129,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: the month-to-date list (1-27 Dec 2026, spend > 0) has four campaigns totalling Rs 34,581.88. The ACTIVE-only today slice (one campaign, 19Nov26) = Rs 167.87, matching the account total for today. Paused campaigns with spend earlier this month are kept, per data/raw_today/README.md."
+   "text": "Campaigns: the month-to-date list (1-27 Dec 2026, spend > 0) has four campaigns totalling Rs 34,647.81. The ACTIVE-only today slice (one campaign, 19Nov26) = Rs 233.80, matching the account total for today. Paused campaigns with spend earlier this month are kept, per data/raw_today/README.md."
   },
   {
    "level": "warn",
-   "text": "Late-arriving spend: the account's 1-26 Dec daily rows in data/raw_month/2026-12.json total Rs 33,934.79, while Meta's current 1-26 Dec figure is Rs 34,414.01 (34,581.88 less today's 167.87). The Rs 479.22 difference is spend Meta has added to earlier days since those rows were pulled. Past rows were not rewritten in this run."
+   "text": "Late-arriving spend: the account's 1-26 Dec daily rows in data/raw_month/2026-12.json total Rs 33,934.79, while Meta's current 1-26 Dec figure is Rs 34,414.01 (34,647.81 less today's 233.80). The Rs 479.22 difference is spend Meta has added to earlier days since those rows were pulled. Past rows were not rewritten in this run."
   }
  ]
 }
