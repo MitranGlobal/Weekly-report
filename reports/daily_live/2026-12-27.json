@@ -1,17 +1,17 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T17:07:00+05:30",
+ "generated_at": "2026-12-27T18:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 749.44,
-  "impressions": 1744.0,
-  "reach": 1670.0,
-  "link_clicks": 32.0,
-  "leads": 3.0,
+  "spend": 779.71,
+  "impressions": 1852.0,
+  "reach": 1760.0,
+  "link_clicks": 33.0,
+  "leads": 4.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-27",
-   "spend_today": 749.44,
-   "impressions_today": 1744,
-   "clicks_today": 41,
-   "ctr_today": 2.35,
-   "spend_mtd": 24869.13,
-   "impressions_mtd": 64850,
-   "clicks_mtd": 1635,
+   "spend_today": 779.71,
+   "impressions_today": 1852,
+   "clicks_today": 43,
+   "ctr_today": 2.32,
+   "spend_mtd": 24899.4,
+   "impressions_mtd": 64958,
+   "clicks_mtd": 1637,
    "ctr_mtd": 2.52
   },
   {
@@ -86,17 +86,17 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 3,
-  "form_fills_meta": 3,
-  "leads_meta_unique": 3,
+  "form_fills_all": 4,
+  "form_fills_meta": 4,
+  "leads_meta_unique": 4,
   "bookings_created_today": 1
  },
- "final_lead_count": 3,
- "cost_per_lead": 249.81333333333336,
- "cost_per_booking": 749.44,
+ "final_lead_count": 4,
+ "cost_per_lead": 194.9275,
+ "cost_per_booking": 779.71,
  "reconciliation": {
-  "meta_leads": 3.0,
-  "crm_leads_deduped": 3,
+  "meta_leads": 4.0,
+  "crm_leads_deduped": 4,
   "match": true,
   "gap": 0.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
@@ -109,23 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 2026-12-27T17:07 IST. Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Scheduled run at 2026-12-27T18:08 IST. Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 27 Dec IST (time_range 27 Dec only, scheduled_task_run) returned spend Rs 749.44, 1744 impressions, 1670 reach, 32 link clicks and 3 Meta lead events. Purchases: none (omni_purchase null). Replaces the 16:08 IST pull (Rs 702.34)."
+   "text": "Meta account-level pull for 27 Dec IST (time_range 27 Dec only, scheduled_task_run) returned spend Rs 779.71, 1852 impressions, 1760 reach, 33 link clicks and 4 Meta lead events. Purchases: none (omni_purchase null). Replaces the 17:07 IST pull (Rs 749.44)."
   },
   {
    "level": "warn",
-   "text": "Campaign check: the spend>0 ACTIVE campaign pull for 27 Dec lists one campaign, 19Nov26, at Rs 749.44. It matches the account total exactly."
+   "text": "Campaign check: the spend>0 ACTIVE campaign pull for 27 Dec lists one campaign, 19Nov26, at Rs 779.71. It matches the account total exactly."
   },
   {
    "level": "warn",
-   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 3 form submissions on the Condtioning Lead 2.0 form, all Meta ads (has_fbclid true, utm_source fb-ad), none tests, three different contacts. Kept 3, dropped 0, repeats 0, final 3. Unchanged since the 16:08 IST run."
+   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 4 form submissions on the Condtioning Lead 2.0 form, all Meta ads (has_fbclid true, utm_source fb-ad), none tests, four different contacts. Kept 4, dropped 0, repeats 0, final 4. None of the four contacts submitted earlier this month (checked by contact_id). Up from 3 at the 17:07 IST run."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as the 00:52 UTC form lead; not a test). Reschedule, Won hold no deals in this pipeline; Payment done is not a stage in it; Show up and No show up hold no deal created today. Bookings created today = 1."
+   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, not a test). Show up, No show up, Reschedule, Won hold no deal created today; Payment done is not a stage in this pipeline. Bookings created today = 1."
   },
   {
    "level": "warn",
