@@ -1,16 +1,16 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T14:08:15+05:30",
+ "generated_at": "2026-12-27T15:08:13+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 607.81,
-  "impressions": 1374.0,
-  "reach": 1309.0,
-  "link_clicks": 28.0,
+  "spend": 660.26,
+  "impressions": 1489.0,
+  "reach": 1412.0,
+  "link_clicks": 30.0,
   "leads": 3.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-27",
-   "spend_today": 607.81,
-   "impressions_today": 1374,
-   "clicks_today": 37,
-   "ctr_today": 2.69,
-   "spend_mtd": 24727.42,
-   "impressions_mtd": 64476,
-   "clicks_mtd": 1630,
+   "spend_today": 660.26,
+   "impressions_today": 1489,
+   "clicks_today": 39,
+   "ctr_today": 2.62,
+   "spend_mtd": 24779.95,
+   "impressions_mtd": 64593,
+   "clicks_mtd": 1633,
    "ctr_mtd": 2.53
   },
   {
@@ -92,8 +92,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 3,
- "cost_per_lead": 202.60333333333332,
- "cost_per_booking": 607.81,
+ "cost_per_lead": 220.08666666666667,
+ "cost_per_booking": 660.26,
  "reconciliation": {
   "meta_leads": 3.0,
   "crm_leads_deduped": 3,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Scheduled run at 2026-12-27T14:08 IST. Partial day: figures run from 00:00 IST to the pull time and will grow."
+   "text": "Scheduled run at 2026-12-27T15:08 IST. Partial day: figures run from 00:00 IST to the pull time and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 27 Dec IST (today only, scheduled_task_run) returned spend Rs 607.81, 1374 impressions, 1309 reach, 28 link clicks and 3 Meta lead events. Purchases: none (omni_purchase null). Replaces the 12:08 IST pull (Rs 513.08)."
+   "text": "Meta account-level pull for 27 Dec IST (today only, scheduled_task_run) returned spend Rs 660.26, 1489 impressions, 1412 reach, 30 link clicks and 3 Meta lead events. Purchases: none (omni_purchase null). Replaces the 14:08 IST pull (Rs 607.81)."
   },
   {
    "level": "warn",
-   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 3 form submissions on the Condtioning Lead 2.0 form, all Meta ads (has_fbclid true, utm_source fb-ad), none tests. Kept 3, dropped 0, final 3. Two are new since the 12:08 run; the third is the 06:22 IST lead. No earlier December submissions from these three contacts."
+   "text": "CRM window 26 Dec 18:30 UTC to 27 Dec 18:30 UTC returned 3 form submissions on the Condtioning Lead 2.0 form, all Meta ads (has_fbclid true, utm_source fb-ad), none tests, three different contacts. Kept 3, dropped 0, repeats 0, final 3."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (same contact as the 06:22 IST lead; not a test). Newest Appointment Booked after that is 26 Dec. Reschedule: none. Show up (newest 20 Dec), No show up (newest 21 Dec), Payment done (newest Sep 2026) and Won (Sep 2026) hold no deal created today. Bookings created today = 1."
+   "text": "Bookings: 1 deal created 27 Dec in Appointment Booked (Shivi, same contact as the 00:52 UTC form lead; not a test). The next newest Appointment Booked deal was created 26 Dec. Reschedule, Show up, No show up and Won hold no deal created today. The 2.0 Vsl Pipeline has no Payment done stage. Bookings created today = 1."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's ACTIVE slice has one campaign, 19Nov26, whose spend Rs 607.81 matches the account total for today. The month-to-date list (amount_spent > 0, any status) includes the three paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), listed with their MTD figures and zero spend today."
+   "text": "Campaigns: today's ACTIVE slice has one campaign, 19Nov26, whose spend Rs 660.26 matches the account total for today. The month-to-date list (amount_spent > 0, any status) includes the three paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), listed with their MTD figures and zero spend today."
   },
   {
    "level": "warn",
