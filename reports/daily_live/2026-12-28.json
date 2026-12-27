@@ -1,16 +1,16 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T01:10:00+05:30",
+ "generated_at": "2026-12-28T02:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 26.05,
-  "impressions": 97.0,
-  "reach": 90.0,
-  "link_clicks": 1.0,
+  "spend": 44.05,
+  "impressions": 156.0,
+  "reach": 150.0,
+  "link_clicks": 2.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -23,65 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-28",
-   "spend_today": 26.05,
-   "impressions_today": 97,
-   "clicks_today": 3,
-   "ctr_today": 3.09,
-   "spend_mtd": 25249.27,
-   "impressions_mtd": 66175,
-   "clicks_mtd": 1661,
+   "spend_today": 44.05,
+   "impressions_today": 156,
+   "clicks_today": 4,
+   "ctr_today": 2.56,
+   "spend_mtd": 25267.27,
+   "impressions_mtd": 66234,
+   "clicks_mtd": 1662,
    "ctr_mtd": 2.51
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
-   "last_active": "2026-12-15",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 4284.88,
-   "impressions_mtd": 10589,
-   "clicks_mtd": 241,
-   "ctr_mtd": 2.28
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 3558.49,
-   "impressions_mtd": 11678,
-   "clicks_mtd": 261,
-   "ctr_mtd": 2.23
-  },
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
   }
  ],
  "crm": {
@@ -109,11 +58,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-28 01:10 IST (hourly scheduled run). The India day has only just started (about one hour in), so every figure is a partial day that will grow."
+   "text": "Run at 2026-12-28 02:12 IST (hourly scheduled run). The India day is about two hours in, so every figure is partial and will grow."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for date_preset today returned Rs 26.05 spend, 97 impressions, 90 reach, 1 link click, 3 clicks. Meta's lead field is empty (recorded as 0) and purchases are unsupported at this level (recorded as 0)."
+   "text": "Meta account-level pull for date_preset today (scheduled_task_run): spend Rs 44.05, impressions 156, reach 150, inline link clicks 2 (link_click field). Meta's lead field is null (recorded as 0) and omni_purchase is null (recorded as 0)."
   },
   {
    "level": "warn",
@@ -121,7 +70,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created 28 Dec in Appointment Booked, Reschedule, Show up, No show up, Payment done or Won. The newest deals in each stage were created 27 Dec or earlier (Appointment Booked newest 27 Dec; Show up newest 20 Dec; No show up newest 21 Dec; Payment done and Won have no deals from today). Bookings created today = 0."
+   "text": "Bookings: Appointment Booked (48 deals, newest created 27 Dec), Reschedule (none), Show up (40, newest 20 Dec), No show up (31, newest 21 Dec), Won (none). The 2.0 Vsl Pipeline has no 'Payment done' stage, so nothing to count there. No deal created 28 Dec in any booked stage, so bookings created today = 0."
   },
   {
    "level": "warn",
@@ -129,11 +78,11 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: today's ACTIVE slice has one campaign, 19Nov26, with Rs 26.05 spent so far today. The month-to-date list (1-28 Dec 2026, amount_spent > 0, any status) includes the three paused campaigns that spent earlier this month (10Dec26, 04dec26, 01Dec26), kept with their MTD figures and zero spend today, per data/raw_today/README.md. Both campaign pulls succeeded. Note: the run brief asked for ACTIVE or same-day-spending campaigns only; the README's month-to-date rule was followed instead because these paused campaigns spent this month and the meta.html cards show their MTD figures."
+   "text": "Campaigns: the ACTIVE pull for 28 Dec lists one campaign, 19Nov26, at Rs 44.05, which equals the account total exactly. Month-to-date pull (1-28 Dec, amount_spent > 0, any status) was merged in for 19Nov26's MTD figures. Per this run's brief, paused campaigns with no spend today (10Dec26, 04dec26, 01Dec26) are omitted from the campaigns array. Note: data/raw_today/README.md's month-to-date rule would keep them; the brief's explicit filter was followed here."
   },
   {
    "level": "warn",
-   "text": "Month-to-date spend for 19Nov26 rose from Rs 25,221.61 (the 28 Dec 00:12 IST figure) to Rs 25,249.27 at 01:10 IST on 28 Dec. The Rs 27.66 difference is Rs 26.05 spent today plus Rs 1.61 of late spend from 27 Dec after the 23:10 run."
+   "text": "Month-to-date spend for 19Nov26 rose from Rs 25,249.27 (the 28 Dec 01:10 IST figure) to Rs 25,267.27 at 02:12 IST. The Rs 18.00 difference is the change in today's spend since the 01:10 run."
   }
  ]
 }
