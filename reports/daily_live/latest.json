@@ -1,16 +1,16 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T00:10:00+05:30",
+ "generated_at": "2026-12-29T01:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
-  "link_clicks": 0.0,
+  "spend": 31.9,
+  "impressions": 148.0,
+  "reach": 125.0,
+  "link_clicks": 3.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,66 +22,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2026-12-28",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 26247.8,
-   "impressions_mtd": 69185,
-   "clicks_mtd": 1736,
+   "last_active": "2026-12-29",
+   "spend_today": 31.9,
+   "impressions_today": 148,
+   "clicks_today": 4,
+   "ctr_today": 2.7,
+   "spend_mtd": 26283.61,
+   "impressions_mtd": 69340,
+   "clicks_mtd": 1740,
    "ctr_mtd": 2.51
-  },
-  {
-   "id": "120252948403310412",
-   "name": "Schedule | ADV | Video | 10Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-10",
-   "last_active": "2026-12-15",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 4284.88,
-   "impressions_mtd": 10589,
-   "clicks_mtd": 241,
-   "ctr_mtd": 2.28
-  },
-  {
-   "id": "120252838300310412",
-   "name": "Schedule | MA | Video | 04dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-12-04",
-   "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 3558.49,
-   "impressions_mtd": 11678,
-   "clicks_mtd": 261,
-   "ctr_mtd": 2.23
-  },
-  {
-   "id": "120252751248830412",
-   "name": "Schedule | ADV | Video | 01Dec26",
-   "status": "PAUSED",
-   "objective": "OUTCOME_LEADS",
-   "daily_budget": 999,
-   "created_time": "2026-11-30",
-   "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": null,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
   }
  ],
  "crm": {
@@ -109,11 +58,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-29 00:10 IST (scheduled hourly run, first pull of the India day 29 Dec, which opened at 00:00 IST). Figures run from 00:00 IST to the pull time, so the day has barely started."
+   "text": "Run at 2026-12-29 01:12 IST (hourly run, second pull of the India day 29 Dec). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull for 29 Dec returned no metric rows (no spend, impressions, reach, link clicks or leads recorded yet), so every Meta figure is zero. The same field set returned full data for 28 Dec, so the pull path itself works; zero here means no delivery recorded yet for the new day."
+   "text": "Meta account-level pull, date_preset today (scheduled_task_run): spend Rs 31.90, impressions 148, reach 125, inline link clicks 3, Meta lead 0, omni_purchase null so purchases recorded as 0. This is up from the 00:10 IST run (all zero)."
   },
   {
    "level": "warn",
@@ -121,19 +70,15 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created 29 Dec in Appointment Booked or any later stage (Reschedule, Show up, No show up, Payment done, Won). The newest lead-type records in the CRM are dated 28 Dec. Bookings created today = 0."
+   "text": "Bookings: query_opportunities on the 2.0 Vsl Pipeline for Appointment Booked, Reschedule, Show up, No show up and Won, sorted by created_at descending. The newest record in each stage was created 28 Dec or earlier, so no deal was created 29 Dec. Payment done is not a stage in this pipeline. Bookings created today = 0. The Appointment Booked list was truncated at 24 of 49 rows, but it is sorted newest first, so the omitted rows are older."
   },
   {
    "level": "warn",
-   "text": "Ad sync: the get_ad_connection_health tool is not available in this session, so ad_sync_stale_days = 27 is carried forward from 28 Dec (26) plus one day; the last Meta report date on record is 2026-12-02. Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
+   "text": "Ad sync: get_ad_connection_health is not available in this session, so ad_sync_stale_days = 27 is carried forward (last Meta report date on record 2026-12-02). Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, with no spend or delivery recorded yet today. The month-to-date list (1-29 Dec 2026, amount_spent > 0, any status) has 4 campaigns; the three PAUSED December campaigns keep their MTD figures with zero spend today."
-  },
-  {
-   "level": "warn",
-   "text": "Correction to the 28 Dec figures: Meta's late reporting now shows 28 Dec at Rs 1022.16 spend, 3093 impressions, 57 inline link clicks and 11 Meta leads, up from the 23:10 IST snapshot (Rs 948.10, 2819, 51, 10). The 28 Dec CRM window now shows 12 submissions from 11 distinct contacts (the 23:10 snapshot showed 10). The monthly file's 28 Dec row has been refreshed to these full-day figures; the 28 Dec daily snapshot was left as published at 23:10."
+   "text": "Campaigns: both pulls succeeded. Per this run's instructions the campaigns array holds only campaigns that are ACTIVE or spent today, so the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are left out. Their month-to-date spend is still in the account totals. This differs from data/raw_today/README.md, which keeps paused campaigns with MTD spend; the owner should confirm which they want. The only campaign spending today is 19Nov26, at Rs 31.90, equal to the account total."
   }
  ]
 }
