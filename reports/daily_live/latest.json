@@ -1,15 +1,15 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T02:08:32+05:30",
+ "generated_at": "2026-12-29T03:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 49.75,
-  "impressions": 207.0,
-  "reach": 201.0,
+  "spend": 57.78,
+  "impressions": 245.0,
+  "reach": 233.0,
   "link_clicks": 4.0,
   "leads": 0.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-29",
-   "spend_today": 49.75,
-   "impressions_today": 207,
+   "spend_today": 57.78,
+   "impressions_today": 245,
    "clicks_today": 5,
-   "ctr_today": 2.42,
-   "spend_mtd": 26301.46,
-   "impressions_mtd": 69399,
+   "ctr_today": 2.04,
+   "spend_mtd": 26309.49,
+   "impressions_mtd": 69437,
    "clicks_mtd": 1741,
    "ctr_mtd": 2.51
   }
@@ -58,27 +58,27 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-29T02:08:32+05:30 IST (hourly run, third pull of the India day 29 Dec). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2026-12-29T03:08 IST (hourly run, first pull of the India day 29 Dec). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, date_preset today (scheduled_task_run): spend Rs 49.75, impressions 207, reach 201, link_click 4, Meta lead 0, omni_purchase null so purchases recorded as 0. Up from the 01:12 IST run (Rs 31.90, 148 impressions)."
+   "text": "Meta account-level pull, time_range 29 Dec only (scheduled_task_run): spend Rs 57.78, impressions 245, reach 233, link_click 4, Meta lead 0, omni_purchase null so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission (has_more false). That submission has no fbclid and no utm_source fb-ad (landing page learn.mitranglobal.com), so it is dropped as non-Meta. Sanity check: 1 fill = 0 kept + 1 dropped."
+   "text": "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission (has_more false). That submission has landing page learn.mitranglobal.com and no fbclid or utm_source fb-ad, so it is dropped as non-Meta. Sanity check: 1 fill = 0 kept + 1 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: query_opportunities on the 2.0 Vsl Pipeline for Appointment Booked, Reschedule, Show up, No show up and Won, sorted by created_at descending. The newest record in each stage was created 28 Dec or earlier, so no deal was created 29 Dec. Reschedule and Won are empty. Payment done is not a stage in this pipeline. Bookings created today = 0. The Appointment Booked list was truncated at 24 of 49 rows, but it is sorted newest first, so the omitted rows are older."
+   "text": "Bookings: query_opportunities on the 2.0 Vsl Pipeline. Appointment Booked (49, newest created 28 Dec), Show up (41, newest 24 Dec), No show up (31, newest 21 Dec), Reschedule and Won (none). No deal was created 29 Dec, so bookings created today = 0."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health is not available in this session, so ad_sync_stale_days = 27 is carried forward (last Meta report date on record 2026-12-02). Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
+   "text": "Ad sync: no get_ad_connection_health tool is available in this session, so ad_sync_stale_days = 27 is carried forward (last Meta report date on record 2026-12-02). Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. Per this run's instructions the campaigns array holds only campaigns that are ACTIVE or spent today, so the three PAUSED December campaigns (10Dec26, 04Dec26, 01Dec26) are left out. Their month-to-date spend is still in the account totals. This differs from data/raw_today/README.md, which keeps paused campaigns with MTD spend; the owner should confirm which they want. The only campaign spending today is 19Nov26, at Rs 49.75, equal to the account total."
+   "text": "Campaigns: both pulls succeeded. Per this run's instructions the campaigns array holds only ACTIVE campaigns, so the three PAUSED December campaigns (10Dec26, 04Dec26, 01Dec26) are left out. Their month-to-date spend is still in the account totals. data/raw_today/README.md says paused campaigns with MTD spend should be kept; the owner should confirm which they want. The only ACTIVE campaign (19Nov26) spent Rs 57.78 today, equal to the account total."
   }
  ]
 }
