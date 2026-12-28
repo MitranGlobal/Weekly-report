@@ -1,34 +1,34 @@
 {
  "date": "2026-12-29",
- "pulled_at": "2026-12-29T01:12:00+05:30",
+ "pulled_at": "2026-12-29T02:08:32+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 31.9,
-  "impressions": 148,
-  "reach": 125,
-  "link_clicks": 3,
+  "spend": 49.75,
+  "impressions": 207,
+  "reach": 201,
+  "link_clicks": 4,
   "leads": 0,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 0,
+  "form_fills_all": 1,
   "form_fills_meta": 0,
   "leads_meta_unique": 0,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 27,
  "notes": [
-  "Run at 2026-12-29 01:12 IST (hourly run, second pull of the India day 29 Dec). Figures run from 00:00 IST to the pull time.",
-  "Meta account-level pull, date_preset today (scheduled_task_run): spend Rs 31.90, impressions 148, reach 125, inline link clicks 3, Meta lead 0, omni_purchase null so purchases recorded as 0. This is up from the 00:10 IST run (all zero).",
-  "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 0 submissions (has_more false). Sanity check: 0 fills = 0 kept + 0 dropped.",
-  "Bookings: query_opportunities on the 2.0 Vsl Pipeline for Appointment Booked, Reschedule, Show up, No show up and Won, sorted by created_at descending. The newest record in each stage was created 28 Dec or earlier, so no deal was created 29 Dec. Payment done is not a stage in this pipeline. Bookings created today = 0. The Appointment Booked list was truncated at 24 of 49 rows, but it is sorted newest first, so the omitted rows are older.",
+  "Run at 2026-12-29T02:08:32+05:30 IST (hourly run, third pull of the India day 29 Dec). Figures run from 00:00 IST to the pull time.",
+  "Meta account-level pull, date_preset today (scheduled_task_run): spend Rs 49.75, impressions 207, reach 201, link_click 4, Meta lead 0, omni_purchase null so purchases recorded as 0. Up from the 01:12 IST run (Rs 31.90, 148 impressions).",
+  "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission (has_more false). That submission has no fbclid and no utm_source fb-ad (landing page learn.mitranglobal.com), so it is dropped as non-Meta. Sanity check: 1 fill = 0 kept + 1 dropped.",
+  "Bookings: query_opportunities on the 2.0 Vsl Pipeline for Appointment Booked, Reschedule, Show up, No show up and Won, sorted by created_at descending. The newest record in each stage was created 28 Dec or earlier, so no deal was created 29 Dec. Reschedule and Won are empty. Payment done is not a stage in this pipeline. Bookings created today = 0. The Appointment Booked list was truncated at 24 of 49 rows, but it is sorted newest first, so the omitted rows are older.",
   "Ad sync: get_ad_connection_health is not available in this session, so ad_sync_stale_days = 27 is carried forward (last Meta report date on record 2026-12-02). Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. Per this run's instructions the campaigns array holds only campaigns that are ACTIVE or spent today, so the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are left out. Their month-to-date spend is still in the account totals. This differs from data/raw_today/README.md, which keeps paused campaigns with MTD spend; the owner should confirm which they want. The only campaign spending today is 19Nov26, at Rs 31.90, equal to the account total."
+  "Campaigns: both pulls succeeded. Per this run's instructions the campaigns array holds only campaigns that are ACTIVE or spent today, so the three PAUSED December campaigns (10Dec26, 04Dec26, 01Dec26) are left out. Their month-to-date spend is still in the account totals. This differs from data/raw_today/README.md, which keeps paused campaigns with MTD spend; the owner should confirm which they want. The only campaign spending today is 19Nov26, at Rs 49.75, equal to the account total."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,13 +43,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-29",
-   "spend_today": 31.9,
-   "impressions_today": 148,
-   "clicks_today": 4,
-   "ctr_today": 2.7,
-   "spend_mtd": 26283.61,
-   "impressions_mtd": 69340,
-   "clicks_mtd": 1740,
+   "spend_today": 49.75,
+   "impressions_today": 207,
+   "clicks_today": 5,
+   "ctr_today": 2.42,
+   "spend_mtd": 26301.46,
+   "impressions_mtd": 69399,
+   "clicks_mtd": 1741,
    "ctr_mtd": 2.51
   }
  ]
