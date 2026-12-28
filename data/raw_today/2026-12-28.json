@@ -1,10 +1,18 @@
 {
  "date": "2026-12-28",
- "pulled_at": "2026-12-28T07:08:00+05:30",
- "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+ "pulled_at": "2026-12-28T08:12:00+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
  "currency": "INR",
  "meta": {
-  "spend": 129.7, "impressions": 352, "reach": 343, "link_clicks": 11, "leads": 3, "purchases": 0
+  "spend": 182.94,
+  "impressions": 509,
+  "reach": 499,
+  "link_clicks": 13,
+  "leads": 3,
+  "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
@@ -15,14 +23,17 @@
  },
  "ad_sync_stale_days": 26,
  "notes": [
-  "Run at 2026-12-28 07:08 IST (scheduled task run). The India day is about seven hours in, so every figure is partial and will grow.",
-  "Meta account-level pull, date_preset today (scheduled_task_run): spend Rs 129.70, impressions 352, reach 343, link clicks 11, Meta lead 3. omni_purchase is null (recorded as 0).",
-  "CRM window 27 Dec 18:30 UTC to 28 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 3 submissions, no next page: all three Meta-ad visitors (has_fbclid true, contact_source fb-ad), three distinct contacts, none a test. Sanity check: 3 fills = 3 kept + 0 dropped.",
-  "Bookings: no deal created 28 Dec in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). Newest Appointment Booked is created 27 Dec; newest Show up 20 Dec; newest No show up 21 Dec; Reschedule and Won have none. Bookings created today = 0.",
+  "Run at 2026-12-28 08:12 IST (hourly scheduled run). The India day is about eight hours in, so every figure is partial and will grow.",
+  "Meta account-level pull, date_preset today (scheduled_task_run): spend Rs 182.94, impressions 509, reach 499, link clicks 13, Meta lead 3. omni_purchase is null (recorded as 0).",
+  "CRM window 27 Dec 18:30 UTC to 28 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 3 submissions, no next page (has_more false): all three Meta-ad visitors (has_fbclid true, contact_source fb-ad, utm_source fb-ad), three distinct contacts. Sanity check: 3 fills = 3 kept + 0 dropped. Names and emails were not re-read this run (include_answers false); no test pattern was visible in the rows.",
+  "Bookings: no deal created 28 Dec in Appointment Booked, Reschedule, Show up, No show up or Won (the 2.0 Vsl Pipeline has no Payment done stage). Newest Appointment Booked is created 27 Dec; Reschedule and Won have none. Bookings created today = 0.",
   "Ad sync: get_ad_connection_health reports Meta as 'degraded', last full ad-data sync 2 Dec 2026 (26 days old), so ad_sync_stale_days = 26. Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: the ACTIVE slice for 28 Dec has one campaign, 19Nov26, at Rs 127.86. The account total is Rs 129.70; the Rs 1.84 difference is spend not attributed to any ACTIVE campaign today (a campaign that spent earlier today and is no longer active would not appear in the active-only slice). The headline uses the account total. Month-to-date list (1-28 Dec, amount_spent > 0, any status) has the same four campaigns as the morning run; 19Nov26 MTD spend is Rs 25,351.67. Both campaign pulls succeeded."
+  "Campaigns: the ACTIVE slice for 28 Dec has one campaign, 19Nov26, at Rs 182.94, which equals the account total. Month-to-date list (1-28 Dec, amount_spent > 0, any status) has the same four campaigns as earlier today. Both campaign pulls succeeded."
  ],
- "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-28"},
+ "campaigns_month_range": {
+  "since": "2026-12-01",
+  "until": "2026-12-28"
+ },
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -32,8 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-28",
-   "spend_today": 127.86, "impressions_today": 347, "clicks_today": 13, "ctr_today": 3.75,
-   "spend_mtd": 25351.67, "impressions_mtd": 66428, "clicks_mtd": 1671, "ctr_mtd": 2.52
+   "spend_today": 182.94,
+   "impressions_today": 509,
+   "clicks_today": 19,
+   "ctr_today": 3.73,
+   "spend_mtd": 25406.75,
+   "impressions_mtd": 66590,
+   "clicks_mtd": 1677,
+   "ctr_mtd": 2.52
   },
   {
    "id": "120252948403310412",
@@ -43,8 +60,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 4284.88, "impressions_mtd": 10589, "clicks_mtd": 241, "ctr_mtd": 2.28
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 4284.88,
+   "impressions_mtd": 10589,
+   "clicks_mtd": 241,
+   "ctr_mtd": 2.28
   },
   {
    "id": "120252838300310412",
@@ -54,8 +77,14 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 3558.49,
+   "impressions_mtd": 11678,
+   "clicks_mtd": 261,
+   "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
@@ -65,8 +94,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-03",
-   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
-   "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2451.19,
+   "impressions_mtd": 7921,
+   "clicks_mtd": 252,
+   "ctr_mtd": 3.18
   }
  ]
 }
