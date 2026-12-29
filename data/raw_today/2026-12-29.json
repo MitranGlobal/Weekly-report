@@ -1,34 +1,34 @@
 {
  "date": "2026-12-29",
- "pulled_at": "2026-12-29T20:08:00+05:30",
+ "pulled_at": "2026-12-29T21:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 693.78,
-  "impressions": 1866,
-  "reach": 1723,
-  "link_clicks": 32,
+  "spend": 747.28,
+  "impressions": 2011,
+  "reach": 1813,
+  "link_clicks": 34,
   "leads": 4,
   "purchases": 0
  },
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 7,
-  "form_fills_meta": 6,
-  "leads_meta_unique": 5,
+  "form_fills_all": 8,
+  "form_fills_meta": 7,
+  "leads_meta_unique": 6,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 27,
  "notes": [
-  "Run at 2026-12-29 20:08 IST (scheduled hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time.",
-  "Meta account-level pull, time_range 29 Dec only: spend Rs 693.78, impressions 1866, reach 1723, inline link clicks 32 (link_click field), Meta lead 4. omni_purchase returned null, so purchases recorded as 0.",
-  "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions, has_more false. Six are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad) and five distinct contacts: one contact submitted twice and is counted once. One submission (a plain form visit, no fbclid, no fb-ad source, contact_source form) is dropped as not from a Meta ad. Sanity check: 7 fills = 6 kept + 1 dropped; 6 kept rows = 5 unique people. The same five people were already counted at the 19:08 IST run; no new leads since then.",
-  "Bookings: no deal created 29 Dec (by the CRM's created date) in Appointment Booked, Show up, No show up, Reschedule, Won or Payment done (the pipeline has no 'Payment done' stage). Newest Appointment Booked deals are dated 28 Dec, newest Show up 24 Dec, newest No show up 21 Dec. Reschedule and Won have no deals. Bookings created today = 0.",
+  "Run at 2026-12-29 21:08 IST (scheduled hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time.",
+  "Meta account-level pull, time_range 29 Dec only: spend Rs 747.28, impressions 2011, reach 1813, inline link clicks 34 (link_click field), Meta lead 4. omni_purchase returned null, so purchases recorded as 0.",
+  "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 8 submissions, has_more false. Seven are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad) and six distinct contacts: one contact submitted twice and is counted once. One submission (plain form visit, no fbclid, no fb-ad source, contact_source form) is dropped as not from a Meta ad. Sanity check: 8 fills = 7 kept + 1 dropped; 7 kept rows = 6 unique people. No test names or internal/test email domains among the kept rows. Compared with the 20:08 IST run, one new Meta-ad submission has arrived since, taking unique people from 5 to 6.",
+  "Bookings: no deal created 29 Dec (by the CRM's created date) in Appointment Booked, Show up, No show up, Reschedule, Won. Newest Appointment Booked deals are dated 28 Dec, newest Show up 24 Dec, newest No show up 21 Dec, Reschedule has no deals, Won deals are from Sep 2026. Bookings created today = 0.",
   "Ad sync: get_ad_connection_health ran this time. Meta's last full report date is 2026-12-02 (state degraded, reason stale), so ad_sync_stale_days = 27. Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, at Rs 693.78, equal to the account total. The month-to-date list (1-29 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today."
+  "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, at Rs 747.28, equal to the account total. The month-to-date list (1-29 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,13 +43,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-29",
-   "spend_today": 693.78,
-   "impressions_today": 1866,
-   "clicks_today": 45,
-   "ctr_today": 2.41,
-   "spend_mtd": 26949.1,
-   "impressions_mtd": 71070,
-   "clicks_mtd": 1781,
+   "spend_today": 747.28,
+   "impressions_today": 2011,
+   "clicks_today": 49,
+   "ctr_today": 2.44,
+   "spend_mtd": 27002.6,
+   "impressions_mtd": 71215,
+   "clicks_mtd": 1785,
    "ctr_mtd": 2.51
   },
   {
