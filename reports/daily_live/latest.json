@@ -1,15 +1,15 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T17:12:00+05:30",
+ "generated_at": "2026-12-29T18:12:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 608.76,
-  "impressions": 1605.0,
-  "reach": 1472.0,
+  "spend": 641.94,
+  "impressions": 1685.0,
+  "reach": 1565.0,
   "link_clicks": 28.0,
   "leads": 4.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-29",
-   "spend_today": 608.76,
-   "impressions_today": 1605,
+   "spend_today": 641.94,
+   "impressions_today": 1685,
    "clicks_today": 40,
-   "ctr_today": 2.49,
-   "spend_mtd": 26863.96,
-   "impressions_mtd": 70808,
+   "ctr_today": 2.37,
+   "spend_mtd": 26897.14,
+   "impressions_mtd": 70888,
    "clicks_mtd": 1776,
    "ctr_mtd": 2.51
   },
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 5,
- "cost_per_lead": 121.752,
+ "cost_per_lead": 128.388,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 4.0,
@@ -109,27 +109,27 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-29T17:12 IST (scheduled hourly run 'Daily live tracking update'). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2026-12-29 18:12 IST (scheduled hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, date_preset today (29 Dec only), scheduled_task_run: spend Rs 608.76, impressions 1605, reach 1472, link clicks 28 (inline and link_click agree), Meta lead 4, omni_purchase null (0). Up from Rs 574.57 at the 16:12 run."
+   "text": "Meta account-level pull, time_range 29 Dec only: spend Rs 641.94, impressions 1685, reach 1565, inline link clicks 28, Meta lead 4. omni_purchase returned null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions, has_more false. Six are Meta-ad visitors (has_fbclid true, contact_source fb-ad, utm_source fb-ad): 5 unique contacts; one contact submitted twice. One submission came from the site with no fbclid and no utm_source (contact_source form), dropped as non-Meta. No test entries (no @mitranglobal.com addresses, no test names). Sanity check: 7 fills = 6 Meta rows + 1 dropped; 6 rows = 5 unique contacts + 1 repeat. Unchanged from the 16:12 run."
+   "text": "CRM window 28 Dec 18:30 UTC to 29 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions, has_more false. Six are Meta-ad visitors (has_fbclid true, utm_source fb-ad, contact_source fb-ad) and five distinct contact ids: one contact (1b2c39c6) submitted twice and is counted once. One submission (contact from a plain form visit, no fbclid, no fb-ad source) is dropped as not from a Meta ad. Sanity check: 7 fills = 6 kept + 1 dropped; 6 kept rows = 5 unique people. The same five people were already counted at the 17:12 IST run."
   },
   {
    "level": "warn",
-   "text": "Bookings: query_opportunities by stage in 2.0 Vsl Pipeline, newest-first by created_at: Appointment Booked (newest created 28 Dec), Show up (newest 24 Dec), No show up (newest 21 Dec), Reschedule (none), Payment done (stage not in this pipeline), Won (customer type, newest 12 Sep). No deal was created 29 Dec, so bookings created today = 0."
+   "text": "Bookings: no deal created 29 Dec (by the CRM's created date) in Appointment Booked, Reschedule, Show up, No show up or Won in the 2.0 Vsl Pipeline. Newest Appointment Booked deals are dated 28 Dec. Bookings created today = 0."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health reports state degraded, last_report_date 2026-12-02, so ad_sync_stale_days = 27 (2 Dec to 29 Dec). Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
+   "text": "Ad sync: get_ad_connection_health ran this time. Meta's last full report date is 2026-12-02 (state degraded, reason stale), so ad_sync_stale_days = 27. Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, at Rs 608.76, equal to the account total. The month-to-date list (1-29 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today, as data/raw_today/README.md asks. (The scheduled prompt's 'only ACTIVE or same-day-spending' wording conflicts with that README; the README was followed, as in the earlier runs.)"
+   "text": "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, at Rs 641.94, equal to the account total. The month-to-date list (1-29 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today."
   }
  ]
 }
