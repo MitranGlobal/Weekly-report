@@ -1,15 +1,15 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T04:12:00+05:30",
+ "generated_at": "2026-12-30T05:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 72.97,
-  "impressions": 191.0,
-  "reach": 184.0,
+  "spend": 84.31,
+  "impressions": 214.0,
+  "reach": 206.0,
   "link_clicks": 4.0,
   "leads": 1.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-30",
-   "spend_today": 72.97,
-   "impressions_today": 191,
+   "spend_today": 84.31,
+   "impressions_today": 214,
    "clicks_today": 4,
-   "ctr_today": 2.09,
-   "spend_mtd": 27237.87,
-   "impressions_mtd": 72011,
+   "ctr_today": 1.87,
+   "spend_mtd": 27249.21,
+   "impressions_mtd": 72034,
    "clicks_mtd": 1797,
-   "ctr_mtd": 2.5
+   "ctr_mtd": 2.49
   },
   {
    "id": "120252948403310412",
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 72.97,
+ "cost_per_lead": 84.31,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-30 04:12 IST (scheduled hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time, so this is still an early-morning snapshot."
+   "text": "Run at 2026-12-30 05:10 IST (scheduled hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time, so this is an early-morning snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, date_preset today (30 Dec only): spend 72.97, impressions 191, reach 184, link clicks 4, Meta leads 1, purchases 0 (omni_purchase null)."
+   "text": "Meta account-level pull, time_range 30 Dec only: spend Rs 84.31, impressions 214, reach 206, inline link clicks 4 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 29 Dec 18:30 UTC to 30 Dec 18:30 UTC returned 1 submission on the Condtioning Lead 2.0 form (Meta ad: utm_source fb-ad, has_fbclid true, contact_source fb-ad, submitted 29 Dec 20:19 UTC, i.e. 01:49 IST on 30 Dec). Not a test. Sanity check: 1 fill = 1 kept + 0 dropped. Same single lead as the earlier runs today."
+   "text": "CRM window 29 Dec 18:30 UTC to 30 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission, has_more false. It is the same single lead as the earlier runs today: Meta ad (utm_source fb-ad, has_fbclid true, contact_source fb-ad), submitted 29 Dec 20:19 UTC (01:49 IST on 30 Dec). Not a test. Sanity check: 1 fill = 1 kept + 0 dropped; 1 kept row = 1 unique person."
   },
   {
    "level": "warn",
-   "text": "Bookings: no deal created 30 Dec in any booking stage. Appointment Booked (49 in stage, newest created 28 Dec), Reschedule (none), Show up (41 in stage, newest created 24 Dec), No show up (31 in stage, newest created 21 Dec), Won (none). Payment done stage does not exist in this pipeline. Bookings created today = 0."
+   "text": "Bookings: no deal created 30 Dec in any booking stage. Appointment Booked (49 in stage, newest created 28 Dec), Show up (41 in stage, newest created 24 Dec), No show up (31 in stage, newest created 21 Dec), Reschedule (none), Won (none). Payment done stage does not exist in this pipeline. Bookings created today = 0."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, spending 72.97 so far today (191 impressions, 4 clicks). The month-to-date list (1-30 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today, per data/raw_today/README.md. last_active for 19Nov26 is 30 Dec, its most recent spend day."
+   "text": "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, spending 84.31 so far today (214 impressions, 4 clicks), equal to the account total. The month-to-date list (1-30 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today, per data/raw_today/README.md. Note: the scheduled prompt asked to omit paused campaigns with no spend today; the README's MTD rule was followed instead, consistent with the earlier runs today and the 22:07 / 23:08 IST runs on 29 Dec."
   }
  ]
 }
