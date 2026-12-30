@@ -328,6 +328,16 @@
    "crm_leads_deduped": 6,
    "bookings": 0
   },
-  {"date": "2026-12-30", "meta": {"spend": 368.22, "impressions": 1045, "link_clicks": 19, "leads": 3}, "crm_leads_deduped": 3, "bookings": 0}
+  {
+   "date": "2026-12-30",
+   "meta": {
+    "spend": 414.12,
+    "impressions": 1169,
+    "link_clicks": 22,
+    "leads": 3
+   },
+   "crm_leads_deduped": 3,
+   "bookings": 0
+  }
  ]
 }
