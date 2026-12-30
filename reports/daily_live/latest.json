@@ -1,15 +1,15 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T03:08:10+05:30",
+ "generated_at": "2026-12-31T04:08:39+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 75.42,
-  "impressions": 208.0,
-  "reach": 204.0,
+  "spend": 82.78,
+  "impressions": 229.0,
+  "reach": 218.0,
   "link_clicks": 7.0,
   "leads": 1.0,
   "purchases": 0.0
@@ -23,12 +23,12 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 75.42,
-   "impressions_today": 208,
+   "spend_today": 82.78,
+   "impressions_today": 229,
    "clicks_today": 9,
-   "ctr_today": 4.33,
-   "spend_mtd": 28235.5,
-   "impressions_mtd": 75134,
+   "ctr_today": 3.93,
+   "spend_mtd": 28243.88,
+   "impressions_mtd": 75157,
    "clicks_mtd": 1866,
    "ctr_mtd": 2.48
   },
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 37.71,
+ "cost_per_lead": 41.39,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-31 03:08 IST (scheduled_task_run, Daily live tracking update). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2026-12-31T04:08:39+05:30 (scheduled_task_run, Daily live tracking update). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 75.42, impressions 208, reach 204, inline link clicks 7 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0."
+   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 82.78, impressions 229, reach 218, inline link clicks 7 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), 2 distinct contacts, neither a test. Sanity check: 2 fills = 2 kept + 0 dropped. The 02:12 IST run counted 1; this fresh query returns 2 (the 00:36 IST submission was missed earlier), so today's CRM count is corrected to 2."
+   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), 2 distinct contacts, neither a test. Sanity check: 2 fills = 2 kept + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created today. Appointment Booked newest rows are dated 30 Dec; Reschedule none; Show up newest 24 Dec; No show up newest 21 Dec; Payment done (stage not in this pipeline); Won none. Bookings created today = 0 so far."
+   "text": "Bookings: 0 created today. Newest created_at per stage: Appointment Booked 30 Dec, Reschedule none, Show up 24 Dec, No show up 21 Dec, Payment done 6 Sep, Won 12 Sep (created Aug/Sep). None created 31 Dec."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 75.42 today (208 impressions, 9 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 38530.06; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md (the scheduled prompt's parenthetical asked to omit paused campaigns; the README rule was followed, consistent with earlier runs)."
+   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 82.78 today (229 impressions, 9 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 38538.44; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md (the scheduled prompt's step 3b asked to omit paused campaigns; the README rule was followed, consistent with earlier runs)."
   }
  ]
 }
