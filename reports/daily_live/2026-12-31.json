@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T00:15:00+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "meta": {
+  "spend": 0.0,
+  "impressions": 0.0,
+  "reach": 0.0,
+  "link_clicks": 0.0,
+  "leads": 0.0,
+  "purchases": 0.0
+ },
+ "campaigns": [
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-12-30",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": null,
+   "spend_mtd": 28152.05,
+   "impressions_mtd": 74910,
+   "clicks_mtd": 1856,
+   "ctr_mtd": 2.48
+  },
+  {
+   "id": "120252948403310412",
+   "name": "Schedule | ADV | Video | 10Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-10",
+   "last_active": "2026-12-15",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 4284.88,
+   "impressions_mtd": 10589,
+   "clicks_mtd": 241,
+   "ctr_mtd": 2.28
+  },
+  {
+   "id": "120252838300310412",
+   "name": "Schedule | MA | Video | 04dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-12-04",
+   "last_active": "2026-12-08",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 3558.49,
+   "impressions_mtd": 11678,
+   "clicks_mtd": 261,
+   "ctr_mtd": 2.23
+  },
+  {
+   "id": "120252751248830412",
+   "name": "Schedule | ADV | Video | 01Dec26",
+   "status": "PAUSED",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-30",
+   "last_active": "2026-12-03",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 2451.19,
+   "impressions_mtd": 7921,
+   "clicks_mtd": 252,
+   "ctr_mtd": 3.18
+  }
+ ],
+ "crm": {
+  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
+  "form_fills_all": 0,
+  "form_fills_meta": 0,
+  "leads_meta_unique": 0,
+  "bookings_created_today": 0
+ },
+ "final_lead_count": 0,
+ "cost_per_lead": null,
+ "cost_per_booking": null,
+ "reconciliation": {
+  "meta_leads": 0.0,
+  "crm_leads_deduped": 0,
+  "match": true,
+  "gap": 0.0,
+  "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
+ },
+ "sanity_ok": true,
+ "flags": [
+  {
+   "level": "warn",
+   "text": "CRM's Meta ad-spend sync is 29 days old. Lead and booking counts above are live CRM data either way; only the CRM's own cost-per-lead view may lag until it's resynced."
+  },
+  {
+   "level": "warn",
+   "text": "Run at 2026-12-31 00:15 IST (scheduled_task_run, Daily live tracking update). This is the first run of the India day, so figures cover roughly the first 15 minutes only."
+  },
+  {
+   "level": "warn",
+   "text": "Meta account-level pull, time_range 31 Dec only: no insight row returned, so spend, impressions, reach, link clicks and Meta leads are all 0. The same call for 30 Dec returned metrics, so the tool is working; Meta simply has no delivery recorded for 31 Dec yet."
+  },
+  {
+   "level": "warn",
+   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 0 submissions, has_more false. Sanity check: 0 fills = 0 kept + 0 dropped."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: 0 created today. The newest Appointment Booked records are dated 30 Dec or earlier; the newest lead-type and customer-type pipeline records are also dated 30 Dec or earlier, so no booking was created on 31 Dec."
+  },
+  {
+   "level": "warn",
+   "text": "Ad sync: get_ad_connection_health reports state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 29. Fix: Lead Generation -> Ad Launcher -> Settings."
+  },
+  {
+   "level": "warn",
+   "text": "Campaigns: ACTIVE pull returned one campaign (19Nov26) with no spend yet today. MTD pull (1-31 Dec 2026, amount_spent > 0) returned 4 campaigns summing to Rs 38,446.61; the three PAUSED December campaigns keep their MTD figures and zero spend today."
+  },
+  {
+   "level": "warn",
+   "text": "Correction to 30 Dec: the 30 Dec row was pulled at 23:08 IST and missed the last hour. Meta's figure for the full 30 Dec is now Rs 984.05 spend, 3073 impressions, 54 inline link clicks, 6 Meta leads. CRM count for 30 Dec is unchanged at 6 (re-checked, window 29 Dec 18:30 UTC to 30 Dec 18:30 UTC, 6 submissions, all Meta ads). The 30 Dec monthly row has been updated to the full-day figures; the 30 Dec daily snapshot is left as the 23:08 pull."
+  }
+ ]
+}
