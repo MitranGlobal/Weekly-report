@@ -1,16 +1,16 @@
 {
  "date": "2026-12-30",
- "pulled_at": "2026-12-30T06:10:00+05:30",
+ "pulled_at": "2026-12-30T07:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 102.32,
-  "impressions": 262,
-  "reach": 250,
-  "link_clicks": 4,
+  "spend": 118.16,
+  "impressions": 331,
+  "reach": 319,
+  "link_clicks": 7,
   "leads": 1,
   "purchases": 0
  },
@@ -23,12 +23,12 @@
  },
  "ad_sync_stale_days": 28,
  "notes": [
-  "Run at 2026-12-30 06:10 IST (scheduled hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time, so this is an early-morning snapshot.",
-  "Meta account-level pull, time_range 30 Dec only: spend Rs 102.32, impressions 262, reach 250, inline link clicks 4 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0.",
+  "Run at 2026-12-30 07:08 IST (scheduled daily-live run, scheduled_task_run). Figures run from 00:00 IST to the pull time, so this is an early-morning snapshot.",
+  "Meta account-level pull, time_range 30 Dec only: spend Rs 118.16, impressions 331, reach 319, inline link clicks 7 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0.",
   "CRM window 29 Dec 18:30 UTC to 30 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission, has_more false. It is the same single lead as the earlier runs today: Meta ad (utm_source fb-ad, has_fbclid true, contact_source fb-ad), submitted 29 Dec 20:19 UTC (01:49 IST on 30 Dec). Not a test. Sanity check: 1 fill = 1 kept + 0 dropped; 1 kept row = 1 unique person.",
-  "Bookings: no deal created 30 Dec in any booking stage. Appointment Booked (49 in stage, newest created 28 Dec), Show up (41 in stage, newest created 24 Dec), No show up (31 in stage, newest created 21 Dec), Reschedule (none), Won (none). Bookings created today = 0.",
+  "Bookings: no deal created 30 Dec in any booking stage. Appointment Booked (49 in stage, newest created 28 Dec), Show up (50 in stage, newest created 24 Dec), No show up (31 in stage, newest created 21 Dec), Reschedule (none), Payment done (newest created Sep 2026), Won (newest created Sep 2026). Bookings created today = 0.",
   "Ad sync: get_ad_connection_health ran this time. Meta's last full report date is 2026-12-02 (state degraded, reason stale), so ad_sync_stale_days = 28. Today's Meta figures come from a live pull, so they are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, spending 102.32 so far today (262 impressions, 4 clicks), equal to the account total. The month-to-date list (1-30 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today, per data/raw_today/README.md."
+  "Campaigns: both pulls succeeded. Today's ACTIVE slice has one campaign, 19Nov26, spending 118.16 so far today (331 impressions, 8 clicks), equal to the account total. The month-to-date list (1-30 Dec 2026, amount_spent > 0, any status) has 4 campaigns: the three PAUSED December campaigns (10Dec26, 04dec26, 01Dec26) are kept with their MTD figures and zero spend today, per data/raw_today/README.md. Note: the scheduled prompt asked to omit paused campaigns with no spend today; the README's MTD rule was followed instead, consistent with the earlier runs today."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -43,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-30",
-   "spend_today": 102.32,
-   "impressions_today": 262,
-   "clicks_today": 4,
-   "ctr_today": 1.53,
-   "spend_mtd": 27267.28,
-   "impressions_mtd": 72083,
-   "clicks_mtd": 1797,
-   "ctr_mtd": 2.49
+   "spend_today": 118.16,
+   "impressions_today": 331,
+   "clicks_today": 8,
+   "ctr_today": 2.42,
+   "spend_mtd": 27283.16,
+   "impressions_mtd": 72153,
+   "clicks_mtd": 1801,
+   "ctr_mtd": 2.5
   },
   {
    "id": "120252948403310412",
