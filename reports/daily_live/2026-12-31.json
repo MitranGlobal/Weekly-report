@@ -1,16 +1,16 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T06:08:36+05:30",
+ "generated_at": "2026-12-31T07:08:40+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 108.46,
-  "impressions": 286.0,
-  "reach": 272.0,
-  "link_clicks": 7.0,
+  "spend": 125.93,
+  "impressions": 325.0,
+  "reach": 310.0,
+  "link_clicks": 8.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 108.46,
-   "impressions_today": 286,
-   "clicks_today": 9,
-   "ctr_today": 3.15,
-   "spend_mtd": 28269.56,
-   "impressions_mtd": 75214,
-   "clicks_mtd": 1866,
+   "spend_today": 125.93,
+   "impressions_today": 325,
+   "clicks_today": 10,
+   "ctr_today": 3.08,
+   "spend_mtd": 28287.03,
+   "impressions_mtd": 75253,
+   "clicks_mtd": 1867,
    "ctr_mtd": 2.48
   },
   {
@@ -92,7 +92,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 54.23,
+ "cost_per_lead": 62.965,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -109,19 +109,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-31T06:08:36+05:30 (scheduled_task_run, Daily live tracking update). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2026-12-31T07:08:40+05:30 (scheduled_task_run, Daily live tracking update). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 108.46, impressions 286, reach 272, inline link clicks 7 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0."
+   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 125.93, impressions 325, reach 310, inline link clicks 8 (link_click field), Meta lead 1. omni_purchase returned null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), 2 distinct contacts, neither a test. Sanity check: 2 fills = 2 kept + 0 dropped. No new form submissions since the 04:08 IST run."
+   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), 2 distinct contacts, neither a test. Sanity check: 2 fills = 2 kept + 0 dropped."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created today. Newest created_at per stage: Appointment Booked 30 Dec, Reschedule none, Show up 24 Dec, No show up 21 Dec, Payment done 6 Sep, Won 12 Sep (created Aug/Sep). None created 31 Dec."
+   "text": "Bookings: 0 created today. Newest created_at per stage: Appointment Booked 30 Dec, Reschedule none, Show up 24 Dec, No show up 21 Dec, Payment done 2 Sep, Won 3 Sep. None created 31 Dec."
   },
   {
    "level": "warn",
@@ -129,7 +129,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 108.46 today (286 impressions, 9 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 38,564.12; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md (the scheduled prompt's step 3b asked to omit paused campaigns; the README rule was followed, consistent with earlier runs)."
+   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 125.93 today (325 impressions, 10 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 38,581.59; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md."
   }
  ]
 }
