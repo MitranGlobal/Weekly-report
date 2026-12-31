@@ -1,16 +1,16 @@
 {
  "date": "2026-12-31",
- "pulled_at": "2026-12-31T10:09:04+05:30",
+ "pulled_at": "2026-12-31T11:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 300.42,
-  "impressions": 630,
-  "reach": 597,
-  "link_clicks": 14,
+  "spend": 323.82,
+  "impressions": 706,
+  "reach": 671,
+  "link_clicks": 15,
   "leads": 4,
   "purchases": 0
  },
@@ -23,13 +23,13 @@
  },
  "ad_sync_stale_days": 29,
  "notes": [
-  "Run at 2026-12-31T10:09:04+05:30 (scheduled_task_run, Daily live tracking update). Figures run from 00:00 IST to the pull time.",
-  "Meta account-level pull, time_range 31 Dec only: spend Rs 300.42, impressions 630, reach 597, inline link clicks 14 (link_click field), Meta lead 4. omni_purchase returned null, so purchases recorded as 0.",
-  "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 5 submissions, has_more false. All 5 are Meta ads (fb-ad, has_fbclid true), 5 distinct contacts, none a test. Sanity check: 5 fills = 5 kept + 0 dropped. The 08:08 IST run counted 3; Anu Jeevan (02:48 UTC) and Rupa (02:55 UTC) have come in since.",
-  "Monthly dedup check: none of the five contacts has an earlier Meta-ad submission in December (checked per contact from 30 Nov 18:30 UTC), so each counts once for the month.",
-  "Bookings: 0 created today. Newest created_at per stage: Appointment Booked 30 Dec (top rows, list sorted newest first, 51 total, first 25 read), Reschedule none, Show up 24 Dec, No show up 21 Dec, Won none. The 2.0 Vsl Pipeline has no 'Payment done' stage, so it contributes 0. None created 31 Dec.",
-  "Ad sync: get_ad_connection_health: state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 29. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 300.42 today (630 impressions, 18 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 38,759.24; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md."
+  "Run at 2026-12-31T11:08:00+05:30 (scheduled_task_run, Daily live tracking update). Figures run from 00:00 IST to the pull time.",
+  "Meta account-level pull, time_range 31 Dec only: spend Rs 323.82, impressions 706, reach 671, inline link clicks 15 (link_click field), Meta lead 4. omni_purchase returned null, so purchases recorded as 0.",
+  "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 5 submissions, has_more false. All 5 are Meta ads (fb-ad, has_fbclid true), 5 distinct contacts, none a test. Sanity check: 5 fills = 5 kept + 0 dropped. Same five contacts as the 10:09 IST run; no new submissions since then.",
+  "Monthly dedup check: carried over from the 10:09 IST run, none of the five contacts has an earlier Meta-ad submission in December, so each counts once for the month.",
+  "Bookings: 0 created today. Every later stage checked across both pipelines: Appointment Booked newest 30 Dec (51 total), Reschedule none, Show up newest 24 Dec, No show up newest 21 Dec, Payment done 6 Sep, Won 3 Sep. None created 31 Dec.",
+  "Ad sync: get_ad_connection_health state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 29. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
+  "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 324.78 today (709 impressions, 20 clicks); this differs from the account-level spend of Rs 323.82 by Rs 0.96 between the two Meta pulls. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 38,784.44; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -44,13 +44,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 300.42,
-   "impressions_today": 630,
-   "clicks_today": 18,
-   "ctr_today": 2.86,
-   "spend_mtd": 28464.68,
-   "impressions_mtd": 75562,
-   "clicks_mtd": 1875,
+   "spend_today": 324.78,
+   "impressions_today": 709,
+   "clicks_today": 20,
+   "ctr_today": 2.82,
+   "spend_mtd": 28489.88,
+   "impressions_mtd": 75642,
+   "clicks_mtd": 1877,
    "ctr_mtd": 2.48
   },
   {

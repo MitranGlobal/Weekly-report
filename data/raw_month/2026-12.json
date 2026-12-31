@@ -342,9 +342,9 @@
     {
       "date": "2026-12-31",
       "meta": {
-        "spend": 300.42,
-        "impressions": 630,
-        "link_clicks": 14,
+        "spend": 323.82,
+        "impressions": 706,
+        "link_clicks": 15,
         "leads": 4
       },
       "crm_leads_deduped": 5,
