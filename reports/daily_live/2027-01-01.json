@@ -1,0 +1,88 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T00:09:00+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "meta": {
+  "spend": 0.0,
+  "impressions": 0.0,
+  "reach": 0.0,
+  "link_clicks": 0.0,
+  "leads": 0.0,
+  "purchases": 0.0
+ },
+ "campaigns": [
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2026-12-31",
+   "spend_today": 0,
+   "impressions_today": 0,
+   "clicks_today": 0,
+   "ctr_today": 0,
+   "spend_mtd": 0,
+   "impressions_mtd": 0,
+   "clicks_mtd": 0,
+   "ctr_mtd": 0
+  }
+ ],
+ "crm": {
+  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once per month (first appearance)",
+  "form_fills_all": 0,
+  "form_fills_meta": 0,
+  "leads_meta_unique": 0,
+  "bookings_created_today": 0
+ },
+ "final_lead_count": 0,
+ "cost_per_lead": null,
+ "cost_per_booking": null,
+ "reconciliation": {
+  "meta_leads": 0.0,
+  "crm_leads_deduped": 0,
+  "match": true,
+  "gap": 0.0,
+  "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
+ },
+ "sanity_ok": true,
+ "flags": [
+  {
+   "level": "warn",
+   "text": "CRM's Meta ad-spend sync is 30 days old. Lead and booking counts above are live CRM data either way; only the CRM's own cost-per-lead view may lag until it's resynced."
+  },
+  {
+   "level": "warn",
+   "text": "Run at 2027-01-01T00:09:00+05:30 (Daily live tracking update, scheduled_task_run). This is the first minutes of the India day, so every figure is at or near zero. Figures run from 00:00 IST to the pull time."
+  },
+  {
+   "level": "warn",
+   "text": "Meta account-level pull, time_range 1 Jan only: no delivery data has been recorded yet (no spend, impressions, reach, link clicks or leads returned), so every Meta figure is recorded as 0. omni_purchase is not reported, so purchases are 0."
+  },
+  {
+   "level": "warn",
+   "text": "CRM window 31 Dec 18:30 UTC to 1 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 0 submissions (has_more false). Sanity check: 0 fills = 0 kept + 0 dropped."
+  },
+  {
+   "level": "warn",
+   "text": "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec; Reschedule none; Show up 30 Dec; No show up 26 Dec; Won none; the pipeline has no Payment done stage."
+  },
+  {
+   "level": "warn",
+   "text": "Ad sync: get_ad_connection_health state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 30. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
+  },
+  {
+   "level": "warn",
+   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26 (budget Rs 999 a day), with no spend recorded yet today. The month-to-date list for 1 Jan 2027 (amount_spent > 0) is empty, so the campaigns array carries only that active campaign at zero. The three PAUSED December campaigns have no January spend and are not in this file."
+  },
+  {
+   "level": "warn",
+   "text": "New month: this is the first day of January 2027, so data/raw_month/2027-01.json starts with this row. December's last day (31 Dec) was published at 23:09 IST and is not changed by this run."
+  }
+ ]
+}
