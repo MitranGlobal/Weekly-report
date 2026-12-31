@@ -1,25 +1,25 @@
 {
  "date": "2027-01-01",
- "pulled_at": "2027-01-01T04:08:24+05:30",
+ "pulled_at": "2027-01-01T05:08:52+05:30",
  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
- "meta": {"spend": 120.62, "impressions": 349, "reach": 346, "link_clicks": 5, "leads": 1, "purchases": 0},
+ "meta": {"spend": 132.35, "impressions": 374, "reach": 369, "link_clicks": 6, "leads": 1, "purchases": 0},
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
   "form_fills_all": 2,
   "form_fills_meta": 2,
   "leads_meta_unique": 2,
-  "bookings_created_today": 0
+  "bookings_created_today": 1
  },
  "ad_sync_stale_days": 30,
  "notes": [
-  "Run at 2027-01-01T04:08:24+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST to the pull time.",
-  "Meta account-level pull, time_range 1 Jan 2027 only: spend Rs 120.62, impressions 349, reach 346, inline link clicks 5 (link_click 5), Meta lead 1, omni_purchase null (purchases recorded as 0).",
-  "CRM window 31 Dec 18:30 UTC to 1 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions (has_more false). Both are Meta ads (fb-ad, has_fbclid true), 2 distinct contacts, no tests. Sanity check: 2 fills = 2 kept + 0 dropped. CRM 2 vs Meta 1 is a one-lead gap, inside the flag threshold.",
+  "Run at 2027-01-01T05:08:52+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST to the pull time.",
+  "Meta account-level pull, time_range 1 Jan 2027 only: spend Rs 132.35, impressions 374, reach 369, inline link clicks 6 (link_click 6), Meta lead 1, omni_purchase null (purchases recorded as 0).",
+  "CRM window 31 Dec 18:30 UTC to 1 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions (has_more false). Both are Meta ads (fb-ad, has_fbclid true), 2 distinct contacts, checked individually: no tests. Sanity check: 2 fills = 2 kept + 0 dropped. CRM 2 vs Meta 1 is a one-lead gap, inside the flag threshold.",
   "Monthly dedup: both contacts first appear in January, so nothing earlier this month is excluded. Leads today = 2.",
-  "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec; Reschedule none; Show up 30 Dec; No show up 26 Dec; Payment done (stage not in this pipeline); Won none. None created 1 Jan.",
+  "Bookings: 1 created today (IST). One CRM deal in the 2.0 Vsl Pipeline is at Appointment Booked; its booking activity is 1 Jan 04:15 IST (the CRM shows deal dates in UTC, so it is labelled 31 Dec). Not a test. The other deals dated 31 Dec are New Lead Capture; none at Show up, No show up, Reschedule or Won.",
   "Ad sync: get_ad_connection_health state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 30. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. The ACTIVE slice and the month-to-date list (1 Jan 2027, amount_spent > 0) each return the same single campaign, 19Nov26 (budget Rs 999 a day), spending Rs 120.39 today (347 impressions, 5 clicks). Account-level totals are Rs 0.23 and 2 impressions higher, within the Rs 1 check."
+  "Campaigns: both pulls succeeded. The ACTIVE slice and the month-to-date list (1 Jan 2027, amount_spent > 0) each return the same single campaign, 19Nov26 (budget Rs 999 a day), spending Rs 132.35 today (374 impressions, 6 clicks), matching the account-level totals exactly."
  ],
  "campaigns_month_range": {"since": "2027-01-01", "until": "2027-01-01"},
  "campaigns": [
@@ -31,8 +31,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-01",
-   "spend_today": 120.39, "impressions_today": 347, "clicks_today": 5, "ctr_today": 1.44,
-   "spend_mtd": 120.39, "impressions_mtd": 347, "clicks_mtd": 5, "ctr_mtd": 1.44
+   "spend_today": 132.35, "impressions_today": 374, "clicks_today": 6, "ctr_today": 1.60,
+   "spend_mtd": 132.35, "impressions_mtd": 374, "clicks_mtd": 6, "ctr_mtd": 1.60
   }
  ]
 }
