@@ -342,12 +342,12 @@
     {
       "date": "2026-12-31",
       "meta": {
-        "spend": 194.11,
-        "impressions": 417,
-        "link_clicks": 9,
-        "leads": 1
+        "spend": 300.42,
+        "impressions": 630,
+        "link_clicks": 14,
+        "leads": 4
       },
-      "crm_leads_deduped": 3,
+      "crm_leads_deduped": 5,
       "bookings": 0
     }
   ]
