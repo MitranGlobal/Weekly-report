@@ -1,16 +1,13 @@
 {
  "date": "2026-12-31",
- "pulled_at": "2026-12-31T17:07:00+05:30",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
+ "pulled_at": "2026-12-31T18:12:00+05:30",
+ "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
  "currency": "INR",
  "meta": {
-  "spend": 605.5,
-  "impressions": 1294,
-  "reach": 1184,
-  "link_clicks": 24,
+  "spend": 631.5,
+  "impressions": 1365,
+  "reach": 1247,
+  "link_clicks": 26,
   "leads": 6,
   "purchases": 0
  },
@@ -23,18 +20,15 @@
  },
  "ad_sync_stale_days": 29,
  "notes": [
-  "Run at 2026-12-31T17:07:00+05:30 (Daily live tracking update, hourly run). Figures run from 00:00 IST to the pull time.",
-  "Meta account-level pull, date_preset today only: spend Rs 605.50, impressions 1294, reach 1184, inline link clicks 24 (link_click field), Meta lead 6. omni_purchase returned null, so purchases recorded as 0.",
-  "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions (total 7). All 7 are Meta ads (fb-ad, has_fbclid true), 7 distinct contact ids, none a test. One of the 7 is a repeat of a contact who already submitted on 29 Dec, so under the once-per-month rule it is counted on 29 Dec and not again today. Leads today = 6. The 16:08 run had 6 submissions; the 7th is the new one, and it is excluded as a repeat.",
-  "Monthly dedup: the six other contacts were checked against the form from 1 Dec to date in the earlier runs today (unchanged). The December export was truncated to 12 of 50 rows in this run, so only the repeat contact was re-checked against it.",
-  "Bookings: 0 created today by the stored created dates. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals in this stage); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); Won none; no deal in any booked-or-later stage carries a created date of 31 Dec. Caveat: CRM created dates are date-only. One Appointment Booked deal came from a form received 00:36 IST 31 Dec (19:06 UTC 30 Dec) and carries created date 30 Dec. It would count as today if the CRM date is UTC. Left at 0 per the dates shown, same as the 16:08 run.",
+  "Run at 2026-12-31T18:12:00+05:30 (Daily live tracking update, hourly run). Figures run from 00:00 IST to the pull time.",
+  "Meta account-level pull, date_preset today only: spend Rs 631.50, impressions 1365, reach 1247, inline link clicks 26 (link_click field), Meta lead 6. omni_purchase returned null, so purchases recorded as 0.",
+  "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions. All 7 are Meta ads (fb-ad, has_fbclid true), 7 distinct contact ids, none a test. Contact 5fb3c4fa was already on the form earlier in December (25 Dec and 29 Dec), so under the once-per-month rule it is not counted today. Leads today = 6, unchanged from the 17:07 run; no new contact has come in since then.",
+  "Monthly dedup: each of the 7 contact ids was checked against the form from 1 Dec to date by contact id. Only 5fb3c4fa had an earlier December submission. The other six are first appearances in December.",
+  "Bookings: 0 created today by the stored created dates. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals in this stage); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); Payment done stage does not exist in this pipeline; Won none. No deal in a booked-or-later stage carries a created date of 31 Dec. Caveat: CRM created dates are date-only. One Appointment Booked deal (Shruthi, contact 0a1be838) came from a form received 00:36 IST 31 Dec (19:06 UTC 30 Dec) and carries created date 30 Dec. It would count as today if the CRM date is UTC. Left at 0 per the dates shown, same as the earlier runs today.",
   "Ad sync: get_ad_connection_health state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 29. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 605.50 today (1294 impressions, 33 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39,065.34; the three PAUSED December campaigns are kept with their MTD figures and zero spend today."
+  "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 631.50 today (1365 impressions, 37 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39,091.34; the three PAUSED December campaigns are kept with their MTD figures and zero spend today."
  ],
- "campaigns_month_range": {
-  "since": "2026-12-01",
-  "until": "2026-12-31"
- },
+ "campaigns_month_range": {"since": "2026-12-01", "until": "2026-12-31"},
  "campaigns": [
   {
    "id": "120252592269270412",
@@ -44,14 +38,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 605.5,
-   "impressions_today": 1294,
-   "clicks_today": 33,
-   "ctr_today": 2.55,
-   "spend_mtd": 28770.78,
-   "impressions_mtd": 76230,
-   "clicks_mtd": 1890,
-   "ctr_mtd": 2.48
+   "spend_today": 631.5, "impressions_today": 1365, "clicks_today": 37, "ctr_today": 2.71,
+   "spend_mtd": 28796.78, "impressions_mtd": 76301, "clicks_mtd": 1894, "ctr_mtd": 2.48
   },
   {
    "id": "120252948403310412",
@@ -61,14 +49,8 @@
    "daily_budget": 999,
    "created_time": "2026-12-10",
    "last_active": "2026-12-15",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 4284.88,
-   "impressions_mtd": 10589,
-   "clicks_mtd": 241,
-   "ctr_mtd": 2.28
+   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
+   "spend_mtd": 4284.88, "impressions_mtd": 10589, "clicks_mtd": 241, "ctr_mtd": 2.28
   },
   {
    "id": "120252838300310412",
@@ -78,14 +60,8 @@
    "daily_budget": 999,
    "created_time": "2026-12-04",
    "last_active": "2026-12-08",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 3558.49,
-   "impressions_mtd": 11678,
-   "clicks_mtd": 261,
-   "ctr_mtd": 2.23
+   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
+   "spend_mtd": 3558.49, "impressions_mtd": 11678, "clicks_mtd": 261, "ctr_mtd": 2.23
   },
   {
    "id": "120252751248830412",
@@ -95,14 +71,8 @@
    "daily_budget": 999,
    "created_time": "2026-11-30",
    "last_active": "2026-12-03",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 2451.19,
-   "impressions_mtd": 7921,
-   "clicks_mtd": 252,
-   "ctr_mtd": 3.18
+   "spend_today": 0, "impressions_today": 0, "clicks_today": 0, "ctr_today": 0,
+   "spend_mtd": 2451.19, "impressions_mtd": 7921, "clicks_mtd": 252, "ctr_mtd": 3.18
   }
  ]
 }
