@@ -1,17 +1,17 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T20:08:00+05:30",
+ "generated_at": "2026-12-31T21:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 715.72,
-  "impressions": 1538.0,
-  "reach": 1398.0,
-  "link_clicks": 27.0,
-  "leads": 6.0,
+  "spend": 754.65,
+  "impressions": 1628.0,
+  "reach": 1493.0,
+  "link_clicks": 29.0,
+  "leads": 8.0,
   "purchases": 0.0
  },
  "campaigns": [
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 715.72,
-   "impressions_today": 1538,
-   "clicks_today": 40,
-   "ctr_today": 2.6,
-   "spend_mtd": 28881,
-   "impressions_mtd": 76474,
-   "clicks_mtd": 1897,
+   "spend_today": 754.65,
+   "impressions_today": 1628,
+   "clicks_today": 42,
+   "ctr_today": 2.58,
+   "spend_mtd": 28919.93,
+   "impressions_mtd": 76564,
+   "clicks_mtd": 1899,
    "ctr_mtd": 2.48
   },
   {
@@ -92,13 +92,13 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 7,
- "cost_per_lead": 102.24571428571429,
+ "cost_per_lead": 107.80714285714285,
  "cost_per_booking": null,
  "reconciliation": {
-  "meta_leads": 6.0,
+  "meta_leads": 8.0,
   "crm_leads_deduped": 7,
   "match": false,
-  "gap": -1.0,
+  "gap": 1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,23 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-31T20:08+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2026-12-31T21:08+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 715.72, impressions 1538, reach 1398, link_click 27, Meta lead 6. omni_purchase returned null, so purchases recorded as 0."
+   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 754.65, impressions 1628, reach 1493, link_click 29 (inline_link_clicks also 29), Meta lead 8. omni_purchase returned null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 8 submissions, has_more false. All 8 are Meta ads (fb-ad, has_fbclid true), 8 distinct contacts, none a test (names and emails checked with include_answers). Sanity check: 8 fills = 8 kept + 0 dropped. Still 8 as at the 19:09 IST run."
+   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 8 submissions, has_more false. All 8 are Meta ads (fb-ad, has_fbclid true), 8 distinct contacts, none a test (names and emails checked with include_answers). Sanity check: 8 fills = 8 kept + 0 dropped. Still 8 as at the 20:08 IST run."
   },
   {
    "level": "warn",
-   "text": "Monthly dedup: each contact was checked against the form from 1 Dec to 30 Dec by contact id. One contact (5fb3c4fa) submitted earlier this month, on 25 and 29 Dec, so it is not counted today. The other seven are first appearances in December. Leads today = 7."
+   "text": "Monthly dedup: each contact was checked against the form from 1 Dec to 31 Dec by contact id. One contact (5fb3c4fa) also submitted on 25 Dec and 29 Dec, so it is not counted today. The other seven have no earlier December submission and are first appearances. Leads today = 7."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); the pipeline has no Payment done stage; Won none. Caveat: CRM created dates are date-only. One deal (contact from the 00:36 IST 31 Dec submission) carries created date 30 Dec, so it is not counted today, same as earlier runs."
+   "text": "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); Won none; the pipeline has no Payment done stage. Caveat: CRM created dates are date-only, same as earlier runs."
   },
   {
    "level": "warn",
@@ -133,7 +133,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 715.72 today (1538 impressions, 40 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39175.56; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md."
+   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 754.65 today (1628 impressions, 42 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39214.49; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md."
   }
  ]
 }
