@@ -1,15 +1,15 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T18:12:00+05:30",
+ "generated_at": "2026-12-31T19:09:32+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 631.5,
-  "impressions": 1365.0,
-  "reach": 1247.0,
+  "spend": 700.97,
+  "impressions": 1457.0,
+  "reach": 1330.0,
   "link_clicks": 26.0,
   "leads": 6.0,
   "purchases": 0.0
@@ -23,13 +23,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 631.5,
-   "impressions_today": 1365,
-   "clicks_today": 37,
-   "ctr_today": 2.71,
-   "spend_mtd": 28796.78,
-   "impressions_mtd": 76301,
-   "clicks_mtd": 1894,
+   "spend_today": 700.97,
+   "impressions_today": 1457,
+   "clicks_today": 38,
+   "ctr_today": 2.61,
+   "spend_mtd": 28866.25,
+   "impressions_mtd": 76393,
+   "clicks_mtd": 1895,
    "ctr_mtd": 2.48
   },
   {
@@ -86,19 +86,19 @@
  ],
  "crm": {
   "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once per month (first appearance)",
-  "form_fills_all": 7,
-  "form_fills_meta": 7,
-  "leads_meta_unique": 6,
+  "form_fills_all": 8,
+  "form_fills_meta": 8,
+  "leads_meta_unique": 7,
   "bookings_created_today": 0
  },
- "final_lead_count": 6,
- "cost_per_lead": 105.25,
+ "final_lead_count": 7,
+ "cost_per_lead": 100.13857142857144,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 6.0,
-  "crm_leads_deduped": 6,
-  "match": true,
-  "gap": 0.0,
+  "crm_leads_deduped": 7,
+  "match": false,
+  "gap": -1.0,
   "note": "The CRM count (deduped: Meta-ad visitors only, tests removed, one contact counted once) is used as the final lead count. Meta's own count is shown alongside it for reference — Meta typically undercounts."
  },
  "sanity_ok": true,
@@ -109,23 +109,23 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2026-12-31T18:12:00+05:30 (Daily live tracking update, hourly run). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2026-12-31T19:09:32+05:30 (Daily live tracking update, hourly run, scheduled_task_run). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, date_preset today only: spend Rs 631.50, impressions 1365, reach 1247, inline link clicks 26 (link_click field), Meta lead 6. omni_purchase returned null, so purchases recorded as 0."
+   "text": "Meta account-level pull, time_range 31 Dec only: spend Rs 700.97, impressions 1457, reach 1330, inline link clicks 26 (link_click field), Meta lead 6. omni_purchase returned null, so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions. All 7 are Meta ads (fb-ad, has_fbclid true), 7 distinct contact ids, none a test. Contact 5fb3c4fa was already on the form earlier in December (25 Dec and 29 Dec), so under the once-per-month rule it is not counted today. Leads today = 6, unchanged from the 17:07 run; no new contact has come in since then."
+   "text": "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 8 submissions, has_more false. All 8 are Meta ads (fb-ad, has_fbclid true), 8 distinct contacts, none a test (names and emails checked with include_answers). Sanity check: 8 fills = 8 kept + 0 dropped. One submission arrived since the 18:12 IST run (7 then, 8 now)."
   },
   {
    "level": "warn",
-   "text": "Monthly dedup: each of the 7 contact ids was checked against the form from 1 Dec to date by contact id. Only 5fb3c4fa had an earlier December submission. The other six are first appearances in December."
+   "text": "Monthly dedup: each contact was checked against the form from 1 Dec to 30 Dec by contact id. Only one contact had an earlier December submission (25 and 29 Dec), so it is not counted today. The other seven are first appearances in December. Leads today = 7."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created today by the stored created dates. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals in this stage); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); Payment done stage does not exist in this pipeline; Won none. No deal in a booked-or-later stage carries a created date of 31 Dec. Caveat: CRM created dates are date-only. One Appointment Booked deal (Shruthi, contact 0a1be838) came from a form received 00:36 IST 31 Dec (19:06 UTC 30 Dec) and carries created date 30 Dec. It would count as today if the CRM date is UTC. Left at 0 per the dates shown, same as the earlier runs today."
+   "text": "Bookings: 0 created today by the stored created dates. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); Won none. No deal in a booked-or-later stage carries a created date of 31 Dec. Caveat: CRM created dates are date-only. One deal from a form received 00:36 IST 31 Dec carries created date 30 Dec, so it is not counted today, same as earlier runs."
   },
   {
    "level": "warn",
@@ -133,7 +133,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 631.50 today (1365 impressions, 37 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39,091.34; the three PAUSED December campaigns are kept with their MTD figures and zero spend today."
+   "text": "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 700.97 today (1457 impressions, 38 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39160.81; the three PAUSED December campaigns are kept with their MTD figures and zero spend today, per data/raw_today/README.md (the scheduled prompt's parenthetical asked to omit them; the README rule was followed, consistent with earlier runs today)."
   }
  ]
 }
