@@ -1,16 +1,16 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T02:08:24+05:30",
+ "generated_at": "2027-01-01T03:08:14+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 69.57,
-  "impressions": 244.0,
-  "reach": 233.0,
-  "link_clicks": 3.0,
+  "spend": 87.61,
+  "impressions": 316.0,
+  "reach": 312.0,
+  "link_clicks": 4.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-01",
-   "spend_today": 69.57,
-   "impressions_today": 244,
-   "clicks_today": 3,
-   "ctr_today": 1.23,
-   "spend_mtd": 69.57,
-   "impressions_mtd": 244,
-   "clicks_mtd": 3,
-   "ctr_mtd": 1.23
+   "spend_today": 87.61,
+   "impressions_today": 316,
+   "clicks_today": 4,
+   "ctr_today": 1.27,
+   "spend_mtd": 87.61,
+   "impressions_mtd": 316,
+   "clicks_mtd": 4,
+   "ctr_mtd": 1.27
   }
  ],
  "crm": {
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 1,
- "cost_per_lead": 69.57,
+ "cost_per_lead": 87.61,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -58,11 +58,11 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2027-01-01T02:08:24+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST to the pull time."
+   "text": "Run at 2027-01-01T03:08:14+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST to the pull time."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, date_preset today (1 Jan IST): spend Rs 69.57, impressions 244, reach 233, inline link clicks 3 (link_click also 3), Meta lead 1, omni_purchase null (purchases recorded as 0)."
+   "text": "Meta account-level pull, time_range 1 Jan IST only: spend Rs 87.61, impressions 316, reach 312, inline link clicks 4 (link_click also 4), Meta lead 1, omni_purchase null (purchases recorded as 0)."
   },
   {
    "level": "warn",
@@ -74,7 +74,7 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec; Reschedule none; Show up 30 Dec; No show up 26 Dec; Payment done (no such stage in this pipeline); Won none. None created 1 Jan."
+   "text": "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec; Reschedule none; Show up 30 Dec; No show up 26 Dec; Won none. None created 1 Jan."
   },
   {
    "level": "warn",
@@ -82,7 +82,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: both pulls succeeded. The ACTIVE slice and the month-to-date list (1 Jan 2027, amount_spent > 0) each return the same single campaign, 19Nov26 (budget Rs 999 a day), spending Rs 69.57 today (244 impressions, 3 clicks). No other campaign has spent in January so far."
+   "text": "Campaigns: both pulls succeeded. The ACTIVE slice and the month-to-date list (1 Jan 2027, amount_spent > 0) each return the same single campaign, 19Nov26 (budget Rs 999 a day), spending Rs 87.61 today (316 impressions, 4 clicks). No other campaign has spent in January so far."
   }
  ]
 }

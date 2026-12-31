@@ -1,24 +1,24 @@
 {
- "month": "2027-01",
- "account": {
-  "id": "392337929851918",
-  "name": "mitranglobal ad account"
- },
- "currency": "INR",
- "lead_methodology": "crm_deduped",
- "bookings_available": true,
- "bookings_methodology": "created_any_booked_stage",
- "days": [
-  {
-   "date": "2027-01-01",
-   "meta": {
-    "spend": 69.57,
-    "impressions": 244,
-    "link_clicks": 3,
-    "leads": 1
-   },
-   "crm_leads_deduped": 1,
-   "bookings": 0
-  }
- ]
+  "month": "2027-01",
+  "account": {
+    "id": "392337929851918",
+    "name": "mitranglobal ad account"
+  },
+  "currency": "INR",
+  "lead_methodology": "crm_deduped",
+  "bookings_available": true,
+  "bookings_methodology": "created_any_booked_stage",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "meta": {
+        "spend": 87.61,
+        "impressions": 316,
+        "link_clicks": 4,
+        "leads": 1
+      },
+      "crm_leads_deduped": 1,
+      "bookings": 0
+    }
+  ]
 }
