@@ -1,35 +1,35 @@
 {
  "date": "2026-12-31",
- "pulled_at": "2026-12-31T16:08:00+05:30",
+ "pulled_at": "2026-12-31T17:07:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 547.08,
-  "impressions": 1193,
-  "reach": 1103,
-  "link_clicks": 22,
+  "spend": 605.5,
+  "impressions": 1294,
+  "reach": 1184,
+  "link_clicks": 24,
   "leads": 6,
   "purchases": 0
  },
  "crm": {
-  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-  "form_fills_all": 6,
-  "form_fills_meta": 6,
+  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once per month (first appearance)",
+  "form_fills_all": 7,
+  "form_fills_meta": 7,
   "leads_meta_unique": 6,
   "bookings_created_today": 0
  },
  "ad_sync_stale_days": 29,
  "notes": [
-  "Run at 2026-12-31T16:08:00+05:30 (Daily live tracking update, hourly run). Figures run from 00:00 IST to the pull time.",
-  "Meta account-level pull, date_preset today only: spend Rs 547.08, impressions 1193, reach 1103, inline link clicks 22 (link_click field), Meta lead 6. omni_purchase returned null, so purchases recorded as 0.",
-  "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 6 submissions (total 6). All 6 are Meta ads (fb-ad, has_fbclid true), 6 distinct contacts, none a test. Sanity check: 6 fills = 6 kept + 0 dropped. Still 6 submissions as at the 15:08 run (count unchanged; contact names not re-compared this run).",
-  "Monthly dedup: the 15:08 run checked each contact against the form from 1 Dec to date; not re-run this time, count unchanged at 6.",
-  "Bookings: 0 created today. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec; Reschedule none; Show up 30 Dec; No show up 26 Dec; Won none; Payment done: stage not in this pipeline. No booked-or-later deal carries a created date of 31 Dec. Caveat: CRM created dates are date-only. If they are UTC, Shruthi's Appointment Booked deal (form received 00:36 IST 31 Dec, created_at 30 Dec) could belong to today, which would make bookings 1. Left at 0 per the dates shown.",
+  "Run at 2026-12-31T17:07:00+05:30 (Daily live tracking update, hourly run). Figures run from 00:00 IST to the pull time.",
+  "Meta account-level pull, date_preset today only: spend Rs 605.50, impressions 1294, reach 1184, inline link clicks 24 (link_click field), Meta lead 6. omni_purchase returned null, so purchases recorded as 0.",
+  "CRM window 30 Dec 18:30 UTC to 31 Dec 18:30 UTC on the Condtioning Lead 2.0 form returned 7 submissions (total 7). All 7 are Meta ads (fb-ad, has_fbclid true), 7 distinct contact ids, none a test. One of the 7 is a repeat of a contact who already submitted on 29 Dec, so under the once-per-month rule it is counted on 29 Dec and not again today. Leads today = 6. The 16:08 run had 6 submissions; the 7th is the new one, and it is excluded as a repeat.",
+  "Monthly dedup: the six other contacts were checked against the form from 1 Dec to date in the earlier runs today (unchanged). The December export was truncated to 12 of 50 rows in this run, so only the repeat contact was re-checked against it.",
+  "Bookings: 0 created today by the stored created dates. query_opportunities (2.0 Vsl Pipeline), newest created_at per stage: Appointment Booked 30 Dec (42 deals in this stage); Reschedule none; Show up 30 Dec (43 deals); No show up 26 Dec (38 deals); Won none; no deal in any booked-or-later stage carries a created date of 31 Dec. Caveat: CRM created dates are date-only. One Appointment Booked deal came from a form received 00:36 IST 31 Dec (19:06 UTC 30 Dec) and carries created date 30 Dec. It would count as today if the CRM date is UTC. Left at 0 per the dates shown, same as the 16:08 run.",
   "Ad sync: get_ad_connection_health state degraded, reason stale; last_report_date is 2026-12-02, so ad_sync_stale_days = 29. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 547.08 today (1193 impressions, 31 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39,006.77; the three PAUSED December campaigns are kept with their MTD figures and zero spend today."
+  "Campaigns: both pulls succeeded. The ACTIVE slice has one campaign, 19Nov26, spending Rs 605.50 today (1294 impressions, 33 clicks), matching the account-level spend. The month-to-date list (1-31 Dec 2026, amount_spent > 0, any status) has 4 campaigns summing to Rs 39,065.34; the three PAUSED December campaigns are kept with their MTD figures and zero spend today."
  ],
  "campaigns_month_range": {
   "since": "2026-12-01",
@@ -44,13 +44,13 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2026-12-31",
-   "spend_today": 547.08,
-   "impressions_today": 1193,
-   "clicks_today": 31,
-   "ctr_today": 2.6,
-   "spend_mtd": 28712.21,
-   "impressions_mtd": 76128,
-   "clicks_mtd": 1888,
+   "spend_today": 605.5,
+   "impressions_today": 1294,
+   "clicks_today": 33,
+   "ctr_today": 2.55,
+   "spend_mtd": 28770.78,
+   "impressions_mtd": 76230,
+   "clicks_mtd": 1890,
    "ctr_mtd": 2.48
   },
   {
