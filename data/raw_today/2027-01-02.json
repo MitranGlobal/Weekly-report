@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
- "pulled_at": "2027-01-02T04:08:00+05:30",
+ "pulled_at": "2027-01-02T05:08:20+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 93.94,
-  "impressions": 284,
-  "reach": 276,
+  "spend": 99.65,
+  "impressions": 308,
+  "reach": 291,
   "link_clicks": 5,
   "leads": 1,
   "purchases": 0
@@ -23,12 +23,12 @@
  },
  "ad_sync_stale_days": 31,
  "notes": [
-  "Run at 2027-01-02T04:08 IST (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
-  "Meta account-level pull, time_range 2 Jan only: spend Rs 93.94, impressions 284, reach 276, inline link clicks 5, Meta lead 1, omni_purchase null so purchases recorded as 0.",
-  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission, has_more false. It is a Meta ad (fb-ad, has_fbclid true), one distinct contact, not a test. Sanity check: 1 fill = 1 kept + 0 dropped. Submitted 1 Jan 19:34 UTC (01:04 IST on 2 Jan). Same single lead as the 03:10 IST run.",
+  "Run at 2027-01-02T05:08 IST (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
+  "Meta account-level pull, time_range 2 Jan only: spend Rs 99.65, impressions 308, reach 291, inline link clicks 5, Meta lead 1, omni_purchase null so purchases recorded as 0.",
+  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission, has_more false. It is a Meta ad (fb-ad, has_fbclid true), one distinct contact, not a test. Sanity check: 1 fill = 1 kept + 0 dropped. Submitted 1 Jan 19:34 UTC (01:04 IST on 2 Jan). Same single lead as the earlier runs today.",
   "Bookings: 0 created on 2 Jan. Stages checked in the 2.0 Vsl Pipeline: Appointment Booked 44 total (newest created 1 Jan), Reschedule 0, Show up 43 (newest created 30 Dec), No show up 38 (newest created 26 Dec), Payment done not a stage in this pipeline (0), Won 0 in this pipeline. No deal in any booked stage is dated 2 Jan, so the 'Appointment Booked or any later stage' rule gives 0.",
   "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and last_report_date are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 93.94 today (284 impressions, 6 clicks, CTR 2.11 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,142.61 (3,375 impressions, 67 clicks, CTR 1.99 percent). That is Rs 0.40 above the sum of the 1 Jan full-day figure (Rs 1,048.27) and today's Rs 93.94; left as Meta returned it. No paused campaign with spend is added."
+  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 99.65 today (308 impressions, 6 clicks, CTR 1.95 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,148.35 (3,400 impressions, 67 clicks, CTR 1.97 percent). Left as Meta returned it. No paused campaign with spend is added."
  ],
  "campaigns_month_range": {
   "since": "2027-01-01",
@@ -43,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-02",
-   "spend_today": 93.94,
-   "impressions_today": 284,
+   "spend_today": 99.65,
+   "impressions_today": 308,
    "clicks_today": 6,
-   "ctr_today": 2.11,
-   "spend_mtd": 1142.61,
-   "impressions_mtd": 3375,
+   "ctr_today": 1.95,
+   "spend_mtd": 1148.35,
+   "impressions_mtd": 3400,
    "clicks_mtd": 67,
-   "ctr_mtd": 1.99
+   "ctr_mtd": 1.97
   }
  ]
 }
