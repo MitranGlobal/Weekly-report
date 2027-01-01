@@ -19,6 +19,17 @@
    },
    "crm_leads_deduped": 3,
    "bookings": 2
+  },
+  {
+   "date": "2027-01-02",
+   "meta": {
+    "spend": 60.24,
+    "impressions": 186,
+    "link_clicks": 3,
+    "leads": 0
+   },
+   "crm_leads_deduped": 1,
+   "bookings": 0
   }
  ]
 }
