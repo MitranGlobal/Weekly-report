@@ -1,16 +1,16 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T10:08:00+05:30",
+ "generated_at": "2027-01-01T11:15:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 299.23,
-  "impressions": 804.0,
-  "reach": 770.0,
-  "link_clicks": 10.0,
+  "spend": 355.89,
+  "impressions": 951.0,
+  "reach": 886.0,
+  "link_clicks": 11.0,
   "leads": 2.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-01",
-   "spend_today": 299.23,
-   "impressions_today": 804,
-   "clicks_today": 16,
-   "ctr_today": 1.99,
-   "spend_mtd": 299.23,
-   "impressions_mtd": 804,
-   "clicks_mtd": 16,
-   "ctr_mtd": 1.99
+   "spend_today": 355.89,
+   "impressions_today": 951,
+   "clicks_today": 19,
+   "ctr_today": 2.0,
+   "spend_mtd": 355.89,
+   "impressions_mtd": 951,
+   "clicks_mtd": 19,
+   "ctr_mtd": 2.0
   }
  ],
  "crm": {
@@ -41,8 +41,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 3,
- "cost_per_lead": 99.74333333333334,
- "cost_per_booking": 299.23,
+ "cost_per_lead": 118.63,
+ "cost_per_booking": 355.89,
  "reconciliation": {
   "meta_leads": 2.0,
   "crm_leads_deduped": 3,
@@ -55,6 +55,10 @@
   {
    "level": "warn",
    "text": "CRM's Meta ad-spend sync is 30 days old. Lead and booking counts above are live CRM data either way; only the CRM's own cost-per-lead view may lag until it's resynced."
+  },
+  {
+   "level": "warn",
+   "text": "CRM gives each booking's created date without a time, in UTC. Today's count uses records dated 1 Jan. One booking (a form submission at 04:04 IST on 1 Jan) is dated 31 Dec in the CRM and is not counted here."
   }
  ]
 }
