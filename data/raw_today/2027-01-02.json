@@ -1,17 +1,17 @@
 {
  "date": "2027-01-02",
- "pulled_at": "2027-01-02T02:08:55+05:30",
+ "pulled_at": "2027-01-02T03:10:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 86.9,
-  "impressions": 244,
-  "reach": 229,
+  "spend": 89.27,
+  "impressions": 267,
+  "reach": 258,
   "link_clicks": 4,
-  "leads": 0,
+  "leads": 1,
   "purchases": 0
  },
  "crm": {
@@ -23,13 +23,12 @@
  },
  "ad_sync_stale_days": 31,
  "notes": [
-  "Run at 2027-01-02T02:08:55+05:30 (Daily live tracking update, scheduled_task_run, hourly firing). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
-  "Meta account-level pull, time_range 2 Jan only: spend Rs 86.90, impressions 244, reach 229, inline link clicks 4, Meta lead 0 (null), omni_purchase null so purchases recorded as 0.",
-  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission, has_more false. It is a Meta ad (fb-ad, has_fbclid true), one distinct contact, not a test. Sanity check: 1 fill = 1 kept + 0 dropped. Submitted 1 Jan 19:34 UTC (01:04 IST on 2 Jan).",
-  "Bookings: 0 created on 2 Jan. Stages checked: Appointment Booked 44 total (newest created_at 1 Jan, the same 44 as the 1 Jan run), Reschedule 0, Show up 52 (newest created 30 Dec), No show up 38 (newest created 26 Dec), Payment done 6 (newest Sep 2026), Won 2 (Sep 2026). So the 'Appointment Booked or any later stage' rule gives 0.",
+  "Run at 2027-01-02T03:10:00+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
+  "Meta account-level pull, time_range 2 Jan only: spend Rs 89.27, impressions 267, reach 258, inline link clicks 4, Meta lead 1, omni_purchase null so purchases recorded as 0.",
+  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 1 submission, has_more false. It is a Meta ad (fb-ad, has_fbclid true), one distinct contact, not a test. Sanity check: 1 fill = 1 kept + 0 dropped. Submitted 1 Jan 19:34 UTC (01:04 IST on 2 Jan). Same single lead as the 02:08 IST run.",
+  "Bookings: 0 created on 2 Jan. Stages checked with no pipeline filter (stage-wide, as in the earlier runs): Appointment Booked 44 total (newest created 1 Jan), Reschedule 0, Show up 52 (newest created 30 Dec), No show up 38 (newest created 26 Dec), Payment done 6 (newest Sep 2026), Won 2 (Sep 2026). So the 'Appointment Booked or any later stage' rule gives 0.",
   "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and last_report_date are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 86.90 today (244 impressions, 5 clicks, CTR 2.05 percent). The month-to-date pull with spend above zero for 1-2 Jan returned the same single campaign (Rs 1,135.17, 3,333 impressions, 66 clicks), so no paused campaign with spend is added.",
-  "Correction to 1 Jan: the 1 Jan row was pulled at 22:08 IST, before the day had ended. A full-day re-pull of 1 Jan (time_range 1 Jan only) now gives spend Rs 1,048.27, impressions 3,089, reach 2,796, link clicks 40, Meta lead 3. The 1 Jan row in data/raw_month/2027-01.json is updated to match; the CRM count for 1 Jan (3) was already a full-day figure and is unchanged. The 1 Jan daily snapshot (reports/daily_live/2027-01-01.json) still shows the earlier partial figures."
+  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 89.27 today (267 impressions, 5 clicks, CTR 1.87 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,137.94 (3,358 impressions, 66 clicks, CTR 1.97 percent). That is Rs 0.40 above the sum of the 1 Jan full-day figure (Rs 1,048.27) and today's Rs 89.27; left as Meta returned it. No paused campaign with spend is added."
  ],
  "campaigns_month_range": {
   "since": "2027-01-01",
@@ -44,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-02",
-   "spend_today": 86.9,
-   "impressions_today": 244,
+   "spend_today": 89.27,
+   "impressions_today": 267,
    "clicks_today": 5,
-   "ctr_today": 2.05,
-   "spend_mtd": 1135.17,
-   "impressions_mtd": 3333,
+   "ctr_today": 1.87,
+   "spend_mtd": 1137.94,
+   "impressions_mtd": 3358,
    "clicks_mtd": 66,
-   "ctr_mtd": 1.98
+   "ctr_mtd": 1.97
   }
  ]
 }
