@@ -1,16 +1,16 @@
 {
  "date": "2027-01-03",
- "generated_at": "2027-01-03T00:08:00+05:30",
+ "generated_at": "2027-01-03T01:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 0.0,
-  "impressions": 0.0,
-  "reach": 0.0,
-  "link_clicks": 0.0,
+  "spend": 54.28,
+  "impressions": 181.0,
+  "reach": 152.0,
+  "link_clicks": 1.0,
   "leads": 0.0,
   "purchases": 0.0
  },
@@ -22,15 +22,15 @@
    "objective": "OUTCOME_LEADS",
    "daily_budget": 999,
    "created_time": "2026-11-19",
-   "last_active": "2027-01-02",
-   "spend_today": 0,
-   "impressions_today": 0,
-   "clicks_today": 0,
-   "ctr_today": 0,
-   "spend_mtd": 2033.19,
-   "impressions_mtd": 5711,
-   "clicks_mtd": 114,
-   "ctr_mtd": 2.0
+   "last_active": "2027-01-03",
+   "spend_today": 54.28,
+   "impressions_today": 181,
+   "clicks_today": 2,
+   "ctr_today": 1.1,
+   "spend_mtd": 2087.64,
+   "impressions_mtd": 5902,
+   "clicks_mtd": 116,
+   "ctr_mtd": 1.97
   }
  ],
  "crm": {
@@ -58,15 +58,15 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2027-01-03T00:08 IST (scheduled daily live tracking run, fired 00:07 IST). Figures cover 00:00 to about 00:08 IST on 3 Jan, so this is a seven-minute partial-day snapshot. Zero spend and zero leads so far is the real state, not a failed pull."
+   "text": "Run at 2027-01-03T01:08 IST (Daily live tracking update, scheduled_task_run, hourly firing). Figures run from 00:00 IST on 3 Jan to about 01:08 IST, so this is a partial-day snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, time_range 3 Jan IST only: no metric rows returned, so spend, impressions, reach, link_click and lead are all recorded as 0. Cross-check: the month-to-date total from Meta (1 to 3 Jan, 2033.19) equals the day-1 row (1053.39) plus the day-2 row (979.80) exactly, so nothing is missing from earlier days."
+   "text": "Meta account-level pull, time_range 3 Jan IST only: spend Rs 54.28, impressions 181, reach 152, link_click 1, Meta lead null (recorded as 0), omni_purchase null (recorded as 0). Meta lead count is reference only; the CRM-deduped count is the headline."
   },
   {
    "level": "warn",
-   "text": "Meta restated 1 and 2 Jan since last night's run. Day 1 is now spend 1053.39, impressions 3115, link clicks 40, leads 3 (was 1048.27, 3089, 40, 3). Day 2 is now spend 979.80, impressions 2596, link clicks 39, leads 7 (was 941.57, 2399, 35, 6). Those restated figures are not written into data/raw_month/2027-01.json in this run; see that file's note."
+   "text": "Meta restated 1 to 3 Jan. The month-to-date campaign pull (1 to 3 Jan) now shows spend Rs 2087.64, against Rs 2044.12 from the rows in data/raw_month/2027-01.json (day 1 at 1048.27, day 2 at 941.57, today at 54.28). The gap is Rs 43.52. Earlier days were NOT restated in data/raw_month/2027-01.json in this run: this run updates only today's row. Flagged for review."
   },
   {
    "level": "warn",
@@ -74,15 +74,19 @@
   },
   {
    "level": "warn",
-   "text": "Bookings: query_opportunities for Appointment Booked, Reschedule, Show up, No show up, Payment done and Won. None has a created_at of 3 Jan. Latest Appointment Booked deals were created 2 Jan (3 deals, names withheld). Rule applied: Appointment Booked or any later stage, created today, tests removed. Result: 0."
+   "text": "Bookings: query_opportunities for Appointment Booked, Reschedule, Show up, No show up, Payment done and Won, run both with the 2.0 Vsl Pipeline filter and without it. The newest created_at in every stage is 2 Jan 2027 or earlier, so none was created 3 Jan. Result: 0."
   },
   {
    "level": "warn",
-   "text": "Ad sync: get_ad_connection_health state degraded, reason stale; last report date 2026-12-02, so ad_sync_stale_days = 32 (3 Jan minus 2 Dec). Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
+   "text": "Past-day booking check (not changed in this run): deals created 2 Jan (IST) now show 3 in Appointment Booked (names withheld), while data/raw_month/2027-01.json records 2 for 2 Jan. Deals created 1 Jan now show 1 (names withheld), while the 1 Jan row records 2. Flagged for review."
   },
   {
    "level": "warn",
-   "text": "Campaigns: the ACTIVE pull for 3 Jan returned one campaign (Schedule | ADV | Video | 19Nov26) with no spend yet today. The month-to-date pull (1 to 3 Jan, spend above zero) returned the same single campaign at 2033.19 spend, 5711 impressions, 114 clicks, CTR 2.00, so no paused campaign is added. last_active is 2 Jan, the last day it spent."
+   "text": "Ad sync: get_ad_connection_health state degraded, reason stale; data up to 2026-12-02, so ad_sync_stale_days = 32 (3 Jan minus 2 Dec). Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings."
+  },
+  {
+   "level": "warn",
+   "text": "Campaigns: the ACTIVE pull for 3 Jan returned one campaign, Schedule | ADV | Video | 19Nov26, spending Rs 54.28 today (181 impressions, 2 clicks, CTR 1.10). The month-to-date pull (1 to 3 Jan, spend above zero) returned only that campaign, so no paused campaign is added."
   }
  ]
 }
