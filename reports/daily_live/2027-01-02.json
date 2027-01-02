@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T20:08:32+05:30",
+ "generated_at": "2027-01-02T21:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 814.51,
-  "impressions": 1956.0,
-  "reach": 1782.0,
+  "spend": 847.51,
+  "impressions": 2071.0,
+  "reach": 1894.0,
   "link_clicks": 29.0,
   "leads": 4.0,
   "purchases": 0.0
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-02",
-   "spend_today": 814.51,
-   "impressions_today": 1956,
+   "spend_today": 847.51,
+   "impressions_today": 2071,
    "clicks_today": 41,
-   "ctr_today": 2.1,
-   "spend_mtd": 1866.16,
-   "impressions_mtd": 5066,
-   "clicks_mtd": 102,
-   "ctr_mtd": 2.01
+   "ctr_today": 1.98,
+   "spend_mtd": 1902.33,
+   "impressions_mtd": 5192,
+   "clicks_mtd": 103,
+   "ctr_mtd": 1.98
   }
  ],
  "crm": {
@@ -41,8 +41,8 @@
   "bookings_created_today": 1
  },
  "final_lead_count": 4,
- "cost_per_lead": 203.6275,
- "cost_per_booking": 814.51,
+ "cost_per_lead": 211.8775,
+ "cost_per_booking": 847.51,
  "reconciliation": {
   "meta_leads": 4.0,
   "crm_leads_deduped": 4,
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2027-01-02T20:08:32+05:30 (Daily live tracking update, scheduled_task_run, hourly firing). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot."
+   "text": "Run at 2027-01-02T21:08 IST (Daily live tracking update, scheduled_task_run, hourly firing). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, time_range 2 Jan IST only: spend Rs 814.51, impressions 1956, reach 1782, link_click 29, Meta lead 4, omni_purchase null so purchases recorded as 0."
+   "text": "Meta account-level pull, time_range 2 Jan IST only: spend Rs 847.51, impressions 2071, reach 1894, link_click 29, Meta lead 4, omni_purchase null so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 5 submissions, has_more false. All 5 are Meta ads (utm_source fb-ad, contact_source fb-ad). They belong to 4 distinct contacts (one contact submitted twice at 09:03 and 09:10 UTC), counted once. No tests by name or email domain. Sanity check: 5 fills = 5 kept + 0 dropped; 4 unique leads. Same 5 submissions as the 19:08 IST run; none new since."
+   "text": "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 5 submissions, has_more false. All 5 are Meta ads (utm_source fb-ad, contact_source fb-ad). They belong to 4 distinct contacts (one contact submitted twice at 09:03 and 09:10 UTC), counted once. No tests by name or email domain. Sanity check: 5 fills = 5 kept + 0 dropped; 4 unique leads. Same 5 submissions as the 20:08 IST run; none new since."
   },
   {
    "level": "warn",
-   "text": "Bookings: 1 deal created 2 Jan (IST) in Appointment Booked in the 2.0 Vsl Pipeline (Workflow deal; name withheld). Checked Reschedule (none), Show up (none created in the window), No show up (none created in the window), Won (none). Payment done stage does not exist in this pipeline. Rule applied: Appointment Booked or any later stage, created today, tests removed."
+   "text": "Bookings: 1 deal created 2 Jan (IST) in Appointment Booked (Workflow deal; name withheld). Checked Reschedule, Show up, No show up and Won/Payment done: none created 2 Jan. Rule applied: Appointment Booked or any later stage, created today, tests removed. Same single booking as the 20:08 IST run."
   },
   {
    "level": "warn",
@@ -78,7 +78,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 814.51 today (1956 impressions, 41 clicks, CTR 2.10 percent), matching the account-level spend. The month-to-date pull (spend above zero, 1-2 Jan) returned only that same campaign, so no paused campaign is added. Month-to-date figures (1-2 Jan) for that campaign: Rs 1866.16 spend, 5066 impressions, 102 clicks, CTR 2.01 percent."
+   "text": "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 847.51 today (2071 impressions, 41 clicks, CTR 1.98 percent), matching the account-level spend. The month-to-date pull (spend above zero, 1-2 Jan, no status filter) returned only that same campaign, so no paused campaign is added. Month-to-date figures (1-2 Jan) for that campaign: Rs 1902.33 spend, 5192 impressions, 103 clicks, CTR 1.98 percent."
   }
  ]
 }
