@@ -1,56 +1,56 @@
 {
-  "date": "2027-01-02",
-  "pulled_at": "2027-01-02T11:08:00+05:30",
-  "account": {
-    "id": "392337929851918",
-    "name": "mitranglobal ad account"
-  },
-  "currency": "INR",
-  "meta": {
-    "spend": 409.77,
-    "impressions": 874,
-    "reach": 817,
-    "link_clicks": 14,
-    "leads": 1,
-    "purchases": 0
-  },
-  "crm": {
-    "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
-    "form_fills_all": 2,
-    "form_fills_meta": 2,
-    "leads_meta_unique": 2,
-    "bookings_created_today": 0
-  },
-  "ad_sync_stale_days": 31,
-  "notes": [
-    "Run at 2027-01-02T11:08:00+05:30 (Daily live tracking update, scheduled_task_run, hourly run fired at 11:07 IST). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
-    "Meta account-level pull, time_range 2 Jan only: spend Rs 409.77, impressions 874, reach 817, inline link clicks 14 (link_click field), Meta lead 1, omni_purchase null so purchases recorded as 0.",
-    "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), two distinct contacts, no tests by email, name or contact_source. Sanity check: 2 fills = 2 kept + 0 dropped. Same two submissions as the 10:08 IST run; no new form fills since then.",
-    "Bookings: 0 created on 2 Jan (IST). query_opportunities in 2.0 Vsl Pipeline, newest first: Appointment Booked 44 total (newest created 1 Jan), Reschedule 0, Show up 43 (newest 30 Dec), No show up 38 (newest 26 Dec), Won 0. The 'Payment done' stage does not exist in this pipeline (stages: New Lead Capture, Appointment Booked, Reschedule, Show up, CC1 Qualified, No show up, CC2 Booked, Won, Lost, Platinum Pitched), so it counts 0. The 'Appointment Booked or any later stage' rule gives 0.",
-    "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and data_up_to are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-    "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 409.77 today (874 impressions, 15 clicks, CTR 1.72 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,459.22 (3,973 impressions, 76 clicks, CTR 1.91 percent). No paused campaign with spend is added."
-  ],
-  "campaigns_month_range": {
-    "since": "2027-01-01",
-    "until": "2027-01-02"
-  },
-  "campaigns": [
-    {
-      "id": "120252592269270412",
-      "name": "Schedule | ADV | Video | 19Nov26",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_LEADS",
-      "daily_budget": 999,
-      "created_time": "2026-11-19",
-      "last_active": "2027-01-02",
-      "spend_today": 409.77,
-      "impressions_today": 874,
-      "clicks_today": 15,
-      "ctr_today": 1.72,
-      "spend_mtd": 1459.22,
-      "impressions_mtd": 3973,
-      "clicks_mtd": 76,
-      "ctr_mtd": 1.91
-    }
-  ]
+ "date": "2027-01-02",
+ "pulled_at": "2027-01-02T14:08:00+05:30",
+ "account": {
+  "id": "392337929851918",
+  "name": "mitranglobal ad account"
+ },
+ "currency": "INR",
+ "meta": {
+  "spend": 531.65,
+  "impressions": 1198,
+  "reach": 1095,
+  "link_clicks": 17,
+  "leads": 1,
+  "purchases": 0
+ },
+ "crm": {
+  "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
+  "form_fills_all": 2,
+  "form_fills_meta": 2,
+  "leads_meta_unique": 2,
+  "bookings_created_today": 0
+ },
+ "ad_sync_stale_days": 31,
+ "notes": [
+  "Run at 2027-01-02T14:08:00+05:30 (Daily live tracking update, scheduled_task_run, hourly run fired at 14:07 IST). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
+  "Meta account-level pull, time_range 2 Jan only: spend Rs 531.65, impressions 1198, reach 1095, inline link clicks 17 (link_click field), Meta lead 1, omni_purchase null so purchases recorded as 0.",
+  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), two distinct contacts, no tests by email, name or contact_source. Sanity check: 2 fills = 2 kept + 0 dropped. No new form fills since the 11:08 IST run.",
+  "Bookings: 0 created on 2 Jan (IST). query_opportunities in 2.0 Vsl Pipeline, newest first: Appointment Booked newest created 31 Dec, Reschedule 0, Show up newest 30 Dec, No show up newest 1 Jan, Won 0. Nothing created on 2 Jan in any booked stage, so the 'Appointment Booked or any later stage' rule gives 0.",
+  "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and data_up_to are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
+  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 531.65 today (1198 impressions, 23 clicks, CTR 1.92 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1582.55 (4303 impressions, 84 clicks, CTR 1.95 percent). No paused campaign with spend is added."
+ ],
+ "campaigns_month_range": {
+  "since": "2027-01-01",
+  "until": "2027-01-02"
+ },
+ "campaigns": [
+  {
+   "id": "120252592269270412",
+   "name": "Schedule | ADV | Video | 19Nov26",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_LEADS",
+   "daily_budget": 999,
+   "created_time": "2026-11-19",
+   "last_active": "2027-01-02",
+   "spend_today": 531.65,
+   "impressions_today": 1198,
+   "clicks_today": 23,
+   "ctr_today": 1.92,
+   "spend_mtd": 1582.55,
+   "impressions_mtd": 4303,
+   "clicks_mtd": 84,
+   "ctr_mtd": 1.95
+  }
+ ]
 }
