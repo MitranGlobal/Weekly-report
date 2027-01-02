@@ -1,16 +1,16 @@
 {
  "date": "2027-01-02",
- "pulled_at": "2027-01-02T15:08:37+05:30",
+ "pulled_at": "2027-01-02T16:08:35+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 586.96,
-  "impressions": 1400,
-  "reach": 1253,
-  "link_clicks": 21,
+  "spend": 684.88,
+  "impressions": 1584,
+  "reach": 1422,
+  "link_clicks": 24,
   "leads": 2,
   "purchases": 0
  },
@@ -23,12 +23,12 @@
  },
  "ad_sync_stale_days": 31,
  "notes": [
-  "Run at 2027-01-02T15:08:37+05:30 (Daily live tracking update, scheduled_task_run, hourly run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
-  "Meta account-level pull, date_preset today (2 Jan IST): spend Rs 586.96, impressions 1400, reach 1253, inline link clicks 21 (link_click field), Meta lead 2, omni_purchase null so purchases recorded as 0.",
-  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 4 submissions, has_more false. All 4 are Meta ads (utm_source fb-ad; has_fbclid true on 1 of them, false on the other 3). They belong to 3 distinct contacts: one contact submitted twice (09:04 and 09:10 UTC), counted once. No tests by email, name or contact_source. Sanity check: 4 fills = 4 kept + 0 dropped, 3 unique leads.",
-  "Bookings: 1 created on 2 Jan (IST) in Appointment Booked (one deal, created 2027-01-02). No Reschedule deals at all. No Show up deal created today (newest dated 30 Dec). No No show up deal created today (newest dated 1 Jan). Payment done and Won records are all from Sep 2026. So the 'Appointment Booked or any later stage' rule gives 1.",
-  "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and last_report_date are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 585.98 today (1394 impressions, 27 clicks, CTR 1.94 percent). An unfiltered pull for spend above zero today returned the same single campaign, so no paused campaign with spend today is added. Account-level spend (586.96) is Rs 0.98 above the campaign-level figure; the difference is not attributed to any campaign by Meta. Month-to-date ACTIVE pull (1-2 Jan) for the same campaign: Rs 1637.30 spend, 4500 impressions, 88 clicks, CTR 1.96 percent. Paused campaigns with spend are left out per this run's instructions (ACTIVE or same-day spend only)."
+  "Run at 2027-01-02T16:08:35+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
+  "Meta account-level pull, time_range 2 Jan IST only: spend Rs 684.88, impressions 1584, reach 1422, link_click 24, Meta lead 2, omni_purchase null so purchases recorded as 0.",
+  "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 4 submissions, has_more false. All 4 are Meta ads (utm_source fb-ad). They belong to 3 distinct contacts; one contact submitted twice (09:03 and 09:10 UTC), counted once. No tests by email, name or contact_source. Sanity check: 4 fills = 4 kept + 0 dropped; 3 unique leads.",
+  "Bookings: 1 deal created 2 Jan (IST) in Appointment Booked. No Show up or No show up deal was created today. Reschedule and Won have no deals in this pipeline; this pipeline has no Payment done stage. Rule applied: Appointment Booked or any later stage, created today, tests removed.",
+  "Ad sync: get_ad_connection_health state degraded, reason stale; last_report_date 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
+  "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 684.88 today (1584 impressions, 35 clicks, CTR 2.21 percent), which matches the account-level spend. A spend-above-zero pull for 1-2 Jan returned the same single campaign, so no paused campaign is added. Month-to-date figures (1-2 Jan) for that campaign: Rs 1736.29 spend, 4692 impressions, 96 clicks, CTR 2.05 percent."
  ],
  "campaigns_month_range": {
   "since": "2027-01-01",
@@ -43,14 +43,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-02",
-   "spend_today": 585.98,
-   "impressions_today": 1394,
-   "clicks_today": 27,
-   "ctr_today": 1.94,
-   "spend_mtd": 1637.3,
-   "impressions_mtd": 4500,
-   "clicks_mtd": 88,
-   "ctr_mtd": 1.96
+   "spend_today": 684.88,
+   "impressions_today": 1584,
+   "clicks_today": 35,
+   "ctr_today": 2.21,
+   "spend_mtd": 1736.29,
+   "impressions_mtd": 4692,
+   "clicks_mtd": 96,
+   "ctr_mtd": 2.05
   }
  ]
 }
