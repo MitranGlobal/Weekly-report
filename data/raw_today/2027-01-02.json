@@ -1,9 +1,19 @@
 {
   "date": "2027-01-02",
-  "pulled_at": "2027-01-02T08:08:00+05:30",
-  "account": {"id": "392337929851918", "name": "mitranglobal ad account"},
+  "pulled_at": "2027-01-02T09:08:25+05:30",
+  "account": {
+    "id": "392337929851918",
+    "name": "mitranglobal ad account"
+  },
   "currency": "INR",
-  "meta": {"spend": 252.95, "impressions": 533, "reach": 497, "link_clicks": 6, "leads": 1, "purchases": 0},
+  "meta": {
+    "spend": 312.26,
+    "impressions": 667,
+    "reach": 621,
+    "link_clicks": 7,
+    "leads": 1,
+    "purchases": 0
+  },
   "crm": {
     "source": "Condtioning Lead 2.0 form, India day, Meta-ad visitors only, tests excluded, each contact counted once",
     "form_fills_all": 2,
@@ -13,14 +23,17 @@
   },
   "ad_sync_stale_days": 31,
   "notes": [
-    "Run at 2027-01-02T08:08:00+05:30 (Daily live tracking update, scheduled_task_run, hourly firing). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
-    "Meta account-level pull, time_range 2 Jan only: spend Rs 252.95, impressions 533, reach 497, inline link clicks 6, Meta lead 1, omni_purchase null so purchases recorded as 0.",
+    "Run at 2027-01-02T09:08:25+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot.",
+    "Meta account-level pull, time_range 2 Jan only: spend Rs 312.26, impressions 667, reach 621, inline link clicks 7, Meta lead 1, omni_purchase null so purchases recorded as 0.",
     "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), two distinct contacts, no tests by email, name or contact_source. Sanity check: 2 fills = 2 kept + 0 dropped. Submission times: 2 Jan 00:56 UTC (06:26 IST) and 1 Jan 19:34 UTC (01:04 IST on 2 Jan).",
-    "Bookings: 0 created on 2 Jan (IST). Stages checked: Appointment Booked 44 total in the 2.0 Vsl Pipeline (newest created 1 Jan), Show up 43 (newest 30 Dec), No show up 38 (newest 26 Dec), Reschedule 0, Won 0 in that pipeline. Payment done (6, newest created 6 Sep 2026) and Won (2, both Sep 2026) checked across all pipelines. So the 'Appointment Booked or any later stage' rule gives 0.",
-    "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and last_report_date are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
-    "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 252.95 today (533 impressions, 7 clicks, CTR 1.31 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,301.91 (3,628 impressions, 68 clicks, CTR 1.87 percent). Left as Meta returned it. No paused campaign with spend is added."
+    "Bookings: 0 created on 2 Jan (IST). Stages checked with query_opportunities: Appointment Booked 44 total (newest created 1 Jan), Reschedule 0, Show up 52 (newest 30 Dec), No show up 38 (newest 26 Dec), Payment done 6 (newest 6 Sep 2026), Won 2 (Sep 2026). So the 'Appointment Booked or any later stage' rule gives 0.",
+    "Ad sync: get_ad_connection_health state degraded, reason stale; last_successful_sync_at and data_up_to are 2026-12-02, so ad_sync_stale_days = 31. Today's Meta figures come from a live pull and are current; only the CRM's own ad-spend sync is stale. Fix: Lead Generation -> Ad Launcher -> Settings.",
+    "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 312.26 today (667 impressions, 10 clicks, CTR 1.50 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,361.35 (3,764 impressions, 71 clicks, CTR 1.89 percent). No paused campaign with spend is added."
   ],
-  "campaigns_month_range": {"since": "2027-01-01", "until": "2027-01-02"},
+  "campaigns_month_range": {
+    "since": "2027-01-01",
+    "until": "2027-01-02"
+  },
   "campaigns": [
     {
       "id": "120252592269270412",
@@ -30,14 +43,14 @@
       "daily_budget": 999,
       "created_time": "2026-11-19",
       "last_active": "2027-01-02",
-      "spend_today": 252.95,
-      "impressions_today": 533,
-      "clicks_today": 7,
-      "ctr_today": 1.31,
-      "spend_mtd": 1301.91,
-      "impressions_mtd": 3628,
-      "clicks_mtd": 68,
-      "ctr_mtd": 1.87
+      "spend_today": 312.26,
+      "impressions_today": 667,
+      "clicks_today": 10,
+      "ctr_today": 1.5,
+      "spend_mtd": 1361.35,
+      "impressions_mtd": 3764,
+      "clicks_mtd": 71,
+      "ctr_mtd": 1.89
     }
   ]
 }
