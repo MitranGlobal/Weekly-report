@@ -1,16 +1,16 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T07:08:00+05:30",
+ "generated_at": "2027-01-02T08:08:00+05:30",
  "account": {
   "id": "392337929851918",
   "name": "mitranglobal ad account"
  },
  "currency": "INR",
  "meta": {
-  "spend": 212.92,
-  "impressions": 442.0,
-  "reach": 415.0,
-  "link_clicks": 5.0,
+  "spend": 252.95,
+  "impressions": 533.0,
+  "reach": 497.0,
+  "link_clicks": 6.0,
   "leads": 1.0,
   "purchases": 0.0
  },
@@ -23,14 +23,14 @@
    "daily_budget": 999,
    "created_time": "2026-11-19",
    "last_active": "2027-01-02",
-   "spend_today": 212.92,
-   "impressions_today": 442,
-   "clicks_today": 6,
-   "ctr_today": 1.36,
-   "spend_mtd": 1261.85,
-   "impressions_mtd": 3536,
-   "clicks_mtd": 67,
-   "ctr_mtd": 1.89
+   "spend_today": 252.95,
+   "impressions_today": 533,
+   "clicks_today": 7,
+   "ctr_today": 1.31,
+   "spend_mtd": 1301.91,
+   "impressions_mtd": 3628,
+   "clicks_mtd": 68,
+   "ctr_mtd": 1.87
   }
  ],
  "crm": {
@@ -41,7 +41,7 @@
   "bookings_created_today": 0
  },
  "final_lead_count": 2,
- "cost_per_lead": 106.46,
+ "cost_per_lead": 126.475,
  "cost_per_booking": null,
  "reconciliation": {
   "meta_leads": 1.0,
@@ -58,19 +58,19 @@
   },
   {
    "level": "warn",
-   "text": "Run at 2027-01-02T07:08:00+05:30 (Daily live tracking update, scheduled_task_run). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot."
+   "text": "Run at 2027-01-02T08:08:00+05:30 (Daily live tracking update, scheduled_task_run, hourly firing). Figures run from 00:00 IST on 2 Jan to the pull time, so this is a partial-day snapshot."
   },
   {
    "level": "warn",
-   "text": "Meta account-level pull, time_range 2 Jan only: spend Rs 212.92, impressions 442, reach 415, inline link clicks 5, Meta lead 1, omni_purchase null so purchases recorded as 0."
+   "text": "Meta account-level pull, time_range 2 Jan only: spend Rs 252.95, impressions 533, reach 497, inline link clicks 6, Meta lead 1, omni_purchase null so purchases recorded as 0."
   },
   {
    "level": "warn",
-   "text": "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), two distinct contacts, no tests. Sanity check: 2 fills = 2 kept + 0 dropped. One is the 1 Jan 19:34 UTC lead from earlier runs; the other was submitted 2 Jan 00:56 UTC (06:26 IST), new since the 06:08 run."
+   "text": "CRM window 1 Jan 18:30 UTC to 2 Jan 18:30 UTC on the Condtioning Lead 2.0 form returned 2 submissions, has_more false. Both are Meta ads (fb-ad, has_fbclid true), two distinct contacts, no tests by email, name or contact_source. Sanity check: 2 fills = 2 kept + 0 dropped. Submission times: 2 Jan 00:56 UTC (06:26 IST) and 1 Jan 19:34 UTC (01:04 IST on 2 Jan)."
   },
   {
    "level": "warn",
-   "text": "Bookings: 0 created on 2 Jan. Stages checked in the 2.0 Vsl Pipeline: Appointment Booked 44 total (newest created 1 Jan), Show up 43 (newest 30 Dec), No show up 38 (newest 26 Dec), Reschedule 0, Won 0. The pipeline has no Payment done stage; Payment done across other pipelines was checked in earlier runs (newest created 6 Sep 2026). So the 'Appointment Booked or any later stage' rule gives 0."
+   "text": "Bookings: 0 created on 2 Jan (IST). Stages checked: Appointment Booked 44 total in the 2.0 Vsl Pipeline (newest created 1 Jan), Show up 43 (newest 30 Dec), No show up 38 (newest 26 Dec), Reschedule 0, Won 0 in that pipeline. Payment done (6, newest created 6 Sep 2026) and Won (2, both Sep 2026) checked across all pipelines. So the 'Appointment Booked or any later stage' rule gives 0."
   },
   {
    "level": "warn",
@@ -78,7 +78,7 @@
   },
   {
    "level": "warn",
-   "text": "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 212.92 today (442 impressions, 6 clicks, CTR 1.36 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,261.85 (3,536 impressions, 67 clicks, CTR 1.89 percent). Left as Meta returned it. No paused campaign with spend is added."
+   "text": "Campaigns: ACTIVE pull returned one campaign, 19Nov26 (Schedule | ADV | Video | 19Nov26), spending Rs 252.95 today (533 impressions, 7 clicks, CTR 1.31 percent), matching the account-level spend. The month-to-date pull (1-2 Jan, spend above zero) returned the same single campaign at Rs 1,301.91 (3,628 impressions, 68 clicks, CTR 1.87 percent). Left as Meta returned it. No paused campaign with spend is added."
   }
  ]
 }
